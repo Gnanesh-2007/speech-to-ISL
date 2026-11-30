@@ -7,24 +7,37 @@ __pycache__/
 env/
 venv/
 
-# Build & Eggs
+# Build & Distribution
 *.egg-info/
 dist/
 build/
 
-# Temporary / Scratch files
+# Model Weights & Binary Checkpoints
+*.pt
+*.pth
+*.pkl
+*.bin
+*.onnx
+*.zip
+checkpoints/*.pt
+checkpoints/*.pth
+checkpoints/*.pkl
+!checkpoints/README.md
+
+# College / Review-specific dossiers & internal documents
+member_pdfs/
+reports/member_guides/
+reports/figures/vit_ap_logo.png
+TEAM_RESPONSIBILITIES.md
+Speech_to_ISL_Model_Training_Review2.ipynb
+
+# Scratch & temporary test files
 scratch/
 scratch_test.html
 scratch_snap.png
 scratch_inspect.py
 "Where is the library"
 *.tmp
-
-# Large binary / model weights
-*.pt
-*.bin
-*.onnx
-*.zip
 
 # OS artifacts
 .DS_Store

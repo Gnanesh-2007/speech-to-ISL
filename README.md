@@ -2,10 +2,11 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688.svg)](https://fastapi.tiangolo.com/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-ff4b4b.svg)](https://streamlit.io/)
+[![Three.js](https://img.shields.io/badge/Three.js-r128-black.svg)](https://threejs.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-An end-to-end assistive deep learning system that translates spoken English and Indian English into grammatically structured Indian Sign Language (ISL) gloss sequences and renders them via an interactive 3D WebGL avatar in real time.
+An assistive deep learning system that translates spoken English (including Indian English accents) into grammatically structured Indian Sign Language (ISL) gloss sequences and renders them via an interactive 3D WebGL humanoid avatar in real time.
 
 ---
 
@@ -20,27 +21,27 @@ This project implements:
    - **Model B**: Multi-Head Self-Attention **Transformer Seq2Seq**.
    - **Model C**: Deterministic Linguistic Rule Engine (Baseline / Fallback).
 3. **Lexicon Normalization & Mapping**: Word/phrase-level mapping into standardized ISL glosses.
-4. **3D WebGL Avatar Engine**: Procedural Three.js avatar animating sign gestures and fingerspelling.
-5. **Interactive Google Colab Notebook**: `Speech_to_ISL_Model_Training_Review2.ipynb` for GPU-accelerated training, validation, attention alignment heatmap visualization, and live review demonstrations.
+4. **3D WebGL Rigged Avatar Engine**: Three.js humanoid avatar with anatomical hand gestures and fingerspelling.
+5. **Interactive Training Pipeline**: [`notebooks/train_isl_model.ipynb`](notebooks/train_isl_model.ipynb) for GPU-accelerated training, validation, attention alignment heatmap visualization, and inference testing.
 
 ---
 
 ## 🏛️ System Architecture
 
 ```
-[ Speech Input / Audio ]
-          │
-          ▼
+[ Spoken Speech / Audio ]
+           │
+           ▼
 [ Speech-to-Text Engine (Whisper / Vosk) ]
-          │
-          ▼  Transcribed Text (e.g., "Where is the library?")
+           │
+           ▼  Transcribed Text (e.g., "Where is the library?")
 [ NMT Gloss Translation Engine ]
-   ├── Model A: BiLSTM + Bahdanau Attention
+   ├── Model A: BiLSTM + Bahdanau Additive Attention
    ├── Model B: Multi-Head Transformer Seq2Seq
-   └── Model C: Linguistic Rule-Based Parser (Fallback)
-          │
-          ▼  Predicted ISL Glosses (e.g., ["LIBRARY", "WHAT"])
-[ 3D Avatar Rendering & Animation Engine (Three.js WebGL) ]
+   └── Model C: Linguistic Rule-Based Syntax Engine (Fallback)
+           │
+           ▼  Predicted ISL Glosses (e.g., ["LIBRARY", "WHAT"])
+[ 3D WebGL Avatar Rendering Engine (Three.js) ]
 ```
 
 ---
@@ -61,26 +62,26 @@ Evaluated across parallel English-ISL corpus benchmarks:
 
 ```
 speech-to-isl/
-├── Speech_to_ISL_Model_Training_Review2.ipynb  # Complete Google Colab training notebook
-├── app/                                        # FastAPI backend server & API routes
-│   └── main.py
+├── app/                                        # Streamlit web application & components
+│   ├── app.py                                  # Main dashboard entrypoint
+│   └── components/                             # Avatar player & metrics viewers
 ├── avatar/                                     # Three.js 3D avatar web interface & animations
-│   ├── index.html
-│   └── js/
+│   ├── models/                                 # Humanoid avatar 3D models (GLB)
+│   ├── gestures_map.json                       # Verified ISL gesture keyframe registry
+│   └── threejs_viewer.html                     # WebGL skeletal animation player
 ├── configs/                                    # Model hyperparameters & system configurations
 ├── data/                                       # Parallel ISL corpora, lexicons & splits
-│   ├── isltranslate/
-│   ├── lexicon/
-│   └── samples/
+│   ├── isltranslate/                           # English-ISL parallel sentence pairs
+│   └── lexicon/                                # Word-to-gloss dictionary
 ├── docs/                                       # Architectural specifications & documentation
-├── member_pdfs/                                # Team member review preparation dossiers
-├── reports/                                    # Project reports & academic documentation
+├── notebooks/                                  # Jupyter notebooks for model training & evaluation
+│   └── train_isl_model.ipynb                   # End-to-end BiLSTM & Transformer training
 ├── results/                                    # Training logs, loss curves & attention heatmaps
-├── src/                                        # Core modular Python packages
-│   ├── asr/                                    # Speech recognition modules
-│   ├── translation/                            # BiLSTM & Transformer model definitions
-│   ├── linguistic/                             # ISL syntax and grammar rules
-│   └── animation/                              # Gloss-to-keyframe mapping
+├── src/                                        # Modular Python packages
+│   ├── speech/                                 # Whisper speech recognition pipeline
+│   ├── models/                                 # BiLSTM & Transformer PyTorch architectures
+│   ├── translation/                            # Linguistic rule engine & grammar transformations
+│   └── evaluation/                             # BLEU, ROUGE, and sequence metrics
 ├── tests/                                      # Comprehensive test suite (36 passing tests)
 ├── requirements.txt                            # Python dependencies
 └── README.md                                   # Project documentation
@@ -94,8 +95,8 @@ speech-to-isl/
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/speech-to-isl.git
-cd speech-to-isl
+git clone https://github.com/Gnanesh-2007/speech-to-ISL.git
+cd speech-to-ISL
 
 # Create and activate virtual environment
 python -m venv venv
@@ -108,18 +109,18 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 2. Run the Interactive Web & Avatar Application
+### 2. Run the Interactive Streamlit Web Application
 
 ```bash
-uvicorn app.main:app --reload --port 8000
+streamlit run app/app.py
 ```
-Open `http://localhost:8000` in your web browser to test speech input, real-time gloss translation, and avatar gesture playback.
+Open `http://localhost:8501` in your browser to test live speech recognition, real-time ISL grammar translation, and 3D humanoid avatar gesture playback.
 
-### 3. Run Google Colab Training Notebook
+### 3. Model Training & Notebook Exploration
 
-Open `Speech_to_ISL_Model_Training_Review2.ipynb` directly in Google Colab:
-- Connect to a T4 GPU runtime.
-- Run all cells to execute training from scratch, display real-time epoch loss and perplexity curves, plot Bahdanau attention alignment matrices, and test live sentences in the interactive demo cell.
+Open [`notebooks/train_isl_model.ipynb`](notebooks/train_isl_model.ipynb) locally or in Google Colab:
+- Connect to a GPU runtime (e.g., T4/V100).
+- Run all cells to execute training from scratch, display real-time loss & perplexity curves, plot Bahdanau attention alignment matrices, and test live sentences.
 
 ### 4. Running Unit & Pipeline Tests
 
@@ -129,12 +130,18 @@ pytest tests/ -v
 
 ---
 
-## 👥 Team & Responsibilities
+## 📦 Model Checkpoints
 
-- **Member 1 (22BCE7263 - Gnanesh)**: Deep Learning Translation Engine, BiLSTM with Bahdanau Attention, Transformer Model, Loss Optimization.
-- **Member 2 (22BCE9361)**: Speech-to-Text Pipeline (Whisper/Vosk), Audio Stream Preprocessing & Accent Adaptation.
-- **Member 3 (22BCE8302)**: Linguistic Grammar Rules (SVO to SOV conversion, Wh-movement) & Lexicon Tokenization.
-- **Member 4 (22BCE9262)**: 3D Avatar Rendering, Three.js Keyframe Interpolation & Web Interface Integration.
+Model weights (`.pt`, `.pkl`) are kept out of Git to maintain a lightweight repository. Pretrained checkpoints can be generated by running `notebooks/train_isl_model.ipynb` or downloaded from GitHub Releases. Place them in the `checkpoints/` directory.
+
+---
+
+## 👥 Contributors & Core Modules
+
+- **Gnanesh**: Deep Learning Translation Engine, BiLSTM with Bahdanau Attention, Transformer Model, Loss Optimization.
+- **Speech Pipeline**: Whisper & Vosk speech-to-text with Indian English accent adaptation.
+- **ISL Linguistics**: Syntactic reordering rules (SVO to SOV, Wh-movement) & lexicon tokenization.
+- **3D Avatar & Kinematics**: WebGL Three.js rigged humanoid animation and gesture interpolation.
 
 ---
 
