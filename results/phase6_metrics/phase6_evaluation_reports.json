@@ -1,0 +1,2870 @@
+[
+  {
+    "system": "Frequency Majority Baseline",
+    "split": "Group-Aware Test Roots Only",
+    "samples": 17,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.098,
+    "macro_token_recall": 0.0882,
+    "macro_token_f1": 0.0924,
+    "micro_token_precision": 0.098,
+    "micro_token_recall": 0.0909,
+    "micro_token_f1": 0.0943,
+    "bleu_1": 0.0869,
+    "bleu_2": 0.0,
+    "bleu_4": 0.0009,
+    "rouge_l": 0.0924,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 0.0,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3333,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2857,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3333,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1429,
+        "macro_precision": 0.1667,
+        "macro_recall": 0.125,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0952,
+        "bleu_2": 0.0
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0833,
+        "bleu_2": 0.0
+      }
+    }
+  },
+  {
+    "system": "Copy / Stopword-Filtered Baseline",
+    "split": "Group-Aware Test Roots Only",
+    "samples": 17,
+    "exact_match_pct": 5.88,
+    "macro_token_precision": 0.5059,
+    "macro_token_recall": 0.5294,
+    "macro_token_f1": 0.5021,
+    "micro_token_precision": 0.4531,
+    "micro_token_recall": 0.5273,
+    "micro_token_f1": 0.4874,
+    "bleu_1": 0.4344,
+    "bleu_2": 0.1312,
+    "bleu_4": 0.0009,
+    "rouge_l": 0.4076,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 11.76,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4167,
+        "macro_precision": 0.3667,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4444,
+        "macro_precision": 0.4,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5714,
+        "macro_precision": 0.5,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4107,
+        "macro_precision": 0.4583,
+        "macro_recall": 0.375,
+        "bleu_2": 0.2069
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4722,
+        "macro_precision": 0.4,
+        "macro_recall": 0.5833,
+        "bleu_2": 0.1581
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5429,
+        "macro_precision": 0.625,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 50.0,
+        "macro_token_f1": 0.7,
+        "macro_precision": 0.6667,
+        "macro_recall": 0.75,
+        "bleu_2": 0.5
+      },
+      "LOCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5,
+        "macro_precision": 0.6667,
+        "macro_recall": 0.4167,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5179,
+        "macro_precision": 0.5,
+        "macro_recall": 0.5417,
+        "bleu_2": 0.25
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4537,
+        "bleu_2": 0.0946
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 25.0,
+        "macro_token_f1": 0.6595,
+        "bleu_2": 0.25
+      }
+    }
+  },
+  {
+    "system": "Rule-Based ISL Grammar",
+    "split": "Group-Aware Test Roots Only",
+    "samples": 17,
+    "exact_match_pct": 11.76,
+    "macro_token_precision": 0.5725,
+    "macro_token_recall": 0.6078,
+    "macro_token_f1": 0.5808,
+    "micro_token_precision": 0.5238,
+    "micro_token_recall": 0.6,
+    "micro_token_f1": 0.5593,
+    "bleu_1": 0.5327,
+    "bleu_2": 0.2426,
+    "bleu_4": 0.001,
+    "rouge_l": 0.4797,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 11.76,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5833,
+        "macro_precision": 0.5333,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.75,
+        "macro_precision": 0.75,
+        "macro_recall": 0.75,
+        "bleu_2": 0.5
+      },
+      "COMMERCE": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5714,
+        "macro_precision": 0.5,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.8036,
+        "macro_precision": 0.875,
+        "macro_recall": 0.75,
+        "bleu_2": 0.6082
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4107,
+        "macro_precision": 0.375,
+        "macro_recall": 0.4583,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5429,
+        "macro_precision": 0.625,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 50.0,
+        "macro_token_f1": 0.7,
+        "macro_precision": 0.6667,
+        "macro_recall": 0.75,
+        "bleu_2": 0.5
+      },
+      "LOCATION": {
+        "count": 2,
+        "exact_match_pct": 50.0,
+        "macro_token_f1": 0.6429,
+        "macro_precision": 0.625,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.5
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3929,
+        "macro_precision": 0.375,
+        "macro_recall": 0.4167,
+        "bleu_2": 0.2041
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.531,
+        "bleu_2": 0.1634
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 50.0,
+        "macro_token_f1": 0.7429,
+        "bleu_2": 0.5
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Legacy Checkpoint)",
+    "split": "Group-Aware Test Roots Only",
+    "samples": 17,
+    "exact_match_pct": 64.71,
+    "macro_token_precision": 0.75,
+    "macro_token_recall": 0.7255,
+    "macro_token_f1": 0.7325,
+    "micro_token_precision": 0.7143,
+    "micro_token_recall": 0.7273,
+    "micro_token_f1": 0.7207,
+    "bleu_1": 0.7128,
+    "bleu_2": 0.6471,
+    "bleu_4": 0.236,
+    "rouge_l": 0.7325,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 5.88,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 50.0,
+        "macro_token_f1": 0.5,
+        "macro_precision": 0.5,
+        "macro_recall": 0.5,
+        "bleu_2": 0.5
+      },
+      "COGNITION": {
+        "count": 1,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "COMMERCE": {
+        "count": 1,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.25,
+        "macro_precision": 0.25,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 50.0,
+        "macro_token_f1": 0.5,
+        "macro_precision": 0.5,
+        "macro_recall": 0.5,
+        "bleu_2": 0.5
+      },
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "LOCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4762,
+        "macro_precision": 0.625,
+        "macro_recall": 0.4167,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 13,
+        "exact_match_pct": 61.54,
+        "macro_token_f1": 0.6758,
+        "bleu_2": 0.6154
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 75.0,
+        "macro_token_f1": 0.9167,
+        "bleu_2": 0.75
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Group-Aware Checkpoint)",
+    "split": "Group-Aware Test Roots Only",
+    "samples": 17,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.1422,
+    "macro_token_recall": 0.1471,
+    "macro_token_f1": 0.1407,
+    "micro_token_precision": 0.1311,
+    "micro_token_recall": 0.1455,
+    "micro_token_f1": 0.1379,
+    "bleu_1": 0.125,
+    "bleu_2": 0.024,
+    "bleu_4": 0.0009,
+    "rouge_l": 0.1407,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 0.0,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.25,
+        "macro_precision": 0.25,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.25,
+        "macro_precision": 0.25,
+        "macro_recall": 0.25,
+        "bleu_2": 0.2041
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1667,
+        "macro_precision": 0.1667,
+        "macro_recall": 0.1667,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3111,
+        "macro_precision": 0.25,
+        "macro_recall": 0.4167,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3429,
+        "macro_precision": 0.4167,
+        "macro_recall": 0.2917,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1275,
+        "bleu_2": 0.0314
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1833,
+        "bleu_2": 0.0
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Research Checkpoint)",
+    "split": "Group-Aware Test Roots Only",
+    "samples": 17,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.0951,
+    "macro_token_recall": 0.1176,
+    "macro_token_f1": 0.1034,
+    "micro_token_precision": 0.0984,
+    "micro_token_recall": 0.1091,
+    "micro_token_f1": 0.1034,
+    "bleu_1": 0.0951,
+    "bleu_2": 0.0,
+    "bleu_4": 0.0009,
+    "rouge_l": 0.1034,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 0.0,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2222,
+        "macro_precision": 0.2,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2857,
+        "macro_precision": 0.25,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.125,
+        "macro_precision": 0.125,
+        "macro_recall": 0.125,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3333,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1667,
+        "macro_precision": 0.125,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0363,
+        "bleu_2": 0.0
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3214,
+        "bleu_2": 0.0
+      }
+    }
+  },
+  {
+    "system": "Frequency Majority Baseline",
+    "split": "Group-Aware Held-Out Test",
+    "samples": 221,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.1463,
+    "macro_token_recall": 0.1095,
+    "macro_token_f1": 0.1216,
+    "micro_token_precision": 0.1463,
+    "micro_token_recall": 0.1181,
+    "micro_token_f1": 0.1307,
+    "bleu_1": 0.1007,
+    "bleu_2": 0.0,
+    "bleu_4": 0.0008,
+    "rouge_l": 0.1129,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 0.0,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3333,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2857,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3333,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1429,
+        "macro_precision": 0.1667,
+        "macro_recall": 0.125,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "GREETING": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2481,
+        "macro_precision": 0.4103,
+        "macro_recall": 0.1809,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 31,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1406,
+        "bleu_2": 0.0
+      },
+      "Long (>=8 words)": {
+        "count": 186,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1193,
+        "bleu_2": 0.0
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0833,
+        "bleu_2": 0.0
+      }
+    }
+  },
+  {
+    "system": "Copy / Stopword-Filtered Baseline",
+    "split": "Group-Aware Held-Out Test",
+    "samples": 221,
+    "exact_match_pct": 0.45,
+    "macro_token_precision": 0.3386,
+    "macro_token_recall": 0.5902,
+    "macro_token_f1": 0.4054,
+    "micro_token_precision": 0.3003,
+    "micro_token_recall": 0.609,
+    "micro_token_f1": 0.4023,
+    "bleu_1": 0.3173,
+    "bleu_2": 0.142,
+    "bleu_4": 0.0577,
+    "rouge_l": 0.3419,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 30.77,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.315,
+        "macro_precision": 0.2273,
+        "macro_recall": 0.5513,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4388,
+        "macro_precision": 0.3271,
+        "macro_recall": 0.6923,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2968,
+        "macro_precision": 0.2141,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3851,
+        "macro_precision": 0.2777,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3225,
+        "macro_precision": 0.2649,
+        "macro_recall": 0.4423,
+        "bleu_2": 0.1231
+      },
+      "EDUCATION": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3357,
+        "macro_precision": 0.2415,
+        "macro_recall": 0.5833,
+        "bleu_2": 0.0916
+      },
+      "EMERGENCY": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3378,
+        "macro_precision": 0.2736,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "GREETING": {
+        "count": 26,
+        "exact_match_pct": 3.85,
+        "macro_token_f1": 0.4419,
+        "macro_precision": 0.3286,
+        "macro_recall": 0.75,
+        "bleu_2": 0.2241
+      },
+      "LOCATION": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.774,
+        "macro_precision": 0.8549,
+        "macro_recall": 0.7186,
+        "bleu_2": 0.6374
+      },
+      "TIME": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3589,
+        "macro_precision": 0.2777,
+        "macro_recall": 0.5417,
+        "bleu_2": 0.1308
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 31,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5063,
+        "bleu_2": 0.1813
+      },
+      "Long (>=8 words)": {
+        "count": 186,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3832,
+        "bleu_2": 0.1331
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 25.0,
+        "macro_token_f1": 0.6595,
+        "bleu_2": 0.25
+      }
+    }
+  },
+  {
+    "system": "Rule-Based ISL Grammar",
+    "split": "Group-Aware Held-Out Test",
+    "samples": 221,
+    "exact_match_pct": 11.76,
+    "macro_token_precision": 0.39,
+    "macro_token_recall": 0.6535,
+    "macro_token_f1": 0.4697,
+    "micro_token_precision": 0.3614,
+    "micro_token_recall": 0.6894,
+    "micro_token_f1": 0.4742,
+    "bleu_1": 0.3869,
+    "bleu_2": 0.2053,
+    "bleu_4": 0.1095,
+    "rouge_l": 0.3954,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 44.34,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4349,
+        "macro_precision": 0.3207,
+        "macro_recall": 0.7179,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.6008,
+        "macro_precision": 0.4874,
+        "macro_recall": 0.8077,
+        "bleu_2": 0.2515
+      },
+      "COMMERCE": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3137,
+        "macro_precision": 0.2307,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4082,
+        "macro_precision": 0.3001,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5736,
+        "macro_precision": 0.4807,
+        "macro_recall": 0.75,
+        "bleu_2": 0.3192
+      },
+      "EDUCATION": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.287,
+        "macro_precision": 0.2152,
+        "macro_recall": 0.4583,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3395,
+        "macro_precision": 0.2727,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "GREETING": {
+        "count": 26,
+        "exact_match_pct": 3.85,
+        "macro_token_f1": 0.4506,
+        "macro_precision": 0.3366,
+        "macro_recall": 0.75,
+        "bleu_2": 0.2316
+      },
+      "LOCATION": {
+        "count": 26,
+        "exact_match_pct": 96.15,
+        "macro_token_f1": 0.9725,
+        "macro_precision": 0.9712,
+        "macro_recall": 0.9744,
+        "bleu_2": 0.9615
+      },
+      "TIME": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.273,
+        "macro_precision": 0.209,
+        "macro_recall": 0.4167,
+        "bleu_2": 0.107
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 31,
+        "exact_match_pct": 9.68,
+        "macro_token_f1": 0.5747,
+        "bleu_2": 0.2491
+      },
+      "Long (>=8 words)": {
+        "count": 186,
+        "exact_match_pct": 11.29,
+        "macro_token_f1": 0.4463,
+        "bleu_2": 0.1917
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 50.0,
+        "macro_token_f1": 0.7429,
+        "bleu_2": 0.5
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Legacy Checkpoint)",
+    "split": "Group-Aware Held-Out Test",
+    "samples": 221,
+    "exact_match_pct": 59.73,
+    "macro_token_precision": 0.6947,
+    "macro_token_recall": 0.6931,
+    "macro_token_f1": 0.6924,
+    "micro_token_precision": 0.6625,
+    "micro_token_recall": 0.7028,
+    "micro_token_f1": 0.682,
+    "bleu_1": 0.6843,
+    "bleu_2": 0.6357,
+    "bleu_4": 0.259,
+    "rouge_l": 0.6916,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 8.14,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 26,
+        "exact_match_pct": 42.31,
+        "macro_token_f1": 0.4451,
+        "macro_precision": 0.4423,
+        "macro_recall": 0.4487,
+        "bleu_2": 0.4231
+      },
+      "COGNITION": {
+        "count": 13,
+        "exact_match_pct": 84.62,
+        "macro_token_f1": 0.8846,
+        "macro_precision": 0.8846,
+        "macro_recall": 0.8846,
+        "bleu_2": 0.8462
+      },
+      "COMMERCE": {
+        "count": 13,
+        "exact_match_pct": 84.62,
+        "macro_token_f1": 0.8462,
+        "macro_precision": 0.8462,
+        "macro_recall": 0.8462,
+        "bleu_2": 0.8462
+      },
+      "COURTESY": {
+        "count": 13,
+        "exact_match_pct": 84.62,
+        "macro_token_f1": 0.8462,
+        "macro_precision": 0.8462,
+        "macro_recall": 0.8462,
+        "bleu_2": 0.8462
+      },
+      "DAILY_LIFE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2436,
+        "macro_precision": 0.2385,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 26,
+        "exact_match_pct": 92.31,
+        "macro_token_f1": 0.9231,
+        "macro_precision": 0.9231,
+        "macro_recall": 0.9231,
+        "bleu_2": 0.9231
+      },
+      "EMERGENCY": {
+        "count": 26,
+        "exact_match_pct": 42.31,
+        "macro_token_f1": 0.467,
+        "macro_precision": 0.4615,
+        "macro_recall": 0.4744,
+        "bleu_2": 0.4545
+      },
+      "GREETING": {
+        "count": 26,
+        "exact_match_pct": 84.62,
+        "macro_token_f1": 0.8462,
+        "macro_precision": 0.8462,
+        "macro_recall": 0.8462,
+        "bleu_2": 0.8462
+      },
+      "LOCATION": {
+        "count": 26,
+        "exact_match_pct": 26.92,
+        "macro_token_f1": 0.7493,
+        "macro_precision": 0.7821,
+        "macro_recall": 0.7371,
+        "bleu_2": 0.5646
+      },
+      "TIME": {
+        "count": 26,
+        "exact_match_pct": 92.31,
+        "macro_token_f1": 0.9231,
+        "macro_precision": 0.9231,
+        "macro_recall": 0.9231,
+        "bleu_2": 0.9231
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 31,
+        "exact_match_pct": 64.52,
+        "macro_token_f1": 0.7208,
+        "bleu_2": 0.6618
+      },
+      "Long (>=8 words)": {
+        "count": 186,
+        "exact_match_pct": 58.6,
+        "macro_token_f1": 0.6829,
+        "bleu_2": 0.6289
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 75.0,
+        "macro_token_f1": 0.9167,
+        "bleu_2": 0.75
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Group-Aware Checkpoint)",
+    "split": "Group-Aware Held-Out Test",
+    "samples": 221,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.1679,
+    "macro_token_recall": 0.1527,
+    "macro_token_f1": 0.1566,
+    "micro_token_precision": 0.1842,
+    "micro_token_recall": 0.1961,
+    "micro_token_f1": 0.19,
+    "bleu_1": 0.1389,
+    "bleu_2": 0.0483,
+    "bleu_4": 0.0097,
+    "rouge_l": 0.1566,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 19.46,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2495,
+        "macro_precision": 0.2526,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1827,
+        "macro_precision": 0.1827,
+        "macro_recall": 0.1827,
+        "bleu_2": 0.0471
+      },
+      "EDUCATION": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0256,
+        "macro_precision": 0.0256,
+        "macro_recall": 0.0256,
+        "bleu_2": 0.0
+      },
+      "GREETING": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1282,
+        "macro_precision": 0.1282,
+        "macro_recall": 0.1282,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5493,
+        "macro_precision": 0.5864,
+        "macro_recall": 0.554,
+        "bleu_2": 0.3636
+      },
+      "TIME": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3209,
+        "macro_precision": 0.3782,
+        "macro_recall": 0.2821,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 31,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1384,
+        "bleu_2": 0.0475
+      },
+      "Long (>=8 words)": {
+        "count": 186,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1591,
+        "bleu_2": 0.0495
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1833,
+        "bleu_2": 0.0
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Research Checkpoint)",
+    "split": "Group-Aware Held-Out Test",
+    "samples": 221,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.1513,
+    "macro_token_recall": 0.1423,
+    "macro_token_f1": 0.1432,
+    "micro_token_precision": 0.1772,
+    "micro_token_recall": 0.1705,
+    "micro_token_f1": 0.1738,
+    "bleu_1": 0.1272,
+    "bleu_2": 0.0312,
+    "bleu_4": 0.0092,
+    "rouge_l": 0.1432,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 1.36,
+    "prefix_dominated_pct": 6.33,
+    "domain_breakdown": {
+      "ASSISTANCE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0769,
+        "macro_precision": 0.0673,
+        "macro_recall": 0.0897,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2393,
+        "macro_precision": 0.2308,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 13,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1538,
+        "macro_precision": 0.1346,
+        "macro_recall": 0.1795,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2802,
+        "macro_precision": 0.2949,
+        "macro_recall": 0.2692,
+        "bleu_2": 0.0791
+      },
+      "EDUCATION": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0128,
+        "macro_precision": 0.0128,
+        "macro_recall": 0.0128,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "GREETING": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2128,
+        "macro_precision": 0.2244,
+        "macro_recall": 0.2051,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4047,
+        "macro_precision": 0.4654,
+        "macro_recall": 0.3886,
+        "bleu_2": 0.1857
+      },
+      "TIME": {
+        "count": 26,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.033,
+        "macro_precision": 0.0385,
+        "macro_recall": 0.0288,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 31,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1596,
+        "bleu_2": 0.0086
+      },
+      "Long (>=8 words)": {
+        "count": 186,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1366,
+        "bleu_2": 0.0356
+      },
+      "Short (<=4 words)": {
+        "count": 4,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3214,
+        "bleu_2": 0.0
+      }
+    }
+  },
+  {
+    "system": "Frequency Majority Baseline",
+    "split": "Out-of-Domain Unseen Test",
+    "samples": 20,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.1167,
+    "macro_token_recall": 0.0908,
+    "macro_token_f1": 0.1012,
+    "micro_token_precision": 0.1167,
+    "micro_token_recall": 0.0946,
+    "micro_token_f1": 0.1045,
+    "bleu_1": 0.0863,
+    "bleu_2": 0.0,
+    "bleu_4": 0.0008,
+    "rouge_l": 0.1012,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 0.0,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.6667,
+        "macro_precision": 0.6667,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 3,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2679,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.225,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2679,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.225,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1429,
+        "macro_precision": 0.1667,
+        "macro_recall": 0.125,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0595,
+        "bleu_2": 0.0
+      },
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3333,
+        "bleu_2": 0.0
+      },
+      "Long (>=8 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0913,
+        "bleu_2": 0.0
+      }
+    }
+  },
+  {
+    "system": "Copy / Stopword-Filtered Baseline",
+    "split": "Out-of-Domain Unseen Test",
+    "samples": 20,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.3533,
+    "macro_token_recall": 0.5,
+    "macro_token_f1": 0.405,
+    "micro_token_precision": 0.3585,
+    "micro_token_recall": 0.5135,
+    "micro_token_f1": 0.4222,
+    "bleu_1": 0.3533,
+    "bleu_2": 0.045,
+    "bleu_4": 0.001,
+    "rouge_l": 0.2903,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 0.0,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4394,
+        "macro_precision": 0.4167,
+        "macro_recall": 0.4667,
+        "bleu_2": 0.1581
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 3,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3519,
+        "macro_precision": 0.2643,
+        "macro_recall": 0.5556,
+        "bleu_2": 0.1054
+      },
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4895,
+        "macro_precision": 0.3889,
+        "macro_recall": 0.7,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4861,
+        "macro_precision": 0.475,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3667,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.4167,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.425,
+        "macro_precision": 0.4,
+        "macro_recall": 0.4667,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4727,
+        "macro_precision": 0.4143,
+        "macro_recall": 0.575,
+        "bleu_2": 0.1336
+      },
+      "COMMERCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4429,
+        "macro_precision": 0.375,
+        "macro_recall": 0.5417,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.367,
+        "bleu_2": 0.0351
+      },
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.375,
+        "bleu_2": 0.0
+      },
+      "Long (>=8 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4496,
+        "bleu_2": 0.0648
+      }
+    }
+  },
+  {
+    "system": "Rule-Based ISL Grammar",
+    "split": "Out-of-Domain Unseen Test",
+    "samples": 20,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.456,
+    "macro_token_recall": 0.6383,
+    "macro_token_f1": 0.5218,
+    "micro_token_precision": 0.4563,
+    "micro_token_recall": 0.6351,
+    "micro_token_f1": 0.5311,
+    "bleu_1": 0.456,
+    "bleu_2": 0.0926,
+    "bleu_4": 0.001,
+    "rouge_l": 0.3781,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 10.0,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5584,
+        "macro_precision": 0.5,
+        "macro_recall": 0.6333,
+        "bleu_2": 0.3622
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2857,
+        "macro_precision": 0.25,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 3,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4815,
+        "macro_precision": 0.3452,
+        "macro_recall": 0.8333,
+        "bleu_2": 0.1491
+      },
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.6136,
+        "macro_precision": 0.5,
+        "macro_recall": 0.8,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5833,
+        "macro_precision": 0.55,
+        "macro_recall": 0.625,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2429,
+        "macro_precision": 0.2083,
+        "macro_recall": 0.2917,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.7286,
+        "macro_precision": 0.675,
+        "macro_recall": 0.8,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.6636,
+        "macro_precision": 0.5833,
+        "macro_recall": 0.775,
+        "bleu_2": 0.3407
+      },
+      "COMMERCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4444,
+        "macro_precision": 0.4,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5179,
+        "macro_precision": 0.5,
+        "macro_recall": 0.5417,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5581,
+        "bleu_2": 0.1211
+      },
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3929,
+        "bleu_2": 0.0
+      },
+      "Long (>=8 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5141,
+        "bleu_2": 0.0848
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Legacy Checkpoint)",
+    "split": "Out-of-Domain Unseen Test",
+    "samples": 20,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.1767,
+    "macro_token_recall": 0.1958,
+    "macro_token_f1": 0.1743,
+    "micro_token_precision": 0.1795,
+    "micro_token_recall": 0.1892,
+    "micro_token_f1": 0.1842,
+    "bleu_1": 0.1502,
+    "bleu_2": 0.0537,
+    "bleu_4": 0.0009,
+    "rouge_l": 0.1743,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 5.0,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4167,
+        "macro_precision": 0.5,
+        "macro_recall": 0.3667,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2222,
+        "macro_precision": 0.1667,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 3,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1667,
+        "macro_precision": 0.1111,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0861
+      },
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3611,
+        "macro_precision": 0.375,
+        "macro_recall": 0.35,
+        "bleu_2": 0.2041
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1111,
+        "macro_precision": 0.125,
+        "macro_recall": 0.1,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.35,
+        "macro_precision": 0.35,
+        "macro_recall": 0.35,
+        "bleu_2": 0.2041
+      },
+      "COMMERCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1429,
+        "macro_precision": 0.1667,
+        "macro_recall": 0.125,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1148,
+        "bleu_2": 0.0
+      },
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1111,
+        "bleu_2": 0.0
+      },
+      "Long (>=8 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2478,
+        "bleu_2": 0.1194
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Group-Aware Checkpoint)",
+    "split": "Out-of-Domain Unseen Test",
+    "samples": 20,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.1017,
+    "macro_token_recall": 0.1383,
+    "macro_token_f1": 0.1108,
+    "micro_token_precision": 0.12,
+    "micro_token_recall": 0.1216,
+    "micro_token_f1": 0.1208,
+    "bleu_1": 0.0961,
+    "bleu_2": 0.0333,
+    "bleu_4": 0.0009,
+    "rouge_l": 0.1108,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 5.0,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2857,
+        "macro_precision": 0.25,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 3,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2619,
+        "macro_precision": 0.1944,
+        "macro_recall": 0.4444,
+        "bleu_2": 0.0861
+      },
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.25,
+        "macro_precision": 0.25,
+        "macro_recall": 0.25,
+        "bleu_2": 0.2041
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2222,
+        "macro_precision": 0.25,
+        "macro_recall": 0.2,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1,
+        "macro_precision": 0.1,
+        "macro_recall": 0.1,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0222,
+        "bleu_2": 0.0
+      },
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1429,
+        "bleu_2": 0.0
+      },
+      "Long (>=8 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1922,
+        "bleu_2": 0.074
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Research Checkpoint)",
+    "split": "Out-of-Domain Unseen Test",
+    "samples": 20,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.1343,
+    "macro_token_recall": 0.1542,
+    "macro_token_f1": 0.1325,
+    "micro_token_precision": 0.1528,
+    "micro_token_recall": 0.1486,
+    "micro_token_f1": 0.1507,
+    "bleu_1": 0.1153,
+    "bleu_2": 0.0461,
+    "bleu_4": 0.0009,
+    "rouge_l": 0.1325,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 10.0,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2667,
+        "macro_precision": 0.2667,
+        "macro_recall": 0.2667,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 1,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 3,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1481,
+        "macro_precision": 0.0952,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0727
+      },
+      "ASSISTANCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.375,
+        "macro_precision": 0.4583,
+        "macro_recall": 0.325,
+        "bleu_2": 0.1482
+      },
+      "EMERGENCY": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1,
+        "macro_precision": 0.1,
+        "macro_recall": 0.1,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3611,
+        "macro_precision": 0.375,
+        "macro_recall": 0.35,
+        "bleu_2": 0.2041
+      },
+      "COMMERCE": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Medium (5-7 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.084,
+        "bleu_2": 0.0
+      },
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "bleu_2": 0.0
+      },
+      "Long (>=8 words)": {
+        "count": 9,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2105,
+        "bleu_2": 0.1025
+      }
+    }
+  },
+  {
+    "system": "Frequency Majority Baseline",
+    "split": "Legacy Augmented Test",
+    "samples": 480,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.1965,
+    "macro_token_recall": 0.1654,
+    "macro_token_f1": 0.1773,
+    "micro_token_precision": 0.1965,
+    "micro_token_recall": 0.1569,
+    "micro_token_f1": 0.1745,
+    "bleu_1": 0.1595,
+    "bleu_2": 0.0577,
+    "bleu_4": 0.0008,
+    "rouge_l": 0.1733,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 0.0,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3333,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2014,
+        "macro_precision": 0.2986,
+        "macro_recall": 0.1544,
+        "bleu_2": 0.0
+      },
+      "ASSISTANCE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.6667,
+        "macro_precision": 0.6667,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.5774
+      },
+      "EMERGENCY": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2857,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2857,
+        "macro_precision": 0.3333,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3333,
+        "bleu_2": 0.2887
+      },
+      "Medium (5-7 words)": {
+        "count": 72,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2586,
+        "bleu_2": 0.1363
+      },
+      "Long (>=8 words)": {
+        "count": 406,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1621,
+        "bleu_2": 0.0427
+      }
+    }
+  },
+  {
+    "system": "Copy / Stopword-Filtered Baseline",
+    "split": "Legacy Augmented Test",
+    "samples": 480,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.2846,
+    "macro_token_recall": 0.5709,
+    "macro_token_f1": 0.3689,
+    "micro_token_precision": 0.2716,
+    "micro_token_recall": 0.5604,
+    "micro_token_f1": 0.3659,
+    "bleu_1": 0.2831,
+    "bleu_2": 0.0782,
+    "bleu_4": 0.0075,
+    "rouge_l": 0.2832,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 28.12,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3786,
+        "macro_precision": 0.2688,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2433,
+        "macro_precision": 0.171,
+        "macro_recall": 0.4375,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4928,
+        "macro_precision": 0.4886,
+        "macro_recall": 0.5008,
+        "bleu_2": 0.3006
+      },
+      "ASSISTANCE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5679,
+        "macro_precision": 0.4032,
+        "macro_recall": 1.0,
+        "bleu_2": 0.2516
+      },
+      "EMERGENCY": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.532,
+        "macro_precision": 0.3937,
+        "macro_recall": 0.8438,
+        "bleu_2": 0.2294
+      },
+      "EDUCATION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3786,
+        "macro_precision": 0.2688,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3451,
+        "macro_precision": 0.2688,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2334,
+        "macro_precision": 0.1799,
+        "macro_recall": 0.3438,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1726,
+        "macro_precision": 0.1344,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3451,
+        "macro_precision": 0.2688,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.7143,
+        "bleu_2": 0.25
+      },
+      "Medium (5-7 words)": {
+        "count": 72,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4675,
+        "bleu_2": 0.1219
+      },
+      "Long (>=8 words)": {
+        "count": 406,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3498,
+        "bleu_2": 0.0695
+      }
+    }
+  },
+  {
+    "system": "Rule-Based ISL Grammar",
+    "split": "Legacy Augmented Test",
+    "samples": 480,
+    "exact_match_pct": 10.0,
+    "macro_token_precision": 0.4532,
+    "macro_token_recall": 0.7556,
+    "macro_token_f1": 0.5516,
+    "micro_token_precision": 0.4203,
+    "micro_token_recall": 0.765,
+    "micro_token_f1": 0.5426,
+    "bleu_1": 0.4526,
+    "bleu_2": 0.2286,
+    "bleu_4": 0.0947,
+    "rouge_l": 0.4229,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 33.75,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3863,
+        "macro_precision": 0.2756,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4272,
+        "macro_precision": 0.307,
+        "macro_recall": 0.7222,
+        "bleu_2": 0.0
+      },
+      "LOCATION": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "ASSISTANCE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.6959,
+        "macro_precision": 0.5446,
+        "macro_recall": 1.0,
+        "bleu_2": 0.3401
+      },
+      "EMERGENCY": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.7334,
+        "macro_precision": 0.5876,
+        "macro_recall": 1.0,
+        "bleu_2": 0.3194
+      },
+      "EDUCATION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4287,
+        "macro_precision": 0.3227,
+        "macro_recall": 0.6667,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3516,
+        "macro_precision": 0.2756,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.6066,
+        "macro_precision": 0.5211,
+        "macro_recall": 0.75,
+        "bleu_2": 0.3279
+      },
+      "COMMERCE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1833,
+        "macro_precision": 0.1469,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.7033,
+        "macro_precision": 0.5512,
+        "macro_recall": 1.0,
+        "bleu_2": 0.2982
+      }
+    },
+    "length_breakdown": {
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.7857,
+        "bleu_2": 0.3535
+      },
+      "Medium (5-7 words)": {
+        "count": 72,
+        "exact_match_pct": 12.5,
+        "macro_token_f1": 0.6628,
+        "bleu_2": 0.3132
+      },
+      "Long (>=8 words)": {
+        "count": 406,
+        "exact_match_pct": 9.61,
+        "macro_token_f1": 0.5308,
+        "bleu_2": 0.2129
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Legacy Checkpoint)",
+    "split": "Legacy Augmented Test",
+    "samples": 480,
+    "exact_match_pct": 0.0,
+    "macro_token_precision": 0.3029,
+    "macro_token_recall": 0.3247,
+    "macro_token_f1": 0.3116,
+    "micro_token_precision": 0.3209,
+    "micro_token_recall": 0.3376,
+    "micro_token_f1": 0.329,
+    "bleu_1": 0.2972,
+    "bleu_2": 0.1113,
+    "bleu_4": 0.0102,
+    "rouge_l": 0.2967,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.42,
+    "prefix_dominated_pct": 9.17,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.3125,
+        "macro_precision": 0.2969,
+        "macro_recall": 0.3333,
+        "bleu_2": 0.0
+      },
+      "COURTESY": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.6022,
+        "macro_precision": 0.6007,
+        "macro_recall": 0.6042,
+        "bleu_2": 0.5052
+      },
+      "LOCATION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.6841,
+        "macro_precision": 0.67,
+        "macro_recall": 0.7102,
+        "bleu_2": 0.49
+      },
+      "ASSISTANCE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.506,
+        "macro_precision": 0.4427,
+        "macro_recall": 0.5903,
+        "bleu_2": 0.1173
+      },
+      "EMERGENCY": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2509,
+        "macro_precision": 0.2524,
+        "macro_recall": 0.25,
+        "bleu_2": 0.0
+      },
+      "EDUCATION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0754,
+        "macro_precision": 0.0747,
+        "macro_recall": 0.0764,
+        "bleu_2": 0.0
+      },
+      "TIME": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.1897,
+        "macro_precision": 0.1997,
+        "macro_recall": 0.1823,
+        "bleu_2": 0.0
+      },
+      "DAILY_LIFE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4954,
+        "macro_precision": 0.4917,
+        "macro_recall": 0.5,
+        "bleu_2": 0.0
+      },
+      "COMMERCE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      },
+      "COGNITION": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.0,
+        "macro_precision": 0.0,
+        "macro_recall": 0.0,
+        "bleu_2": 0.0
+      }
+    },
+    "length_breakdown": {
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.5714,
+        "bleu_2": 0.25
+      },
+      "Medium (5-7 words)": {
+        "count": 72,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4077,
+        "bleu_2": 0.1319
+      },
+      "Long (>=8 words)": {
+        "count": 406,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2933,
+        "bleu_2": 0.1069
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Group-Aware Checkpoint)",
+    "split": "Legacy Augmented Test",
+    "samples": 480,
+    "exact_match_pct": 77.5,
+    "macro_token_precision": 0.8938,
+    "macro_token_recall": 0.8864,
+    "macro_token_f1": 0.8876,
+    "micro_token_precision": 0.878,
+    "micro_token_recall": 0.8814,
+    "micro_token_f1": 0.8797,
+    "bleu_1": 0.877,
+    "bleu_2": 0.8388,
+    "bleu_4": 0.4398,
+    "rouge_l": 0.8876,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 0.0,
+    "prefix_dominated_pct": 0.62,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 48,
+        "exact_match_pct": 52.08,
+        "macro_token_f1": 0.6736,
+        "macro_precision": 0.6736,
+        "macro_recall": 0.6736,
+        "bleu_2": 0.6171
+      },
+      "COURTESY": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "LOCATION": {
+        "count": 48,
+        "exact_match_pct": 22.92,
+        "macro_token_f1": 0.7854,
+        "macro_precision": 0.8387,
+        "macro_recall": 0.7791,
+        "bleu_2": 0.5838
+      },
+      "ASSISTANCE": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "EMERGENCY": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "EDUCATION": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "TIME": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "DAILY_LIFE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.4174,
+        "macro_precision": 0.4253,
+        "macro_recall": 0.4115,
+        "bleu_2": 0.1875
+      },
+      "COMMERCE": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "COGNITION": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      }
+    },
+    "length_breakdown": {
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 50.0,
+        "macro_token_f1": 0.6667,
+        "bleu_2": 0.5
+      },
+      "Medium (5-7 words)": {
+        "count": 72,
+        "exact_match_pct": 81.94,
+        "macro_token_f1": 0.9333,
+        "bleu_2": 0.8821
+      },
+      "Long (>=8 words)": {
+        "count": 406,
+        "exact_match_pct": 76.85,
+        "macro_token_f1": 0.8806,
+        "bleu_2": 0.8328
+      }
+    }
+  },
+  {
+    "system": "PyTorch Seq2Seq (Research Checkpoint)",
+    "split": "Legacy Augmented Test",
+    "samples": 480,
+    "exact_match_pct": 68.75,
+    "macro_token_precision": 0.8135,
+    "macro_token_recall": 0.8237,
+    "macro_token_f1": 0.8162,
+    "micro_token_precision": 0.7815,
+    "micro_token_recall": 0.8088,
+    "micro_token_f1": 0.7949,
+    "bleu_1": 0.8039,
+    "bleu_2": 0.7188,
+    "bleu_4": 0.408,
+    "rouge_l": 0.7968,
+    "empty_outputs_pct": 0.0,
+    "repetitive_outputs_pct": 1.46,
+    "prefix_dominated_pct": 1.46,
+    "domain_breakdown": {
+      "GREETING": {
+        "count": 48,
+        "exact_match_pct": 85.42,
+        "macro_token_f1": 0.8958,
+        "macro_precision": 0.8958,
+        "macro_recall": 0.8958,
+        "bleu_2": 0.8542
+      },
+      "COURTESY": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "LOCATION": {
+        "count": 48,
+        "exact_match_pct": 2.08,
+        "macro_token_f1": 0.5524,
+        "macro_precision": 0.5551,
+        "macro_recall": 0.5769,
+        "bleu_2": 0.2735
+      },
+      "ASSISTANCE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.494,
+        "macro_precision": 0.4479,
+        "macro_recall": 0.5556,
+        "bleu_2": 0.0
+      },
+      "EMERGENCY": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "EDUCATION": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "TIME": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "DAILY_LIFE": {
+        "count": 48,
+        "exact_match_pct": 0.0,
+        "macro_token_f1": 0.2202,
+        "macro_precision": 0.2361,
+        "macro_recall": 0.2083,
+        "bleu_2": 0.0602
+      },
+      "COMMERCE": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      },
+      "COGNITION": {
+        "count": 48,
+        "exact_match_pct": 100.0,
+        "macro_token_f1": 1.0,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "bleu_2": 1.0
+      }
+    },
+    "length_breakdown": {
+      "Short (<=4 words)": {
+        "count": 2,
+        "exact_match_pct": 50.0,
+        "macro_token_f1": 0.7857,
+        "bleu_2": 0.5
+      },
+      "Medium (5-7 words)": {
+        "count": 72,
+        "exact_match_pct": 56.94,
+        "macro_token_f1": 0.7767,
+        "bleu_2": 0.6015
+      },
+      "Long (>=8 words)": {
+        "count": 406,
+        "exact_match_pct": 70.94,
+        "macro_token_f1": 0.8234,
+        "bleu_2": 0.7407
+      }
+    }
+  }
+]

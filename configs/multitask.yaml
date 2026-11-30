@@ -1,0 +1,17 @@
+# Multi-Task Combined System Config
+model_name: multitask_isl_system
+model_type: multitask
+shared_encoder_layers: 4
+embed_dim: 128
+num_heads: 4
+ff_dim: 256
+classification_hidden_dim: 64
+decoder_layers: 3
+max_src_len: 64
+max_tgt_len: 32
+classification_weight: 0.4
+sequence_weight: 0.6
+learning_rate: 0.0004
+batch_size: 16
+epochs: 50
+random_seed: 42

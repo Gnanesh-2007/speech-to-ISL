@@ -1,0 +1,817 @@
+sample_id,speaker_id,category,english_text,cleaned_text,gloss_sequence,split
+G006_orig,SPK_B,GREETING,"Goodbye, see you tomorrow.",goodbye see you tomorrow,TOMORROW MEET GOODBYE,val
+G006_aug_0,SPK_A,GREETING,"Goodbye, see you tomorrow right now.",goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,val
+G006_aug_1,SPK_B,GREETING,"Goodbye, see you tomorrow if possible.",goodbye see you tomorrow if possible,TOMORROW MEET GOODBYE,val
+G006_aug_2,SPK_C,GREETING,"Excuse me, Goodbye, see you tomorrow please.",excuse me goodbye see you tomorrow please,TOMORROW MEET GOODBYE,val
+G006_aug_3,SPK_D,GREETING,"Excuse me, Goodbye, see you tomorrow thank you.",excuse me goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,val
+G006_aug_4,SPK_E,GREETING,"Excuse me, Goodbye, see you tomorrow as soon as possible.",excuse me goodbye see you tomorrow as soon as possible,TOMORROW MEET GOODBYE,val
+G006_aug_5,SPK_F,GREETING,"Hello, Goodbye, see you tomorrow",hello goodbye see you tomorrow,TOMORROW MEET GOODBYE,val
+G006_aug_6,SPK_A,GREETING,"Hello, Goodbye, see you tomorrow right now.",hello goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,val
+G006_aug_7,SPK_B,GREETING,"Hello, Goodbye, see you tomorrow if possible.",hello goodbye see you tomorrow if possible,TOMORROW MEET GOODBYE,val
+G006_aug_8,SPK_C,GREETING,"Sir, Goodbye, see you tomorrow please.",sir goodbye see you tomorrow please,TOMORROW MEET GOODBYE,val
+G006_aug_9,SPK_D,GREETING,"Sir, Goodbye, see you tomorrow thank you.",sir goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,val
+G006_aug_10,SPK_E,GREETING,"Sir, Goodbye, see you tomorrow as soon as possible.",sir goodbye see you tomorrow as soon as possible,TOMORROW MEET GOODBYE,val
+G006_aug_11,SPK_F,GREETING,"Madam, Goodbye, see you tomorrow",madam goodbye see you tomorrow,TOMORROW MEET GOODBYE,val
+G006_aug_12,SPK_A,GREETING,"Madam, Goodbye, see you tomorrow right now.",madam goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,val
+G006_aug_13,SPK_B,GREETING,"Madam, Goodbye, see you tomorrow if possible.",madam goodbye see you tomorrow if possible,TOMORROW MEET GOODBYE,val
+G006_aug_14,SPK_C,GREETING,"Please tell me, Goodbye, see you tomorrow please.",please tell me goodbye see you tomorrow please,TOMORROW MEET GOODBYE,val
+G006_aug_15,SPK_D,GREETING,"Please tell me, Goodbye, see you tomorrow thank you.",please tell me goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,val
+G006_aug_16,SPK_E,GREETING,"Please tell me, Goodbye, see you tomorrow as soon as possible.",please tell me goodbye see you tomorrow as soon as possible,TOMORROW MEET GOODBYE,val
+G006_aug_17,SPK_F,GREETING,"Can you tell me, Goodbye, see you tomorrow",can you tell me goodbye see you tomorrow,TOMORROW MEET GOODBYE,val
+G006_aug_18,SPK_A,GREETING,"Can you tell me, Goodbye, see you tomorrow right now.",can you tell me goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,val
+G006_aug_19,SPK_B,GREETING,"Can you tell me, Goodbye, see you tomorrow if possible.",can you tell me goodbye see you tomorrow if possible,TOMORROW MEET GOODBYE,val
+G006_aug_20,SPK_C,GREETING,"Could you tell me, Goodbye, see you tomorrow please.",could you tell me goodbye see you tomorrow please,TOMORROW MEET GOODBYE,val
+G006_aug_21,SPK_D,GREETING,"Could you tell me, Goodbye, see you tomorrow thank you.",could you tell me goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,val
+G006_aug_22,SPK_E,GREETING,"Could you tell me, Goodbye, see you tomorrow as soon as possible.",could you tell me goodbye see you tomorrow as soon as possible,TOMORROW MEET GOODBYE,val
+G006_aug_23,SPK_F,GREETING,"I would like to ask, Goodbye, see you tomorrow",i would like to ask goodbye see you tomorrow,TOMORROW MEET GOODBYE,val
+G006_aug_24,SPK_A,GREETING,"I would like to ask, Goodbye, see you tomorrow right now.",i would like to ask goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,val
+G006_aug_25,SPK_B,GREETING,"I would like to ask, Goodbye, see you tomorrow if possible.",i would like to ask goodbye see you tomorrow if possible,TOMORROW MEET GOODBYE,val
+G006_aug_26,SPK_C,GREETING,"Do you know, Goodbye, see you tomorrow please.",do you know goodbye see you tomorrow please,TOMORROW MEET GOODBYE,val
+G006_aug_27,SPK_D,GREETING,"Do you know, Goodbye, see you tomorrow thank you.",do you know goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,val
+G006_aug_28,SPK_E,GREETING,"Do you know, Goodbye, see you tomorrow as soon as possible.",do you know goodbye see you tomorrow as soon as possible,TOMORROW MEET GOODBYE,val
+G006_aug_29,SPK_F,GREETING,"Kindly inform me, Goodbye, see you tomorrow",kindly inform me goodbye see you tomorrow,TOMORROW MEET GOODBYE,val
+G006_aug_30,SPK_A,GREETING,"Kindly inform me, Goodbye, see you tomorrow right now.",kindly inform me goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,val
+G006_aug_31,SPK_B,GREETING,"Kindly inform me, Goodbye, see you tomorrow if possible.",kindly inform me goodbye see you tomorrow if possible,TOMORROW MEET GOODBYE,val
+G006_aug_32,SPK_C,GREETING,"May I ask, Goodbye, see you tomorrow please.",may i ask goodbye see you tomorrow please,TOMORROW MEET GOODBYE,val
+G006_aug_33,SPK_D,GREETING,"May I ask, Goodbye, see you tomorrow thank you.",may i ask goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,val
+G006_aug_34,SPK_E,GREETING,"May I ask, Goodbye, see you tomorrow as soon as possible.",may i ask goodbye see you tomorrow as soon as possible,TOMORROW MEET GOODBYE,val
+G006_aug_35,SPK_F,GREETING,"Pardon me, Goodbye, see you tomorrow",pardon me goodbye see you tomorrow,TOMORROW MEET GOODBYE,val
+G006_aug_36,SPK_A,GREETING,"Pardon me, Goodbye, see you tomorrow right now.",pardon me goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,val
+G006_aug_37,SPK_B,GREETING,"Pardon me, Goodbye, see you tomorrow if possible.",pardon me goodbye see you tomorrow if possible,TOMORROW MEET GOODBYE,val
+G006_aug_38,SPK_C,GREETING,"Quick question, Goodbye, see you tomorrow please.",quick question goodbye see you tomorrow please,TOMORROW MEET GOODBYE,val
+G006_aug_39,SPK_D,GREETING,"Quick question, Goodbye, see you tomorrow thank you.",quick question goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,val
+G006_aug_40,SPK_E,GREETING,"Quick question, Goodbye, see you tomorrow as soon as possible.",quick question goodbye see you tomorrow as soon as possible,TOMORROW MEET GOODBYE,val
+G006_aug_41,SPK_F,GREETING,"Hey friend, Goodbye, see you tomorrow",hey friend goodbye see you tomorrow,TOMORROW MEET GOODBYE,val
+G006_aug_42,SPK_A,GREETING,"Hey friend, Goodbye, see you tomorrow right now.",hey friend goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,val
+G006_aug_43,SPK_B,GREETING,"Hey friend, Goodbye, see you tomorrow if possible.",hey friend goodbye see you tomorrow if possible,TOMORROW MEET GOODBYE,val
+G006_aug_44,SPK_C,GREETING,"Listen, Goodbye, see you tomorrow please.",listen goodbye see you tomorrow please,TOMORROW MEET GOODBYE,val
+G006_aug_45,SPK_D,GREETING,"Listen, Goodbye, see you tomorrow thank you.",listen goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,val
+G006_aug_46,SPK_E,GREETING,"Listen, Goodbye, see you tomorrow as soon as possible.",listen goodbye see you tomorrow as soon as possible,TOMORROW MEET GOODBYE,val
+CR05_orig,SPK_A,COURTESY,You are welcome anytime.,you are welcome anytime,WELCOME ANYTIME,val
+CR05_aug_0,SPK_A,COURTESY,You are welcome anytime right now.,you are welcome anytime right now,WELCOME ANYTIME,val
+CR05_aug_1,SPK_B,COURTESY,You are welcome anytime if possible.,you are welcome anytime if possible,WELCOME ANYTIME,val
+CR05_aug_2,SPK_C,COURTESY,"Excuse me, You are welcome anytime please.",excuse me you are welcome anytime please,WELCOME ANYTIME,val
+CR05_aug_3,SPK_D,COURTESY,"Excuse me, You are welcome anytime thank you.",excuse me you are welcome anytime thank you,WELCOME ANYTIME,val
+CR05_aug_4,SPK_E,COURTESY,"Excuse me, You are welcome anytime as soon as possible.",excuse me you are welcome anytime as soon as possible,WELCOME ANYTIME,val
+CR05_aug_5,SPK_F,COURTESY,"Hello, You are welcome anytime",hello you are welcome anytime,WELCOME ANYTIME,val
+CR05_aug_6,SPK_A,COURTESY,"Hello, You are welcome anytime right now.",hello you are welcome anytime right now,WELCOME ANYTIME,val
+CR05_aug_7,SPK_B,COURTESY,"Hello, You are welcome anytime if possible.",hello you are welcome anytime if possible,WELCOME ANYTIME,val
+CR05_aug_8,SPK_C,COURTESY,"Sir, You are welcome anytime please.",sir you are welcome anytime please,WELCOME ANYTIME,val
+CR05_aug_9,SPK_D,COURTESY,"Sir, You are welcome anytime thank you.",sir you are welcome anytime thank you,WELCOME ANYTIME,val
+CR05_aug_10,SPK_E,COURTESY,"Sir, You are welcome anytime as soon as possible.",sir you are welcome anytime as soon as possible,WELCOME ANYTIME,val
+CR05_aug_11,SPK_F,COURTESY,"Madam, You are welcome anytime",madam you are welcome anytime,WELCOME ANYTIME,val
+CR05_aug_12,SPK_A,COURTESY,"Madam, You are welcome anytime right now.",madam you are welcome anytime right now,WELCOME ANYTIME,val
+CR05_aug_13,SPK_B,COURTESY,"Madam, You are welcome anytime if possible.",madam you are welcome anytime if possible,WELCOME ANYTIME,val
+CR05_aug_14,SPK_C,COURTESY,"Please tell me, You are welcome anytime please.",please tell me you are welcome anytime please,WELCOME ANYTIME,val
+CR05_aug_15,SPK_D,COURTESY,"Please tell me, You are welcome anytime thank you.",please tell me you are welcome anytime thank you,WELCOME ANYTIME,val
+CR05_aug_16,SPK_E,COURTESY,"Please tell me, You are welcome anytime as soon as possible.",please tell me you are welcome anytime as soon as possible,WELCOME ANYTIME,val
+CR05_aug_17,SPK_F,COURTESY,"Can you tell me, You are welcome anytime",can you tell me you are welcome anytime,WELCOME ANYTIME,val
+CR05_aug_18,SPK_A,COURTESY,"Can you tell me, You are welcome anytime right now.",can you tell me you are welcome anytime right now,WELCOME ANYTIME,val
+CR05_aug_19,SPK_B,COURTESY,"Can you tell me, You are welcome anytime if possible.",can you tell me you are welcome anytime if possible,WELCOME ANYTIME,val
+CR05_aug_20,SPK_C,COURTESY,"Could you tell me, You are welcome anytime please.",could you tell me you are welcome anytime please,WELCOME ANYTIME,val
+CR05_aug_21,SPK_D,COURTESY,"Could you tell me, You are welcome anytime thank you.",could you tell me you are welcome anytime thank you,WELCOME ANYTIME,val
+CR05_aug_22,SPK_E,COURTESY,"Could you tell me, You are welcome anytime as soon as possible.",could you tell me you are welcome anytime as soon as possible,WELCOME ANYTIME,val
+CR05_aug_23,SPK_F,COURTESY,"I would like to ask, You are welcome anytime",i would like to ask you are welcome anytime,WELCOME ANYTIME,val
+CR05_aug_24,SPK_A,COURTESY,"I would like to ask, You are welcome anytime right now.",i would like to ask you are welcome anytime right now,WELCOME ANYTIME,val
+CR05_aug_25,SPK_B,COURTESY,"I would like to ask, You are welcome anytime if possible.",i would like to ask you are welcome anytime if possible,WELCOME ANYTIME,val
+CR05_aug_26,SPK_C,COURTESY,"Do you know, You are welcome anytime please.",do you know you are welcome anytime please,WELCOME ANYTIME,val
+CR05_aug_27,SPK_D,COURTESY,"Do you know, You are welcome anytime thank you.",do you know you are welcome anytime thank you,WELCOME ANYTIME,val
+CR05_aug_28,SPK_E,COURTESY,"Do you know, You are welcome anytime as soon as possible.",do you know you are welcome anytime as soon as possible,WELCOME ANYTIME,val
+CR05_aug_29,SPK_F,COURTESY,"Kindly inform me, You are welcome anytime",kindly inform me you are welcome anytime,WELCOME ANYTIME,val
+CR05_aug_30,SPK_A,COURTESY,"Kindly inform me, You are welcome anytime right now.",kindly inform me you are welcome anytime right now,WELCOME ANYTIME,val
+CR05_aug_31,SPK_B,COURTESY,"Kindly inform me, You are welcome anytime if possible.",kindly inform me you are welcome anytime if possible,WELCOME ANYTIME,val
+CR05_aug_32,SPK_C,COURTESY,"May I ask, You are welcome anytime please.",may i ask you are welcome anytime please,WELCOME ANYTIME,val
+CR05_aug_33,SPK_D,COURTESY,"May I ask, You are welcome anytime thank you.",may i ask you are welcome anytime thank you,WELCOME ANYTIME,val
+CR05_aug_34,SPK_E,COURTESY,"May I ask, You are welcome anytime as soon as possible.",may i ask you are welcome anytime as soon as possible,WELCOME ANYTIME,val
+CR05_aug_35,SPK_F,COURTESY,"Pardon me, You are welcome anytime",pardon me you are welcome anytime,WELCOME ANYTIME,val
+CR05_aug_36,SPK_A,COURTESY,"Pardon me, You are welcome anytime right now.",pardon me you are welcome anytime right now,WELCOME ANYTIME,val
+CR05_aug_37,SPK_B,COURTESY,"Pardon me, You are welcome anytime if possible.",pardon me you are welcome anytime if possible,WELCOME ANYTIME,val
+CR05_aug_38,SPK_C,COURTESY,"Quick question, You are welcome anytime please.",quick question you are welcome anytime please,WELCOME ANYTIME,val
+CR05_aug_39,SPK_D,COURTESY,"Quick question, You are welcome anytime thank you.",quick question you are welcome anytime thank you,WELCOME ANYTIME,val
+CR05_aug_40,SPK_E,COURTESY,"Quick question, You are welcome anytime as soon as possible.",quick question you are welcome anytime as soon as possible,WELCOME ANYTIME,val
+CR05_aug_41,SPK_F,COURTESY,"Hey friend, You are welcome anytime",hey friend you are welcome anytime,WELCOME ANYTIME,val
+CR05_aug_42,SPK_A,COURTESY,"Hey friend, You are welcome anytime right now.",hey friend you are welcome anytime right now,WELCOME ANYTIME,val
+CR05_aug_43,SPK_B,COURTESY,"Hey friend, You are welcome anytime if possible.",hey friend you are welcome anytime if possible,WELCOME ANYTIME,val
+CR05_aug_44,SPK_C,COURTESY,"Listen, You are welcome anytime please.",listen you are welcome anytime please,WELCOME ANYTIME,val
+CR05_aug_45,SPK_D,COURTESY,"Listen, You are welcome anytime thank you.",listen you are welcome anytime thank you,WELCOME ANYTIME,val
+CR05_aug_46,SPK_E,COURTESY,"Listen, You are welcome anytime as soon as possible.",listen you are welcome anytime as soon as possible,WELCOME ANYTIME,val
+L005_orig,SPK_A,LOCATION,How do I reach the bus stand?,how do i reach the bus stand,BUS_STAND WHERE,val
+L005_aug_0,SPK_A,LOCATION,How do I reach the bus stand? right now.,how do i reach the bus stand right now,ME REACH BUS_STAND RIGHT NOW HOW,val
+L005_aug_1,SPK_B,LOCATION,How do I reach the bus stand? if possible.,how do i reach the bus stand if possible,ME REACH BUS_STAND IF POSSIBLE HOW,val
+L005_aug_2,SPK_C,LOCATION,"Excuse me, How do I reach the bus stand? please.",excuse me how do i reach the bus stand please,EXCUSE ME REACH BUS_STAND PLEASE HOW,val
+L005_aug_3,SPK_D,LOCATION,"Excuse me, How do I reach the bus stand? thank you.",excuse me how do i reach the bus stand thank you,EXCUSE ME REACH BUS_STAND THANK_YOU HOW,val
+L005_aug_4,SPK_E,LOCATION,"Excuse me, How do I reach the bus stand? as soon as possible.",excuse me how do i reach the bus stand as soon as possible,EXCUSE ME REACH BUS_STAND AS SOON AS POSSIBLE HOW,val
+L005_aug_5,SPK_F,LOCATION,"Hello, How do I reach the bus stand?",hello how do i reach the bus stand,HELLO ME REACH BUS_STAND HOW,val
+L005_aug_6,SPK_A,LOCATION,"Hello, How do I reach the bus stand? right now.",hello how do i reach the bus stand right now,HELLO ME REACH BUS_STAND RIGHT NOW HOW,val
+L005_aug_7,SPK_B,LOCATION,"Hello, How do I reach the bus stand? if possible.",hello how do i reach the bus stand if possible,HELLO ME REACH BUS_STAND IF POSSIBLE HOW,val
+L005_aug_8,SPK_C,LOCATION,"Sir, How do I reach the bus stand? please.",sir how do i reach the bus stand please,SIR ME REACH BUS_STAND PLEASE HOW,val
+L005_aug_9,SPK_D,LOCATION,"Sir, How do I reach the bus stand? thank you.",sir how do i reach the bus stand thank you,SIR ME REACH BUS_STAND THANK_YOU HOW,val
+L005_aug_10,SPK_E,LOCATION,"Sir, How do I reach the bus stand? as soon as possible.",sir how do i reach the bus stand as soon as possible,SIR ME REACH BUS_STAND AS SOON AS POSSIBLE HOW,val
+L005_aug_11,SPK_F,LOCATION,"Madam, How do I reach the bus stand?",madam how do i reach the bus stand,MADAM ME REACH BUS_STAND HOW,val
+L005_aug_12,SPK_A,LOCATION,"Madam, How do I reach the bus stand? right now.",madam how do i reach the bus stand right now,MADAM ME REACH BUS_STAND RIGHT NOW HOW,val
+L005_aug_13,SPK_B,LOCATION,"Madam, How do I reach the bus stand? if possible.",madam how do i reach the bus stand if possible,MADAM ME REACH BUS_STAND IF POSSIBLE HOW,val
+L005_aug_14,SPK_C,LOCATION,"Please tell me, How do I reach the bus stand? please.",please tell me how do i reach the bus stand please,PLEASE TELL ME REACH BUS_STAND HOW,val
+L005_aug_15,SPK_D,LOCATION,"Please tell me, How do I reach the bus stand? thank you.",please tell me how do i reach the bus stand thank you,PLEASE TELL ME REACH BUS_STAND THANK_YOU HOW,val
+L005_aug_16,SPK_E,LOCATION,"Please tell me, How do I reach the bus stand? as soon as possible.",please tell me how do i reach the bus stand as soon as possible,PLEASE TELL ME REACH BUS_STAND AS SOON AS POSSIBLE HOW,val
+L005_aug_17,SPK_F,LOCATION,"Can you tell me, How do I reach the bus stand?",can you tell me how do i reach the bus stand,YOU TELL ME REACH BUS_STAND HOW,val
+L005_aug_18,SPK_A,LOCATION,"Can you tell me, How do I reach the bus stand? right now.",can you tell me how do i reach the bus stand right now,YOU TELL ME REACH BUS_STAND RIGHT NOW HOW,val
+L005_aug_19,SPK_B,LOCATION,"Can you tell me, How do I reach the bus stand? if possible.",can you tell me how do i reach the bus stand if possible,YOU TELL ME REACH BUS_STAND IF POSSIBLE HOW,val
+L005_aug_20,SPK_C,LOCATION,"Could you tell me, How do I reach the bus stand? please.",could you tell me how do i reach the bus stand please,YOU TELL ME REACH BUS_STAND PLEASE HOW,val
+L005_aug_21,SPK_D,LOCATION,"Could you tell me, How do I reach the bus stand? thank you.",could you tell me how do i reach the bus stand thank you,YOU TELL ME REACH BUS_STAND THANK_YOU HOW,val
+L005_aug_22,SPK_E,LOCATION,"Could you tell me, How do I reach the bus stand? as soon as possible.",could you tell me how do i reach the bus stand as soon as possible,YOU TELL ME REACH BUS_STAND AS SOON AS POSSIBLE HOW,val
+L005_aug_23,SPK_F,LOCATION,"I would like to ask, How do I reach the bus stand?",i would like to ask how do i reach the bus stand,ME LIKE ASK REACH BUS_STAND HOW,val
+L005_aug_24,SPK_A,LOCATION,"I would like to ask, How do I reach the bus stand? right now.",i would like to ask how do i reach the bus stand right now,ME LIKE ASK REACH BUS_STAND RIGHT NOW HOW,val
+L005_aug_25,SPK_B,LOCATION,"I would like to ask, How do I reach the bus stand? if possible.",i would like to ask how do i reach the bus stand if possible,ME LIKE ASK REACH BUS_STAND IF POSSIBLE HOW,val
+L005_aug_26,SPK_C,LOCATION,"Do you know, How do I reach the bus stand? please.",do you know how do i reach the bus stand please,YOU UNDERSTAND ME REACH BUS_STAND PLEASE HOW,val
+L005_aug_27,SPK_D,LOCATION,"Do you know, How do I reach the bus stand? thank you.",do you know how do i reach the bus stand thank you,YOU UNDERSTAND ME REACH BUS_STAND THANK_YOU HOW,val
+L005_aug_28,SPK_E,LOCATION,"Do you know, How do I reach the bus stand? as soon as possible.",do you know how do i reach the bus stand as soon as possible,YOU UNDERSTAND ME REACH BUS_STAND AS SOON AS POSSIBLE HOW,val
+L005_aug_29,SPK_F,LOCATION,"Kindly inform me, How do I reach the bus stand?",kindly inform me how do i reach the bus stand,KINDLY INFORM ME REACH BUS_STAND HOW,val
+L005_aug_30,SPK_A,LOCATION,"Kindly inform me, How do I reach the bus stand? right now.",kindly inform me how do i reach the bus stand right now,KINDLY INFORM ME REACH BUS_STAND RIGHT NOW HOW,val
+L005_aug_31,SPK_B,LOCATION,"Kindly inform me, How do I reach the bus stand? if possible.",kindly inform me how do i reach the bus stand if possible,KINDLY INFORM ME REACH BUS_STAND IF POSSIBLE HOW,val
+L005_aug_32,SPK_C,LOCATION,"May I ask, How do I reach the bus stand? please.",may i ask how do i reach the bus stand please,ME ASK REACH BUS_STAND PLEASE HOW,val
+L005_aug_33,SPK_D,LOCATION,"May I ask, How do I reach the bus stand? thank you.",may i ask how do i reach the bus stand thank you,ME ASK REACH BUS_STAND THANK_YOU HOW,val
+L005_aug_34,SPK_E,LOCATION,"May I ask, How do I reach the bus stand? as soon as possible.",may i ask how do i reach the bus stand as soon as possible,ME ASK REACH BUS_STAND AS SOON AS POSSIBLE HOW,val
+L005_aug_35,SPK_F,LOCATION,"Pardon me, How do I reach the bus stand?",pardon me how do i reach the bus stand,PARDON ME REACH BUS_STAND HOW,val
+L005_aug_36,SPK_A,LOCATION,"Pardon me, How do I reach the bus stand? right now.",pardon me how do i reach the bus stand right now,PARDON ME REACH BUS_STAND RIGHT NOW HOW,val
+L005_aug_37,SPK_B,LOCATION,"Pardon me, How do I reach the bus stand? if possible.",pardon me how do i reach the bus stand if possible,PARDON ME REACH BUS_STAND IF POSSIBLE HOW,val
+L005_aug_38,SPK_C,LOCATION,"Quick question, How do I reach the bus stand? please.",quick question how do i reach the bus stand please,QUICK QUESTION ME REACH BUS_STAND PLEASE HOW,val
+L005_aug_39,SPK_D,LOCATION,"Quick question, How do I reach the bus stand? thank you.",quick question how do i reach the bus stand thank you,QUICK QUESTION ME REACH BUS_STAND THANK_YOU HOW,val
+L005_aug_40,SPK_E,LOCATION,"Quick question, How do I reach the bus stand? as soon as possible.",quick question how do i reach the bus stand as soon as possible,QUICK QUESTION ME REACH BUS_STAND AS SOON AS POSSIBLE HOW,val
+L005_aug_41,SPK_F,LOCATION,"Hey friend, How do I reach the bus stand?",hey friend how do i reach the bus stand,HELLO FRIEND ME REACH BUS_STAND HOW,val
+L005_aug_42,SPK_A,LOCATION,"Hey friend, How do I reach the bus stand? right now.",hey friend how do i reach the bus stand right now,HELLO FRIEND ME REACH BUS_STAND RIGHT NOW HOW,val
+L005_aug_43,SPK_B,LOCATION,"Hey friend, How do I reach the bus stand? if possible.",hey friend how do i reach the bus stand if possible,HELLO FRIEND ME REACH BUS_STAND IF POSSIBLE HOW,val
+L005_aug_44,SPK_C,LOCATION,"Listen, How do I reach the bus stand? please.",listen how do i reach the bus stand please,LISTEN ME REACH BUS_STAND PLEASE HOW,val
+L005_aug_45,SPK_D,LOCATION,"Listen, How do I reach the bus stand? thank you.",listen how do i reach the bus stand thank you,LISTEN ME REACH BUS_STAND THANK_YOU HOW,val
+L005_aug_46,SPK_E,LOCATION,"Listen, How do I reach the bus stand? as soon as possible.",listen how do i reach the bus stand as soon as possible,LISTEN ME REACH BUS_STAND AS SOON AS POSSIBLE HOW,val
+L011_orig,SPK_C,LOCATION,Where is the administrative office?,where is the administrative office,OFFICE ADMIN WHERE,val
+L011_aug_0,SPK_A,LOCATION,Where is the administrative office? right now.,where is the administrative office right now,ADMINISTRATIVE OFFICE RIGHT NOW WHERE,val
+L011_aug_1,SPK_B,LOCATION,Where is the administrative office? if possible.,where is the administrative office if possible,ADMINISTRATIVE OFFICE IF POSSIBLE WHERE,val
+L011_aug_2,SPK_C,LOCATION,"Excuse me, Where is the administrative office? please.",excuse me where is the administrative office please,EXCUSE ME ADMINISTRATIVE OFFICE PLEASE WHERE,val
+L011_aug_3,SPK_D,LOCATION,"Excuse me, Where is the administrative office? thank you.",excuse me where is the administrative office thank you,EXCUSE ME ADMINISTRATIVE OFFICE THANK_YOU WHERE,val
+L011_aug_4,SPK_E,LOCATION,"Excuse me, Where is the administrative office? as soon as possible.",excuse me where is the administrative office as soon as possible,EXCUSE ME ADMINISTRATIVE OFFICE AS SOON AS POSSIBLE WHERE,val
+L011_aug_5,SPK_F,LOCATION,"Hello, Where is the administrative office?",hello where is the administrative office,HELLO ADMINISTRATIVE OFFICE WHERE,val
+L011_aug_6,SPK_A,LOCATION,"Hello, Where is the administrative office? right now.",hello where is the administrative office right now,HELLO ADMINISTRATIVE OFFICE RIGHT NOW WHERE,val
+L011_aug_7,SPK_B,LOCATION,"Hello, Where is the administrative office? if possible.",hello where is the administrative office if possible,HELLO ADMINISTRATIVE OFFICE IF POSSIBLE WHERE,val
+L011_aug_8,SPK_C,LOCATION,"Sir, Where is the administrative office? please.",sir where is the administrative office please,SIR ADMINISTRATIVE OFFICE PLEASE WHERE,val
+L011_aug_9,SPK_D,LOCATION,"Sir, Where is the administrative office? thank you.",sir where is the administrative office thank you,SIR ADMINISTRATIVE OFFICE THANK_YOU WHERE,val
+L011_aug_10,SPK_E,LOCATION,"Sir, Where is the administrative office? as soon as possible.",sir where is the administrative office as soon as possible,SIR ADMINISTRATIVE OFFICE AS SOON AS POSSIBLE WHERE,val
+L011_aug_11,SPK_F,LOCATION,"Madam, Where is the administrative office?",madam where is the administrative office,MADAM ADMINISTRATIVE OFFICE WHERE,val
+L011_aug_12,SPK_A,LOCATION,"Madam, Where is the administrative office? right now.",madam where is the administrative office right now,MADAM ADMINISTRATIVE OFFICE RIGHT NOW WHERE,val
+L011_aug_13,SPK_B,LOCATION,"Madam, Where is the administrative office? if possible.",madam where is the administrative office if possible,MADAM ADMINISTRATIVE OFFICE IF POSSIBLE WHERE,val
+L011_aug_14,SPK_C,LOCATION,"Please tell me, Where is the administrative office? please.",please tell me where is the administrative office please,PLEASE TELL ME ADMINISTRATIVE OFFICE WHERE,val
+L011_aug_15,SPK_D,LOCATION,"Please tell me, Where is the administrative office? thank you.",please tell me where is the administrative office thank you,PLEASE TELL ME ADMINISTRATIVE OFFICE THANK_YOU WHERE,val
+L011_aug_16,SPK_E,LOCATION,"Please tell me, Where is the administrative office? as soon as possible.",please tell me where is the administrative office as soon as possible,PLEASE TELL ME ADMINISTRATIVE OFFICE AS SOON AS POSSIBLE WHERE,val
+L011_aug_17,SPK_F,LOCATION,"Can you tell me, Where is the administrative office?",can you tell me where is the administrative office,YOU TELL ME ADMINISTRATIVE OFFICE WHERE,val
+L011_aug_18,SPK_A,LOCATION,"Can you tell me, Where is the administrative office? right now.",can you tell me where is the administrative office right now,YOU TELL ME ADMINISTRATIVE OFFICE RIGHT NOW WHERE,val
+L011_aug_19,SPK_B,LOCATION,"Can you tell me, Where is the administrative office? if possible.",can you tell me where is the administrative office if possible,YOU TELL ME ADMINISTRATIVE OFFICE IF POSSIBLE WHERE,val
+L011_aug_20,SPK_C,LOCATION,"Could you tell me, Where is the administrative office? please.",could you tell me where is the administrative office please,YOU TELL ME ADMINISTRATIVE OFFICE PLEASE WHERE,val
+L011_aug_21,SPK_D,LOCATION,"Could you tell me, Where is the administrative office? thank you.",could you tell me where is the administrative office thank you,YOU TELL ME ADMINISTRATIVE OFFICE THANK_YOU WHERE,val
+L011_aug_22,SPK_E,LOCATION,"Could you tell me, Where is the administrative office? as soon as possible.",could you tell me where is the administrative office as soon as possible,YOU TELL ME ADMINISTRATIVE OFFICE AS SOON AS POSSIBLE WHERE,val
+L011_aug_23,SPK_F,LOCATION,"I would like to ask, Where is the administrative office?",i would like to ask where is the administrative office,ME LIKE ASK ADMINISTRATIVE OFFICE WHERE,val
+L011_aug_24,SPK_A,LOCATION,"I would like to ask, Where is the administrative office? right now.",i would like to ask where is the administrative office right now,ME LIKE ASK ADMINISTRATIVE OFFICE RIGHT NOW WHERE,val
+L011_aug_25,SPK_B,LOCATION,"I would like to ask, Where is the administrative office? if possible.",i would like to ask where is the administrative office if possible,ME LIKE ASK ADMINISTRATIVE OFFICE IF POSSIBLE WHERE,val
+L011_aug_26,SPK_C,LOCATION,"Do you know, Where is the administrative office? please.",do you know where is the administrative office please,YOU UNDERSTAND ADMINISTRATIVE OFFICE PLEASE WHERE,val
+L011_aug_27,SPK_D,LOCATION,"Do you know, Where is the administrative office? thank you.",do you know where is the administrative office thank you,YOU UNDERSTAND ADMINISTRATIVE OFFICE THANK_YOU WHERE,val
+L011_aug_28,SPK_E,LOCATION,"Do you know, Where is the administrative office? as soon as possible.",do you know where is the administrative office as soon as possible,YOU UNDERSTAND ADMINISTRATIVE OFFICE AS SOON AS POSSIBLE WHERE,val
+L011_aug_29,SPK_F,LOCATION,"Kindly inform me, Where is the administrative office?",kindly inform me where is the administrative office,KINDLY INFORM ME ADMINISTRATIVE OFFICE WHERE,val
+L011_aug_30,SPK_A,LOCATION,"Kindly inform me, Where is the administrative office? right now.",kindly inform me where is the administrative office right now,KINDLY INFORM ME ADMINISTRATIVE OFFICE RIGHT NOW WHERE,val
+L011_aug_31,SPK_B,LOCATION,"Kindly inform me, Where is the administrative office? if possible.",kindly inform me where is the administrative office if possible,KINDLY INFORM ME ADMINISTRATIVE OFFICE IF POSSIBLE WHERE,val
+L011_aug_32,SPK_C,LOCATION,"May I ask, Where is the administrative office? please.",may i ask where is the administrative office please,ME ASK ADMINISTRATIVE OFFICE PLEASE WHERE,val
+L011_aug_33,SPK_D,LOCATION,"May I ask, Where is the administrative office? thank you.",may i ask where is the administrative office thank you,ME ASK ADMINISTRATIVE OFFICE THANK_YOU WHERE,val
+L011_aug_34,SPK_E,LOCATION,"May I ask, Where is the administrative office? as soon as possible.",may i ask where is the administrative office as soon as possible,ME ASK ADMINISTRATIVE OFFICE AS SOON AS POSSIBLE WHERE,val
+L011_aug_35,SPK_F,LOCATION,"Pardon me, Where is the administrative office?",pardon me where is the administrative office,PARDON ME ADMINISTRATIVE OFFICE WHERE,val
+L011_aug_36,SPK_A,LOCATION,"Pardon me, Where is the administrative office? right now.",pardon me where is the administrative office right now,PARDON ME ADMINISTRATIVE OFFICE RIGHT NOW WHERE,val
+L011_aug_37,SPK_B,LOCATION,"Pardon me, Where is the administrative office? if possible.",pardon me where is the administrative office if possible,PARDON ME ADMINISTRATIVE OFFICE IF POSSIBLE WHERE,val
+L011_aug_38,SPK_C,LOCATION,"Quick question, Where is the administrative office? please.",quick question where is the administrative office please,QUICK QUESTION ADMINISTRATIVE OFFICE PLEASE WHERE,val
+L011_aug_39,SPK_D,LOCATION,"Quick question, Where is the administrative office? thank you.",quick question where is the administrative office thank you,QUICK QUESTION ADMINISTRATIVE OFFICE THANK_YOU WHERE,val
+L011_aug_40,SPK_E,LOCATION,"Quick question, Where is the administrative office? as soon as possible.",quick question where is the administrative office as soon as possible,QUICK QUESTION ADMINISTRATIVE OFFICE AS SOON AS POSSIBLE WHERE,val
+L011_aug_41,SPK_F,LOCATION,"Hey friend, Where is the administrative office?",hey friend where is the administrative office,HELLO FRIEND ADMINISTRATIVE OFFICE WHERE,val
+L011_aug_42,SPK_A,LOCATION,"Hey friend, Where is the administrative office? right now.",hey friend where is the administrative office right now,HELLO FRIEND ADMINISTRATIVE OFFICE RIGHT NOW WHERE,val
+L011_aug_43,SPK_B,LOCATION,"Hey friend, Where is the administrative office? if possible.",hey friend where is the administrative office if possible,HELLO FRIEND ADMINISTRATIVE OFFICE IF POSSIBLE WHERE,val
+L011_aug_44,SPK_C,LOCATION,"Listen, Where is the administrative office? please.",listen where is the administrative office please,LISTEN ADMINISTRATIVE OFFICE PLEASE WHERE,val
+L011_aug_45,SPK_D,LOCATION,"Listen, Where is the administrative office? thank you.",listen where is the administrative office thank you,LISTEN ADMINISTRATIVE OFFICE THANK_YOU WHERE,val
+L011_aug_46,SPK_E,LOCATION,"Listen, Where is the administrative office? as soon as possible.",listen where is the administrative office as soon as possible,LISTEN ADMINISTRATIVE OFFICE AS SOON AS POSSIBLE WHERE,val
+A004_orig,SPK_D,ASSISTANCE,Can you explain this again?,can you explain this again,AGAIN EXPLAIN PLEASE,val
+A004_aug_0,SPK_A,ASSISTANCE,Can you explain this again? right now.,can you explain this again right now,AGAIN EXPLAIN PLEASE,val
+A004_aug_1,SPK_B,ASSISTANCE,Can you explain this again? if possible.,can you explain this again if possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_2,SPK_C,ASSISTANCE,"Excuse me, Can you explain this again? please.",excuse me can you explain this again please,AGAIN EXPLAIN PLEASE,val
+A004_aug_3,SPK_D,ASSISTANCE,"Excuse me, Can you explain this again? thank you.",excuse me can you explain this again thank you,AGAIN EXPLAIN PLEASE,val
+A004_aug_4,SPK_E,ASSISTANCE,"Excuse me, Can you explain this again? as soon as possible.",excuse me can you explain this again as soon as possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_5,SPK_F,ASSISTANCE,"Hello, Can you explain this again?",hello can you explain this again,AGAIN EXPLAIN PLEASE,val
+A004_aug_6,SPK_A,ASSISTANCE,"Hello, Can you explain this again? right now.",hello can you explain this again right now,AGAIN EXPLAIN PLEASE,val
+A004_aug_7,SPK_B,ASSISTANCE,"Hello, Can you explain this again? if possible.",hello can you explain this again if possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_8,SPK_C,ASSISTANCE,"Sir, Can you explain this again? please.",sir can you explain this again please,AGAIN EXPLAIN PLEASE,val
+A004_aug_9,SPK_D,ASSISTANCE,"Sir, Can you explain this again? thank you.",sir can you explain this again thank you,AGAIN EXPLAIN PLEASE,val
+A004_aug_10,SPK_E,ASSISTANCE,"Sir, Can you explain this again? as soon as possible.",sir can you explain this again as soon as possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_11,SPK_F,ASSISTANCE,"Madam, Can you explain this again?",madam can you explain this again,AGAIN EXPLAIN PLEASE,val
+A004_aug_12,SPK_A,ASSISTANCE,"Madam, Can you explain this again? right now.",madam can you explain this again right now,AGAIN EXPLAIN PLEASE,val
+A004_aug_13,SPK_B,ASSISTANCE,"Madam, Can you explain this again? if possible.",madam can you explain this again if possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_14,SPK_C,ASSISTANCE,"Please tell me, Can you explain this again? please.",please tell me can you explain this again please,AGAIN EXPLAIN PLEASE,val
+A004_aug_15,SPK_D,ASSISTANCE,"Please tell me, Can you explain this again? thank you.",please tell me can you explain this again thank you,AGAIN EXPLAIN PLEASE,val
+A004_aug_16,SPK_E,ASSISTANCE,"Please tell me, Can you explain this again? as soon as possible.",please tell me can you explain this again as soon as possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_17,SPK_F,ASSISTANCE,"Can you tell me, Can you explain this again?",can you tell me can you explain this again,AGAIN EXPLAIN PLEASE,val
+A004_aug_18,SPK_A,ASSISTANCE,"Can you tell me, Can you explain this again? right now.",can you tell me can you explain this again right now,AGAIN EXPLAIN PLEASE,val
+A004_aug_19,SPK_B,ASSISTANCE,"Can you tell me, Can you explain this again? if possible.",can you tell me can you explain this again if possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_20,SPK_C,ASSISTANCE,"Could you tell me, Can you explain this again? please.",could you tell me can you explain this again please,AGAIN EXPLAIN PLEASE,val
+A004_aug_21,SPK_D,ASSISTANCE,"Could you tell me, Can you explain this again? thank you.",could you tell me can you explain this again thank you,AGAIN EXPLAIN PLEASE,val
+A004_aug_22,SPK_E,ASSISTANCE,"Could you tell me, Can you explain this again? as soon as possible.",could you tell me can you explain this again as soon as possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_23,SPK_F,ASSISTANCE,"I would like to ask, Can you explain this again?",i would like to ask can you explain this again,AGAIN EXPLAIN PLEASE,val
+A004_aug_24,SPK_A,ASSISTANCE,"I would like to ask, Can you explain this again? right now.",i would like to ask can you explain this again right now,AGAIN EXPLAIN PLEASE,val
+A004_aug_25,SPK_B,ASSISTANCE,"I would like to ask, Can you explain this again? if possible.",i would like to ask can you explain this again if possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_26,SPK_C,ASSISTANCE,"Do you know, Can you explain this again? please.",do you know can you explain this again please,AGAIN EXPLAIN PLEASE,val
+A004_aug_27,SPK_D,ASSISTANCE,"Do you know, Can you explain this again? thank you.",do you know can you explain this again thank you,AGAIN EXPLAIN PLEASE,val
+A004_aug_28,SPK_E,ASSISTANCE,"Do you know, Can you explain this again? as soon as possible.",do you know can you explain this again as soon as possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_29,SPK_F,ASSISTANCE,"Kindly inform me, Can you explain this again?",kindly inform me can you explain this again,AGAIN EXPLAIN PLEASE,val
+A004_aug_30,SPK_A,ASSISTANCE,"Kindly inform me, Can you explain this again? right now.",kindly inform me can you explain this again right now,AGAIN EXPLAIN PLEASE,val
+A004_aug_31,SPK_B,ASSISTANCE,"Kindly inform me, Can you explain this again? if possible.",kindly inform me can you explain this again if possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_32,SPK_C,ASSISTANCE,"May I ask, Can you explain this again? please.",may i ask can you explain this again please,AGAIN EXPLAIN PLEASE,val
+A004_aug_33,SPK_D,ASSISTANCE,"May I ask, Can you explain this again? thank you.",may i ask can you explain this again thank you,AGAIN EXPLAIN PLEASE,val
+A004_aug_34,SPK_E,ASSISTANCE,"May I ask, Can you explain this again? as soon as possible.",may i ask can you explain this again as soon as possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_35,SPK_F,ASSISTANCE,"Pardon me, Can you explain this again?",pardon me can you explain this again,AGAIN EXPLAIN PLEASE,val
+A004_aug_36,SPK_A,ASSISTANCE,"Pardon me, Can you explain this again? right now.",pardon me can you explain this again right now,AGAIN EXPLAIN PLEASE,val
+A004_aug_37,SPK_B,ASSISTANCE,"Pardon me, Can you explain this again? if possible.",pardon me can you explain this again if possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_38,SPK_C,ASSISTANCE,"Quick question, Can you explain this again? please.",quick question can you explain this again please,AGAIN EXPLAIN PLEASE,val
+A004_aug_39,SPK_D,ASSISTANCE,"Quick question, Can you explain this again? thank you.",quick question can you explain this again thank you,AGAIN EXPLAIN PLEASE,val
+A004_aug_40,SPK_E,ASSISTANCE,"Quick question, Can you explain this again? as soon as possible.",quick question can you explain this again as soon as possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_41,SPK_F,ASSISTANCE,"Hey friend, Can you explain this again?",hey friend can you explain this again,AGAIN EXPLAIN PLEASE,val
+A004_aug_42,SPK_A,ASSISTANCE,"Hey friend, Can you explain this again? right now.",hey friend can you explain this again right now,AGAIN EXPLAIN PLEASE,val
+A004_aug_43,SPK_B,ASSISTANCE,"Hey friend, Can you explain this again? if possible.",hey friend can you explain this again if possible,AGAIN EXPLAIN PLEASE,val
+A004_aug_44,SPK_C,ASSISTANCE,"Listen, Can you explain this again? please.",listen can you explain this again please,AGAIN EXPLAIN PLEASE,val
+A004_aug_45,SPK_D,ASSISTANCE,"Listen, Can you explain this again? thank you.",listen can you explain this again thank you,AGAIN EXPLAIN PLEASE,val
+A004_aug_46,SPK_E,ASSISTANCE,"Listen, Can you explain this again? as soon as possible.",listen can you explain this again as soon as possible,AGAIN EXPLAIN PLEASE,val
+A010_orig,SPK_B,ASSISTANCE,I need guidance with my registration.,i need guidance with my registration,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_0,SPK_A,ASSISTANCE,I need guidance with my registration right now.,i need guidance with my registration right now,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_1,SPK_B,ASSISTANCE,I need guidance with my registration if possible.,i need guidance with my registration if possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_2,SPK_C,ASSISTANCE,"Excuse me, I need guidance with my registration please.",excuse me i need guidance with my registration please,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_3,SPK_D,ASSISTANCE,"Excuse me, I need guidance with my registration thank you.",excuse me i need guidance with my registration thank you,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_4,SPK_E,ASSISTANCE,"Excuse me, I need guidance with my registration as soon as possible.",excuse me i need guidance with my registration as soon as possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_5,SPK_F,ASSISTANCE,"Hello, I need guidance with my registration",hello i need guidance with my registration,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_6,SPK_A,ASSISTANCE,"Hello, I need guidance with my registration right now.",hello i need guidance with my registration right now,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_7,SPK_B,ASSISTANCE,"Hello, I need guidance with my registration if possible.",hello i need guidance with my registration if possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_8,SPK_C,ASSISTANCE,"Sir, I need guidance with my registration please.",sir i need guidance with my registration please,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_9,SPK_D,ASSISTANCE,"Sir, I need guidance with my registration thank you.",sir i need guidance with my registration thank you,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_10,SPK_E,ASSISTANCE,"Sir, I need guidance with my registration as soon as possible.",sir i need guidance with my registration as soon as possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_11,SPK_F,ASSISTANCE,"Madam, I need guidance with my registration",madam i need guidance with my registration,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_12,SPK_A,ASSISTANCE,"Madam, I need guidance with my registration right now.",madam i need guidance with my registration right now,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_13,SPK_B,ASSISTANCE,"Madam, I need guidance with my registration if possible.",madam i need guidance with my registration if possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_14,SPK_C,ASSISTANCE,"Please tell me, I need guidance with my registration please.",please tell me i need guidance with my registration please,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_15,SPK_D,ASSISTANCE,"Please tell me, I need guidance with my registration thank you.",please tell me i need guidance with my registration thank you,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_16,SPK_E,ASSISTANCE,"Please tell me, I need guidance with my registration as soon as possible.",please tell me i need guidance with my registration as soon as possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_17,SPK_F,ASSISTANCE,"Can you tell me, I need guidance with my registration",can you tell me i need guidance with my registration,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_18,SPK_A,ASSISTANCE,"Can you tell me, I need guidance with my registration right now.",can you tell me i need guidance with my registration right now,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_19,SPK_B,ASSISTANCE,"Can you tell me, I need guidance with my registration if possible.",can you tell me i need guidance with my registration if possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_20,SPK_C,ASSISTANCE,"Could you tell me, I need guidance with my registration please.",could you tell me i need guidance with my registration please,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_21,SPK_D,ASSISTANCE,"Could you tell me, I need guidance with my registration thank you.",could you tell me i need guidance with my registration thank you,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_22,SPK_E,ASSISTANCE,"Could you tell me, I need guidance with my registration as soon as possible.",could you tell me i need guidance with my registration as soon as possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_23,SPK_F,ASSISTANCE,"I would like to ask, I need guidance with my registration",i would like to ask i need guidance with my registration,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_24,SPK_A,ASSISTANCE,"I would like to ask, I need guidance with my registration right now.",i would like to ask i need guidance with my registration right now,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_25,SPK_B,ASSISTANCE,"I would like to ask, I need guidance with my registration if possible.",i would like to ask i need guidance with my registration if possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_26,SPK_C,ASSISTANCE,"Do you know, I need guidance with my registration please.",do you know i need guidance with my registration please,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_27,SPK_D,ASSISTANCE,"Do you know, I need guidance with my registration thank you.",do you know i need guidance with my registration thank you,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_28,SPK_E,ASSISTANCE,"Do you know, I need guidance with my registration as soon as possible.",do you know i need guidance with my registration as soon as possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_29,SPK_F,ASSISTANCE,"Kindly inform me, I need guidance with my registration",kindly inform me i need guidance with my registration,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_30,SPK_A,ASSISTANCE,"Kindly inform me, I need guidance with my registration right now.",kindly inform me i need guidance with my registration right now,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_31,SPK_B,ASSISTANCE,"Kindly inform me, I need guidance with my registration if possible.",kindly inform me i need guidance with my registration if possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_32,SPK_C,ASSISTANCE,"May I ask, I need guidance with my registration please.",may i ask i need guidance with my registration please,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_33,SPK_D,ASSISTANCE,"May I ask, I need guidance with my registration thank you.",may i ask i need guidance with my registration thank you,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_34,SPK_E,ASSISTANCE,"May I ask, I need guidance with my registration as soon as possible.",may i ask i need guidance with my registration as soon as possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_35,SPK_F,ASSISTANCE,"Pardon me, I need guidance with my registration",pardon me i need guidance with my registration,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_36,SPK_A,ASSISTANCE,"Pardon me, I need guidance with my registration right now.",pardon me i need guidance with my registration right now,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_37,SPK_B,ASSISTANCE,"Pardon me, I need guidance with my registration if possible.",pardon me i need guidance with my registration if possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_38,SPK_C,ASSISTANCE,"Quick question, I need guidance with my registration please.",quick question i need guidance with my registration please,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_39,SPK_D,ASSISTANCE,"Quick question, I need guidance with my registration thank you.",quick question i need guidance with my registration thank you,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_40,SPK_E,ASSISTANCE,"Quick question, I need guidance with my registration as soon as possible.",quick question i need guidance with my registration as soon as possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_41,SPK_F,ASSISTANCE,"Hey friend, I need guidance with my registration",hey friend i need guidance with my registration,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_42,SPK_A,ASSISTANCE,"Hey friend, I need guidance with my registration right now.",hey friend i need guidance with my registration right now,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_43,SPK_B,ASSISTANCE,"Hey friend, I need guidance with my registration if possible.",hey friend i need guidance with my registration if possible,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_44,SPK_C,ASSISTANCE,"Listen, I need guidance with my registration please.",listen i need guidance with my registration please,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_45,SPK_D,ASSISTANCE,"Listen, I need guidance with my registration thank you.",listen i need guidance with my registration thank you,REGISTRATION GUIDANCE ME NEED,val
+A010_aug_46,SPK_E,ASSISTANCE,"Listen, I need guidance with my registration as soon as possible.",listen i need guidance with my registration as soon as possible,REGISTRATION GUIDANCE ME NEED,val
+E003_orig,SPK_A,EMERGENCY,Take him to the hospital urgently.,take him to the hospital urgently,HOSPITAL GO EMERGENCY,val
+E003_aug_0,SPK_A,EMERGENCY,Take him to the hospital urgently right now.,take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,val
+E003_aug_1,SPK_B,EMERGENCY,Take him to the hospital urgently if possible.,take him to the hospital urgently if possible,HOSPITAL GO EMERGENCY,val
+E003_aug_2,SPK_C,EMERGENCY,"Excuse me, Take him to the hospital urgently please.",excuse me take him to the hospital urgently please,HOSPITAL GO EMERGENCY,val
+E003_aug_3,SPK_D,EMERGENCY,"Excuse me, Take him to the hospital urgently thank you.",excuse me take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,val
+E003_aug_4,SPK_E,EMERGENCY,"Excuse me, Take him to the hospital urgently as soon as possible.",excuse me take him to the hospital urgently as soon as possible,HOSPITAL GO EMERGENCY,val
+E003_aug_5,SPK_F,EMERGENCY,"Hello, Take him to the hospital urgently",hello take him to the hospital urgently,HOSPITAL GO EMERGENCY,val
+E003_aug_6,SPK_A,EMERGENCY,"Hello, Take him to the hospital urgently right now.",hello take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,val
+E003_aug_7,SPK_B,EMERGENCY,"Hello, Take him to the hospital urgently if possible.",hello take him to the hospital urgently if possible,HOSPITAL GO EMERGENCY,val
+E003_aug_8,SPK_C,EMERGENCY,"Sir, Take him to the hospital urgently please.",sir take him to the hospital urgently please,HOSPITAL GO EMERGENCY,val
+E003_aug_9,SPK_D,EMERGENCY,"Sir, Take him to the hospital urgently thank you.",sir take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,val
+E003_aug_10,SPK_E,EMERGENCY,"Sir, Take him to the hospital urgently as soon as possible.",sir take him to the hospital urgently as soon as possible,HOSPITAL GO EMERGENCY,val
+E003_aug_11,SPK_F,EMERGENCY,"Madam, Take him to the hospital urgently",madam take him to the hospital urgently,HOSPITAL GO EMERGENCY,val
+E003_aug_12,SPK_A,EMERGENCY,"Madam, Take him to the hospital urgently right now.",madam take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,val
+E003_aug_13,SPK_B,EMERGENCY,"Madam, Take him to the hospital urgently if possible.",madam take him to the hospital urgently if possible,HOSPITAL GO EMERGENCY,val
+E003_aug_14,SPK_C,EMERGENCY,"Please tell me, Take him to the hospital urgently please.",please tell me take him to the hospital urgently please,HOSPITAL GO EMERGENCY,val
+E003_aug_15,SPK_D,EMERGENCY,"Please tell me, Take him to the hospital urgently thank you.",please tell me take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,val
+E003_aug_16,SPK_E,EMERGENCY,"Please tell me, Take him to the hospital urgently as soon as possible.",please tell me take him to the hospital urgently as soon as possible,HOSPITAL GO EMERGENCY,val
+E003_aug_17,SPK_F,EMERGENCY,"Can you tell me, Take him to the hospital urgently",can you tell me take him to the hospital urgently,HOSPITAL GO EMERGENCY,val
+E003_aug_18,SPK_A,EMERGENCY,"Can you tell me, Take him to the hospital urgently right now.",can you tell me take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,val
+E003_aug_19,SPK_B,EMERGENCY,"Can you tell me, Take him to the hospital urgently if possible.",can you tell me take him to the hospital urgently if possible,HOSPITAL GO EMERGENCY,val
+E003_aug_20,SPK_C,EMERGENCY,"Could you tell me, Take him to the hospital urgently please.",could you tell me take him to the hospital urgently please,HOSPITAL GO EMERGENCY,val
+E003_aug_21,SPK_D,EMERGENCY,"Could you tell me, Take him to the hospital urgently thank you.",could you tell me take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,val
+E003_aug_22,SPK_E,EMERGENCY,"Could you tell me, Take him to the hospital urgently as soon as possible.",could you tell me take him to the hospital urgently as soon as possible,HOSPITAL GO EMERGENCY,val
+E003_aug_23,SPK_F,EMERGENCY,"I would like to ask, Take him to the hospital urgently",i would like to ask take him to the hospital urgently,HOSPITAL GO EMERGENCY,val
+E003_aug_24,SPK_A,EMERGENCY,"I would like to ask, Take him to the hospital urgently right now.",i would like to ask take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,val
+E003_aug_25,SPK_B,EMERGENCY,"I would like to ask, Take him to the hospital urgently if possible.",i would like to ask take him to the hospital urgently if possible,HOSPITAL GO EMERGENCY,val
+E003_aug_26,SPK_C,EMERGENCY,"Do you know, Take him to the hospital urgently please.",do you know take him to the hospital urgently please,HOSPITAL GO EMERGENCY,val
+E003_aug_27,SPK_D,EMERGENCY,"Do you know, Take him to the hospital urgently thank you.",do you know take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,val
+E003_aug_28,SPK_E,EMERGENCY,"Do you know, Take him to the hospital urgently as soon as possible.",do you know take him to the hospital urgently as soon as possible,HOSPITAL GO EMERGENCY,val
+E003_aug_29,SPK_F,EMERGENCY,"Kindly inform me, Take him to the hospital urgently",kindly inform me take him to the hospital urgently,HOSPITAL GO EMERGENCY,val
+E003_aug_30,SPK_A,EMERGENCY,"Kindly inform me, Take him to the hospital urgently right now.",kindly inform me take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,val
+E003_aug_31,SPK_B,EMERGENCY,"Kindly inform me, Take him to the hospital urgently if possible.",kindly inform me take him to the hospital urgently if possible,HOSPITAL GO EMERGENCY,val
+E003_aug_32,SPK_C,EMERGENCY,"May I ask, Take him to the hospital urgently please.",may i ask take him to the hospital urgently please,HOSPITAL GO EMERGENCY,val
+E003_aug_33,SPK_D,EMERGENCY,"May I ask, Take him to the hospital urgently thank you.",may i ask take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,val
+E003_aug_34,SPK_E,EMERGENCY,"May I ask, Take him to the hospital urgently as soon as possible.",may i ask take him to the hospital urgently as soon as possible,HOSPITAL GO EMERGENCY,val
+E003_aug_35,SPK_F,EMERGENCY,"Pardon me, Take him to the hospital urgently",pardon me take him to the hospital urgently,HOSPITAL GO EMERGENCY,val
+E003_aug_36,SPK_A,EMERGENCY,"Pardon me, Take him to the hospital urgently right now.",pardon me take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,val
+E003_aug_37,SPK_B,EMERGENCY,"Pardon me, Take him to the hospital urgently if possible.",pardon me take him to the hospital urgently if possible,HOSPITAL GO EMERGENCY,val
+E003_aug_38,SPK_C,EMERGENCY,"Quick question, Take him to the hospital urgently please.",quick question take him to the hospital urgently please,HOSPITAL GO EMERGENCY,val
+E003_aug_39,SPK_D,EMERGENCY,"Quick question, Take him to the hospital urgently thank you.",quick question take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,val
+E003_aug_40,SPK_E,EMERGENCY,"Quick question, Take him to the hospital urgently as soon as possible.",quick question take him to the hospital urgently as soon as possible,HOSPITAL GO EMERGENCY,val
+E003_aug_41,SPK_F,EMERGENCY,"Hey friend, Take him to the hospital urgently",hey friend take him to the hospital urgently,HOSPITAL GO EMERGENCY,val
+E003_aug_42,SPK_A,EMERGENCY,"Hey friend, Take him to the hospital urgently right now.",hey friend take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,val
+E003_aug_43,SPK_B,EMERGENCY,"Hey friend, Take him to the hospital urgently if possible.",hey friend take him to the hospital urgently if possible,HOSPITAL GO EMERGENCY,val
+E003_aug_44,SPK_C,EMERGENCY,"Listen, Take him to the hospital urgently please.",listen take him to the hospital urgently please,HOSPITAL GO EMERGENCY,val
+E003_aug_45,SPK_D,EMERGENCY,"Listen, Take him to the hospital urgently thank you.",listen take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,val
+E003_aug_46,SPK_E,EMERGENCY,"Listen, Take him to the hospital urgently as soon as possible.",listen take him to the hospital urgently as soon as possible,HOSPITAL GO EMERGENCY,val
+E010_orig,SPK_D,EMERGENCY,Where can I buy emergency medicine?,where can i buy emergency medicine,MEDICINE EMERGENCY BUY WHERE,val
+E010_aug_0,SPK_A,EMERGENCY,Where can I buy emergency medicine? right now.,where can i buy emergency medicine right now,ME BUY EMERGENCY MEDICINE RIGHT NOW WHERE,val
+E010_aug_1,SPK_B,EMERGENCY,Where can I buy emergency medicine? if possible.,where can i buy emergency medicine if possible,ME BUY EMERGENCY MEDICINE IF POSSIBLE WHERE,val
+E010_aug_2,SPK_C,EMERGENCY,"Excuse me, Where can I buy emergency medicine? please.",excuse me where can i buy emergency medicine please,EXCUSE ME BUY EMERGENCY MEDICINE PLEASE WHERE,val
+E010_aug_3,SPK_D,EMERGENCY,"Excuse me, Where can I buy emergency medicine? thank you.",excuse me where can i buy emergency medicine thank you,EXCUSE ME BUY EMERGENCY MEDICINE THANK_YOU WHERE,val
+E010_aug_4,SPK_E,EMERGENCY,"Excuse me, Where can I buy emergency medicine? as soon as possible.",excuse me where can i buy emergency medicine as soon as possible,EXCUSE ME BUY EMERGENCY MEDICINE AS SOON AS POSSIBLE WHERE,val
+E010_aug_5,SPK_F,EMERGENCY,"Hello, Where can I buy emergency medicine?",hello where can i buy emergency medicine,HELLO ME BUY EMERGENCY MEDICINE WHERE,val
+E010_aug_6,SPK_A,EMERGENCY,"Hello, Where can I buy emergency medicine? right now.",hello where can i buy emergency medicine right now,HELLO ME BUY EMERGENCY MEDICINE RIGHT NOW WHERE,val
+E010_aug_7,SPK_B,EMERGENCY,"Hello, Where can I buy emergency medicine? if possible.",hello where can i buy emergency medicine if possible,HELLO ME BUY EMERGENCY MEDICINE IF POSSIBLE WHERE,val
+E010_aug_8,SPK_C,EMERGENCY,"Sir, Where can I buy emergency medicine? please.",sir where can i buy emergency medicine please,SIR ME BUY EMERGENCY MEDICINE PLEASE WHERE,val
+E010_aug_9,SPK_D,EMERGENCY,"Sir, Where can I buy emergency medicine? thank you.",sir where can i buy emergency medicine thank you,SIR ME BUY EMERGENCY MEDICINE THANK_YOU WHERE,val
+E010_aug_10,SPK_E,EMERGENCY,"Sir, Where can I buy emergency medicine? as soon as possible.",sir where can i buy emergency medicine as soon as possible,SIR ME BUY EMERGENCY MEDICINE AS SOON AS POSSIBLE WHERE,val
+E010_aug_11,SPK_F,EMERGENCY,"Madam, Where can I buy emergency medicine?",madam where can i buy emergency medicine,MADAM ME BUY EMERGENCY MEDICINE WHERE,val
+E010_aug_12,SPK_A,EMERGENCY,"Madam, Where can I buy emergency medicine? right now.",madam where can i buy emergency medicine right now,MADAM ME BUY EMERGENCY MEDICINE RIGHT NOW WHERE,val
+E010_aug_13,SPK_B,EMERGENCY,"Madam, Where can I buy emergency medicine? if possible.",madam where can i buy emergency medicine if possible,MADAM ME BUY EMERGENCY MEDICINE IF POSSIBLE WHERE,val
+E010_aug_14,SPK_C,EMERGENCY,"Please tell me, Where can I buy emergency medicine? please.",please tell me where can i buy emergency medicine please,PLEASE TELL ME BUY EMERGENCY MEDICINE WHERE,val
+E010_aug_15,SPK_D,EMERGENCY,"Please tell me, Where can I buy emergency medicine? thank you.",please tell me where can i buy emergency medicine thank you,PLEASE TELL ME BUY EMERGENCY MEDICINE THANK_YOU WHERE,val
+E010_aug_16,SPK_E,EMERGENCY,"Please tell me, Where can I buy emergency medicine? as soon as possible.",please tell me where can i buy emergency medicine as soon as possible,PLEASE TELL ME BUY EMERGENCY MEDICINE AS SOON AS POSSIBLE WHERE,val
+E010_aug_17,SPK_F,EMERGENCY,"Can you tell me, Where can I buy emergency medicine?",can you tell me where can i buy emergency medicine,YOU TELL ME BUY EMERGENCY MEDICINE WHERE,val
+E010_aug_18,SPK_A,EMERGENCY,"Can you tell me, Where can I buy emergency medicine? right now.",can you tell me where can i buy emergency medicine right now,YOU TELL ME BUY EMERGENCY MEDICINE RIGHT NOW WHERE,val
+E010_aug_19,SPK_B,EMERGENCY,"Can you tell me, Where can I buy emergency medicine? if possible.",can you tell me where can i buy emergency medicine if possible,YOU TELL ME BUY EMERGENCY MEDICINE IF POSSIBLE WHERE,val
+E010_aug_20,SPK_C,EMERGENCY,"Could you tell me, Where can I buy emergency medicine? please.",could you tell me where can i buy emergency medicine please,YOU TELL ME BUY EMERGENCY MEDICINE PLEASE WHERE,val
+E010_aug_21,SPK_D,EMERGENCY,"Could you tell me, Where can I buy emergency medicine? thank you.",could you tell me where can i buy emergency medicine thank you,YOU TELL ME BUY EMERGENCY MEDICINE THANK_YOU WHERE,val
+E010_aug_22,SPK_E,EMERGENCY,"Could you tell me, Where can I buy emergency medicine? as soon as possible.",could you tell me where can i buy emergency medicine as soon as possible,YOU TELL ME BUY EMERGENCY MEDICINE AS SOON AS POSSIBLE WHERE,val
+E010_aug_23,SPK_F,EMERGENCY,"I would like to ask, Where can I buy emergency medicine?",i would like to ask where can i buy emergency medicine,ME LIKE ASK BUY EMERGENCY MEDICINE WHERE,val
+E010_aug_24,SPK_A,EMERGENCY,"I would like to ask, Where can I buy emergency medicine? right now.",i would like to ask where can i buy emergency medicine right now,ME LIKE ASK BUY EMERGENCY MEDICINE RIGHT NOW WHERE,val
+E010_aug_25,SPK_B,EMERGENCY,"I would like to ask, Where can I buy emergency medicine? if possible.",i would like to ask where can i buy emergency medicine if possible,ME LIKE ASK BUY EMERGENCY MEDICINE IF POSSIBLE WHERE,val
+E010_aug_26,SPK_C,EMERGENCY,"Do you know, Where can I buy emergency medicine? please.",do you know where can i buy emergency medicine please,YOU UNDERSTAND ME BUY EMERGENCY MEDICINE PLEASE WHERE,val
+E010_aug_27,SPK_D,EMERGENCY,"Do you know, Where can I buy emergency medicine? thank you.",do you know where can i buy emergency medicine thank you,YOU UNDERSTAND ME BUY EMERGENCY MEDICINE THANK_YOU WHERE,val
+E010_aug_28,SPK_E,EMERGENCY,"Do you know, Where can I buy emergency medicine? as soon as possible.",do you know where can i buy emergency medicine as soon as possible,YOU UNDERSTAND ME BUY EMERGENCY MEDICINE AS SOON AS POSSIBLE WHERE,val
+E010_aug_29,SPK_F,EMERGENCY,"Kindly inform me, Where can I buy emergency medicine?",kindly inform me where can i buy emergency medicine,KINDLY INFORM ME BUY EMERGENCY MEDICINE WHERE,val
+E010_aug_30,SPK_A,EMERGENCY,"Kindly inform me, Where can I buy emergency medicine? right now.",kindly inform me where can i buy emergency medicine right now,KINDLY INFORM ME BUY EMERGENCY MEDICINE RIGHT NOW WHERE,val
+E010_aug_31,SPK_B,EMERGENCY,"Kindly inform me, Where can I buy emergency medicine? if possible.",kindly inform me where can i buy emergency medicine if possible,KINDLY INFORM ME BUY EMERGENCY MEDICINE IF POSSIBLE WHERE,val
+E010_aug_32,SPK_C,EMERGENCY,"May I ask, Where can I buy emergency medicine? please.",may i ask where can i buy emergency medicine please,ME ASK BUY EMERGENCY MEDICINE PLEASE WHERE,val
+E010_aug_33,SPK_D,EMERGENCY,"May I ask, Where can I buy emergency medicine? thank you.",may i ask where can i buy emergency medicine thank you,ME ASK BUY EMERGENCY MEDICINE THANK_YOU WHERE,val
+E010_aug_34,SPK_E,EMERGENCY,"May I ask, Where can I buy emergency medicine? as soon as possible.",may i ask where can i buy emergency medicine as soon as possible,ME ASK BUY EMERGENCY MEDICINE AS SOON AS POSSIBLE WHERE,val
+E010_aug_35,SPK_F,EMERGENCY,"Pardon me, Where can I buy emergency medicine?",pardon me where can i buy emergency medicine,PARDON ME BUY EMERGENCY MEDICINE WHERE,val
+E010_aug_36,SPK_A,EMERGENCY,"Pardon me, Where can I buy emergency medicine? right now.",pardon me where can i buy emergency medicine right now,PARDON ME BUY EMERGENCY MEDICINE RIGHT NOW WHERE,val
+E010_aug_37,SPK_B,EMERGENCY,"Pardon me, Where can I buy emergency medicine? if possible.",pardon me where can i buy emergency medicine if possible,PARDON ME BUY EMERGENCY MEDICINE IF POSSIBLE WHERE,val
+E010_aug_38,SPK_C,EMERGENCY,"Quick question, Where can I buy emergency medicine? please.",quick question where can i buy emergency medicine please,QUICK QUESTION ME BUY EMERGENCY MEDICINE PLEASE WHERE,val
+E010_aug_39,SPK_D,EMERGENCY,"Quick question, Where can I buy emergency medicine? thank you.",quick question where can i buy emergency medicine thank you,QUICK QUESTION ME BUY EMERGENCY MEDICINE THANK_YOU WHERE,val
+E010_aug_40,SPK_E,EMERGENCY,"Quick question, Where can I buy emergency medicine? as soon as possible.",quick question where can i buy emergency medicine as soon as possible,QUICK QUESTION ME BUY EMERGENCY MEDICINE AS SOON AS POSSIBLE WHERE,val
+E010_aug_41,SPK_F,EMERGENCY,"Hey friend, Where can I buy emergency medicine?",hey friend where can i buy emergency medicine,HELLO FRIEND ME BUY EMERGENCY MEDICINE WHERE,val
+E010_aug_42,SPK_A,EMERGENCY,"Hey friend, Where can I buy emergency medicine? right now.",hey friend where can i buy emergency medicine right now,HELLO FRIEND ME BUY EMERGENCY MEDICINE RIGHT NOW WHERE,val
+E010_aug_43,SPK_B,EMERGENCY,"Hey friend, Where can I buy emergency medicine? if possible.",hey friend where can i buy emergency medicine if possible,HELLO FRIEND ME BUY EMERGENCY MEDICINE IF POSSIBLE WHERE,val
+E010_aug_44,SPK_C,EMERGENCY,"Listen, Where can I buy emergency medicine? please.",listen where can i buy emergency medicine please,LISTEN ME BUY EMERGENCY MEDICINE PLEASE WHERE,val
+E010_aug_45,SPK_D,EMERGENCY,"Listen, Where can I buy emergency medicine? thank you.",listen where can i buy emergency medicine thank you,LISTEN ME BUY EMERGENCY MEDICINE THANK_YOU WHERE,val
+E010_aug_46,SPK_E,EMERGENCY,"Listen, Where can I buy emergency medicine? as soon as possible.",listen where can i buy emergency medicine as soon as possible,LISTEN ME BUY EMERGENCY MEDICINE AS SOON AS POSSIBLE WHERE,val
+ED04_orig,SPK_D,EDUCATION,Where is our teacher today?,where is our teacher today,TODAY TEACHER WHERE,val
+ED04_aug_0,SPK_A,EDUCATION,Where is our teacher today? right now.,where is our teacher today right now,WE TEACHER TODAY RIGHT NOW WHERE,val
+ED04_aug_1,SPK_B,EDUCATION,Where is our teacher today? if possible.,where is our teacher today if possible,WE TEACHER TODAY IF POSSIBLE WHERE,val
+ED04_aug_2,SPK_C,EDUCATION,"Excuse me, Where is our teacher today? please.",excuse me where is our teacher today please,EXCUSE ME WE TEACHER TODAY PLEASE WHERE,val
+ED04_aug_3,SPK_D,EDUCATION,"Excuse me, Where is our teacher today? thank you.",excuse me where is our teacher today thank you,EXCUSE ME WE TEACHER TODAY THANK_YOU WHERE,val
+ED04_aug_4,SPK_E,EDUCATION,"Excuse me, Where is our teacher today? as soon as possible.",excuse me where is our teacher today as soon as possible,EXCUSE ME WE TEACHER TODAY AS SOON AS POSSIBLE WHERE,val
+ED04_aug_5,SPK_F,EDUCATION,"Hello, Where is our teacher today?",hello where is our teacher today,HELLO WE TEACHER TODAY WHERE,val
+ED04_aug_6,SPK_A,EDUCATION,"Hello, Where is our teacher today? right now.",hello where is our teacher today right now,HELLO WE TEACHER TODAY RIGHT NOW WHERE,val
+ED04_aug_7,SPK_B,EDUCATION,"Hello, Where is our teacher today? if possible.",hello where is our teacher today if possible,HELLO WE TEACHER TODAY IF POSSIBLE WHERE,val
+ED04_aug_8,SPK_C,EDUCATION,"Sir, Where is our teacher today? please.",sir where is our teacher today please,SIR WE TEACHER TODAY PLEASE WHERE,val
+ED04_aug_9,SPK_D,EDUCATION,"Sir, Where is our teacher today? thank you.",sir where is our teacher today thank you,SIR WE TEACHER TODAY THANK_YOU WHERE,val
+ED04_aug_10,SPK_E,EDUCATION,"Sir, Where is our teacher today? as soon as possible.",sir where is our teacher today as soon as possible,SIR WE TEACHER TODAY AS SOON AS POSSIBLE WHERE,val
+ED04_aug_11,SPK_F,EDUCATION,"Madam, Where is our teacher today?",madam where is our teacher today,MADAM WE TEACHER TODAY WHERE,val
+ED04_aug_12,SPK_A,EDUCATION,"Madam, Where is our teacher today? right now.",madam where is our teacher today right now,MADAM WE TEACHER TODAY RIGHT NOW WHERE,val
+ED04_aug_13,SPK_B,EDUCATION,"Madam, Where is our teacher today? if possible.",madam where is our teacher today if possible,MADAM WE TEACHER TODAY IF POSSIBLE WHERE,val
+ED04_aug_14,SPK_C,EDUCATION,"Please tell me, Where is our teacher today? please.",please tell me where is our teacher today please,PLEASE TELL ME WE TEACHER TODAY WHERE,val
+ED04_aug_15,SPK_D,EDUCATION,"Please tell me, Where is our teacher today? thank you.",please tell me where is our teacher today thank you,PLEASE TELL ME WE TEACHER TODAY THANK_YOU WHERE,val
+ED04_aug_16,SPK_E,EDUCATION,"Please tell me, Where is our teacher today? as soon as possible.",please tell me where is our teacher today as soon as possible,PLEASE TELL ME WE TEACHER TODAY AS SOON AS POSSIBLE WHERE,val
+ED04_aug_17,SPK_F,EDUCATION,"Can you tell me, Where is our teacher today?",can you tell me where is our teacher today,YOU TELL ME WE TEACHER TODAY WHERE,val
+ED04_aug_18,SPK_A,EDUCATION,"Can you tell me, Where is our teacher today? right now.",can you tell me where is our teacher today right now,YOU TELL ME WE TEACHER TODAY RIGHT NOW WHERE,val
+ED04_aug_19,SPK_B,EDUCATION,"Can you tell me, Where is our teacher today? if possible.",can you tell me where is our teacher today if possible,YOU TELL ME WE TEACHER TODAY IF POSSIBLE WHERE,val
+ED04_aug_20,SPK_C,EDUCATION,"Could you tell me, Where is our teacher today? please.",could you tell me where is our teacher today please,YOU TELL ME WE TEACHER TODAY PLEASE WHERE,val
+ED04_aug_21,SPK_D,EDUCATION,"Could you tell me, Where is our teacher today? thank you.",could you tell me where is our teacher today thank you,YOU TELL ME WE TEACHER TODAY THANK_YOU WHERE,val
+ED04_aug_22,SPK_E,EDUCATION,"Could you tell me, Where is our teacher today? as soon as possible.",could you tell me where is our teacher today as soon as possible,YOU TELL ME WE TEACHER TODAY AS SOON AS POSSIBLE WHERE,val
+ED04_aug_23,SPK_F,EDUCATION,"I would like to ask, Where is our teacher today?",i would like to ask where is our teacher today,ME LIKE ASK WE TEACHER TODAY WHERE,val
+ED04_aug_24,SPK_A,EDUCATION,"I would like to ask, Where is our teacher today? right now.",i would like to ask where is our teacher today right now,ME LIKE ASK WE TEACHER TODAY RIGHT NOW WHERE,val
+ED04_aug_25,SPK_B,EDUCATION,"I would like to ask, Where is our teacher today? if possible.",i would like to ask where is our teacher today if possible,ME LIKE ASK WE TEACHER TODAY IF POSSIBLE WHERE,val
+ED04_aug_26,SPK_C,EDUCATION,"Do you know, Where is our teacher today? please.",do you know where is our teacher today please,YOU UNDERSTAND WE TEACHER TODAY PLEASE WHERE,val
+ED04_aug_27,SPK_D,EDUCATION,"Do you know, Where is our teacher today? thank you.",do you know where is our teacher today thank you,YOU UNDERSTAND WE TEACHER TODAY THANK_YOU WHERE,val
+ED04_aug_28,SPK_E,EDUCATION,"Do you know, Where is our teacher today? as soon as possible.",do you know where is our teacher today as soon as possible,YOU UNDERSTAND WE TEACHER TODAY AS SOON AS POSSIBLE WHERE,val
+ED04_aug_29,SPK_F,EDUCATION,"Kindly inform me, Where is our teacher today?",kindly inform me where is our teacher today,KINDLY INFORM ME WE TEACHER TODAY WHERE,val
+ED04_aug_30,SPK_A,EDUCATION,"Kindly inform me, Where is our teacher today? right now.",kindly inform me where is our teacher today right now,KINDLY INFORM ME WE TEACHER TODAY RIGHT NOW WHERE,val
+ED04_aug_31,SPK_B,EDUCATION,"Kindly inform me, Where is our teacher today? if possible.",kindly inform me where is our teacher today if possible,KINDLY INFORM ME WE TEACHER TODAY IF POSSIBLE WHERE,val
+ED04_aug_32,SPK_C,EDUCATION,"May I ask, Where is our teacher today? please.",may i ask where is our teacher today please,ME ASK WE TEACHER TODAY PLEASE WHERE,val
+ED04_aug_33,SPK_D,EDUCATION,"May I ask, Where is our teacher today? thank you.",may i ask where is our teacher today thank you,ME ASK WE TEACHER TODAY THANK_YOU WHERE,val
+ED04_aug_34,SPK_E,EDUCATION,"May I ask, Where is our teacher today? as soon as possible.",may i ask where is our teacher today as soon as possible,ME ASK WE TEACHER TODAY AS SOON AS POSSIBLE WHERE,val
+ED04_aug_35,SPK_F,EDUCATION,"Pardon me, Where is our teacher today?",pardon me where is our teacher today,PARDON ME WE TEACHER TODAY WHERE,val
+ED04_aug_36,SPK_A,EDUCATION,"Pardon me, Where is our teacher today? right now.",pardon me where is our teacher today right now,PARDON ME WE TEACHER TODAY RIGHT NOW WHERE,val
+ED04_aug_37,SPK_B,EDUCATION,"Pardon me, Where is our teacher today? if possible.",pardon me where is our teacher today if possible,PARDON ME WE TEACHER TODAY IF POSSIBLE WHERE,val
+ED04_aug_38,SPK_C,EDUCATION,"Quick question, Where is our teacher today? please.",quick question where is our teacher today please,QUICK QUESTION WE TEACHER TODAY PLEASE WHERE,val
+ED04_aug_39,SPK_D,EDUCATION,"Quick question, Where is our teacher today? thank you.",quick question where is our teacher today thank you,QUICK QUESTION WE TEACHER TODAY THANK_YOU WHERE,val
+ED04_aug_40,SPK_E,EDUCATION,"Quick question, Where is our teacher today? as soon as possible.",quick question where is our teacher today as soon as possible,QUICK QUESTION WE TEACHER TODAY AS SOON AS POSSIBLE WHERE,val
+ED04_aug_41,SPK_F,EDUCATION,"Hey friend, Where is our teacher today?",hey friend where is our teacher today,HELLO FRIEND WE TEACHER TODAY WHERE,val
+ED04_aug_42,SPK_A,EDUCATION,"Hey friend, Where is our teacher today? right now.",hey friend where is our teacher today right now,HELLO FRIEND WE TEACHER TODAY RIGHT NOW WHERE,val
+ED04_aug_43,SPK_B,EDUCATION,"Hey friend, Where is our teacher today? if possible.",hey friend where is our teacher today if possible,HELLO FRIEND WE TEACHER TODAY IF POSSIBLE WHERE,val
+ED04_aug_44,SPK_C,EDUCATION,"Listen, Where is our teacher today? please.",listen where is our teacher today please,LISTEN WE TEACHER TODAY PLEASE WHERE,val
+ED04_aug_45,SPK_D,EDUCATION,"Listen, Where is our teacher today? thank you.",listen where is our teacher today thank you,LISTEN WE TEACHER TODAY THANK_YOU WHERE,val
+ED04_aug_46,SPK_E,EDUCATION,"Listen, Where is our teacher today? as soon as possible.",listen where is our teacher today as soon as possible,LISTEN WE TEACHER TODAY AS SOON AS POSSIBLE WHERE,val
+ED010_orig,SPK_B,EDUCATION,Which chapter are we reading today?,which chapter are we reading today,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_0,SPK_A,EDUCATION,Which chapter are we reading today? right now.,which chapter are we reading today right now,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_1,SPK_B,EDUCATION,Which chapter are we reading today? if possible.,which chapter are we reading today if possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_2,SPK_C,EDUCATION,"Excuse me, Which chapter are we reading today? please.",excuse me which chapter are we reading today please,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_3,SPK_D,EDUCATION,"Excuse me, Which chapter are we reading today? thank you.",excuse me which chapter are we reading today thank you,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_4,SPK_E,EDUCATION,"Excuse me, Which chapter are we reading today? as soon as possible.",excuse me which chapter are we reading today as soon as possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_5,SPK_F,EDUCATION,"Hello, Which chapter are we reading today?",hello which chapter are we reading today,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_6,SPK_A,EDUCATION,"Hello, Which chapter are we reading today? right now.",hello which chapter are we reading today right now,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_7,SPK_B,EDUCATION,"Hello, Which chapter are we reading today? if possible.",hello which chapter are we reading today if possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_8,SPK_C,EDUCATION,"Sir, Which chapter are we reading today? please.",sir which chapter are we reading today please,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_9,SPK_D,EDUCATION,"Sir, Which chapter are we reading today? thank you.",sir which chapter are we reading today thank you,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_10,SPK_E,EDUCATION,"Sir, Which chapter are we reading today? as soon as possible.",sir which chapter are we reading today as soon as possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_11,SPK_F,EDUCATION,"Madam, Which chapter are we reading today?",madam which chapter are we reading today,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_12,SPK_A,EDUCATION,"Madam, Which chapter are we reading today? right now.",madam which chapter are we reading today right now,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_13,SPK_B,EDUCATION,"Madam, Which chapter are we reading today? if possible.",madam which chapter are we reading today if possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_14,SPK_C,EDUCATION,"Please tell me, Which chapter are we reading today? please.",please tell me which chapter are we reading today please,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_15,SPK_D,EDUCATION,"Please tell me, Which chapter are we reading today? thank you.",please tell me which chapter are we reading today thank you,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_16,SPK_E,EDUCATION,"Please tell me, Which chapter are we reading today? as soon as possible.",please tell me which chapter are we reading today as soon as possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_17,SPK_F,EDUCATION,"Can you tell me, Which chapter are we reading today?",can you tell me which chapter are we reading today,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_18,SPK_A,EDUCATION,"Can you tell me, Which chapter are we reading today? right now.",can you tell me which chapter are we reading today right now,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_19,SPK_B,EDUCATION,"Can you tell me, Which chapter are we reading today? if possible.",can you tell me which chapter are we reading today if possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_20,SPK_C,EDUCATION,"Could you tell me, Which chapter are we reading today? please.",could you tell me which chapter are we reading today please,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_21,SPK_D,EDUCATION,"Could you tell me, Which chapter are we reading today? thank you.",could you tell me which chapter are we reading today thank you,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_22,SPK_E,EDUCATION,"Could you tell me, Which chapter are we reading today? as soon as possible.",could you tell me which chapter are we reading today as soon as possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_23,SPK_F,EDUCATION,"I would like to ask, Which chapter are we reading today?",i would like to ask which chapter are we reading today,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_24,SPK_A,EDUCATION,"I would like to ask, Which chapter are we reading today? right now.",i would like to ask which chapter are we reading today right now,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_25,SPK_B,EDUCATION,"I would like to ask, Which chapter are we reading today? if possible.",i would like to ask which chapter are we reading today if possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_26,SPK_C,EDUCATION,"Do you know, Which chapter are we reading today? please.",do you know which chapter are we reading today please,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_27,SPK_D,EDUCATION,"Do you know, Which chapter are we reading today? thank you.",do you know which chapter are we reading today thank you,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_28,SPK_E,EDUCATION,"Do you know, Which chapter are we reading today? as soon as possible.",do you know which chapter are we reading today as soon as possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_29,SPK_F,EDUCATION,"Kindly inform me, Which chapter are we reading today?",kindly inform me which chapter are we reading today,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_30,SPK_A,EDUCATION,"Kindly inform me, Which chapter are we reading today? right now.",kindly inform me which chapter are we reading today right now,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_31,SPK_B,EDUCATION,"Kindly inform me, Which chapter are we reading today? if possible.",kindly inform me which chapter are we reading today if possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_32,SPK_C,EDUCATION,"May I ask, Which chapter are we reading today? please.",may i ask which chapter are we reading today please,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_33,SPK_D,EDUCATION,"May I ask, Which chapter are we reading today? thank you.",may i ask which chapter are we reading today thank you,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_34,SPK_E,EDUCATION,"May I ask, Which chapter are we reading today? as soon as possible.",may i ask which chapter are we reading today as soon as possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_35,SPK_F,EDUCATION,"Pardon me, Which chapter are we reading today?",pardon me which chapter are we reading today,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_36,SPK_A,EDUCATION,"Pardon me, Which chapter are we reading today? right now.",pardon me which chapter are we reading today right now,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_37,SPK_B,EDUCATION,"Pardon me, Which chapter are we reading today? if possible.",pardon me which chapter are we reading today if possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_38,SPK_C,EDUCATION,"Quick question, Which chapter are we reading today? please.",quick question which chapter are we reading today please,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_39,SPK_D,EDUCATION,"Quick question, Which chapter are we reading today? thank you.",quick question which chapter are we reading today thank you,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_40,SPK_E,EDUCATION,"Quick question, Which chapter are we reading today? as soon as possible.",quick question which chapter are we reading today as soon as possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_41,SPK_F,EDUCATION,"Hey friend, Which chapter are we reading today?",hey friend which chapter are we reading today,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_42,SPK_A,EDUCATION,"Hey friend, Which chapter are we reading today? right now.",hey friend which chapter are we reading today right now,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_43,SPK_B,EDUCATION,"Hey friend, Which chapter are we reading today? if possible.",hey friend which chapter are we reading today if possible,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_44,SPK_C,EDUCATION,"Listen, Which chapter are we reading today? please.",listen which chapter are we reading today please,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_45,SPK_D,EDUCATION,"Listen, Which chapter are we reading today? thank you.",listen which chapter are we reading today thank you,TODAY BOOK CHAPTER READ WHICH,val
+ED010_aug_46,SPK_E,EDUCATION,"Listen, Which chapter are we reading today? as soon as possible.",listen which chapter are we reading today as soon as possible,TODAY BOOK CHAPTER READ WHICH,val
+T004_orig,SPK_D,TIME,Did you come yesterday?,did you come yesterday,YESTERDAY YOU COME,val
+T004_aug_0,SPK_A,TIME,Did you come yesterday? right now.,did you come yesterday right now,YESTERDAY YOU COME,val
+T004_aug_1,SPK_B,TIME,Did you come yesterday? if possible.,did you come yesterday if possible,YESTERDAY YOU COME,val
+T004_aug_2,SPK_C,TIME,"Excuse me, Did you come yesterday? please.",excuse me did you come yesterday please,YESTERDAY YOU COME,val
+T004_aug_3,SPK_D,TIME,"Excuse me, Did you come yesterday? thank you.",excuse me did you come yesterday thank you,YESTERDAY YOU COME,val
+T004_aug_4,SPK_E,TIME,"Excuse me, Did you come yesterday? as soon as possible.",excuse me did you come yesterday as soon as possible,YESTERDAY YOU COME,val
+T004_aug_5,SPK_F,TIME,"Hello, Did you come yesterday?",hello did you come yesterday,YESTERDAY YOU COME,val
+T004_aug_6,SPK_A,TIME,"Hello, Did you come yesterday? right now.",hello did you come yesterday right now,YESTERDAY YOU COME,val
+T004_aug_7,SPK_B,TIME,"Hello, Did you come yesterday? if possible.",hello did you come yesterday if possible,YESTERDAY YOU COME,val
+T004_aug_8,SPK_C,TIME,"Sir, Did you come yesterday? please.",sir did you come yesterday please,YESTERDAY YOU COME,val
+T004_aug_9,SPK_D,TIME,"Sir, Did you come yesterday? thank you.",sir did you come yesterday thank you,YESTERDAY YOU COME,val
+T004_aug_10,SPK_E,TIME,"Sir, Did you come yesterday? as soon as possible.",sir did you come yesterday as soon as possible,YESTERDAY YOU COME,val
+T004_aug_11,SPK_F,TIME,"Madam, Did you come yesterday?",madam did you come yesterday,YESTERDAY YOU COME,val
+T004_aug_12,SPK_A,TIME,"Madam, Did you come yesterday? right now.",madam did you come yesterday right now,YESTERDAY YOU COME,val
+T004_aug_13,SPK_B,TIME,"Madam, Did you come yesterday? if possible.",madam did you come yesterday if possible,YESTERDAY YOU COME,val
+T004_aug_14,SPK_C,TIME,"Please tell me, Did you come yesterday? please.",please tell me did you come yesterday please,YESTERDAY YOU COME,val
+T004_aug_15,SPK_D,TIME,"Please tell me, Did you come yesterday? thank you.",please tell me did you come yesterday thank you,YESTERDAY YOU COME,val
+T004_aug_16,SPK_E,TIME,"Please tell me, Did you come yesterday? as soon as possible.",please tell me did you come yesterday as soon as possible,YESTERDAY YOU COME,val
+T004_aug_17,SPK_F,TIME,"Can you tell me, Did you come yesterday?",can you tell me did you come yesterday,YESTERDAY YOU COME,val
+T004_aug_18,SPK_A,TIME,"Can you tell me, Did you come yesterday? right now.",can you tell me did you come yesterday right now,YESTERDAY YOU COME,val
+T004_aug_19,SPK_B,TIME,"Can you tell me, Did you come yesterday? if possible.",can you tell me did you come yesterday if possible,YESTERDAY YOU COME,val
+T004_aug_20,SPK_C,TIME,"Could you tell me, Did you come yesterday? please.",could you tell me did you come yesterday please,YESTERDAY YOU COME,val
+T004_aug_21,SPK_D,TIME,"Could you tell me, Did you come yesterday? thank you.",could you tell me did you come yesterday thank you,YESTERDAY YOU COME,val
+T004_aug_22,SPK_E,TIME,"Could you tell me, Did you come yesterday? as soon as possible.",could you tell me did you come yesterday as soon as possible,YESTERDAY YOU COME,val
+T004_aug_23,SPK_F,TIME,"I would like to ask, Did you come yesterday?",i would like to ask did you come yesterday,YESTERDAY YOU COME,val
+T004_aug_24,SPK_A,TIME,"I would like to ask, Did you come yesterday? right now.",i would like to ask did you come yesterday right now,YESTERDAY YOU COME,val
+T004_aug_25,SPK_B,TIME,"I would like to ask, Did you come yesterday? if possible.",i would like to ask did you come yesterday if possible,YESTERDAY YOU COME,val
+T004_aug_26,SPK_C,TIME,"Do you know, Did you come yesterday? please.",do you know did you come yesterday please,YESTERDAY YOU COME,val
+T004_aug_27,SPK_D,TIME,"Do you know, Did you come yesterday? thank you.",do you know did you come yesterday thank you,YESTERDAY YOU COME,val
+T004_aug_28,SPK_E,TIME,"Do you know, Did you come yesterday? as soon as possible.",do you know did you come yesterday as soon as possible,YESTERDAY YOU COME,val
+T004_aug_29,SPK_F,TIME,"Kindly inform me, Did you come yesterday?",kindly inform me did you come yesterday,YESTERDAY YOU COME,val
+T004_aug_30,SPK_A,TIME,"Kindly inform me, Did you come yesterday? right now.",kindly inform me did you come yesterday right now,YESTERDAY YOU COME,val
+T004_aug_31,SPK_B,TIME,"Kindly inform me, Did you come yesterday? if possible.",kindly inform me did you come yesterday if possible,YESTERDAY YOU COME,val
+T004_aug_32,SPK_C,TIME,"May I ask, Did you come yesterday? please.",may i ask did you come yesterday please,YESTERDAY YOU COME,val
+T004_aug_33,SPK_D,TIME,"May I ask, Did you come yesterday? thank you.",may i ask did you come yesterday thank you,YESTERDAY YOU COME,val
+T004_aug_34,SPK_E,TIME,"May I ask, Did you come yesterday? as soon as possible.",may i ask did you come yesterday as soon as possible,YESTERDAY YOU COME,val
+T004_aug_35,SPK_F,TIME,"Pardon me, Did you come yesterday?",pardon me did you come yesterday,YESTERDAY YOU COME,val
+T004_aug_36,SPK_A,TIME,"Pardon me, Did you come yesterday? right now.",pardon me did you come yesterday right now,YESTERDAY YOU COME,val
+T004_aug_37,SPK_B,TIME,"Pardon me, Did you come yesterday? if possible.",pardon me did you come yesterday if possible,YESTERDAY YOU COME,val
+T004_aug_38,SPK_C,TIME,"Quick question, Did you come yesterday? please.",quick question did you come yesterday please,YESTERDAY YOU COME,val
+T004_aug_39,SPK_D,TIME,"Quick question, Did you come yesterday? thank you.",quick question did you come yesterday thank you,YESTERDAY YOU COME,val
+T004_aug_40,SPK_E,TIME,"Quick question, Did you come yesterday? as soon as possible.",quick question did you come yesterday as soon as possible,YESTERDAY YOU COME,val
+T004_aug_41,SPK_F,TIME,"Hey friend, Did you come yesterday?",hey friend did you come yesterday,YESTERDAY YOU COME,val
+T004_aug_42,SPK_A,TIME,"Hey friend, Did you come yesterday? right now.",hey friend did you come yesterday right now,YESTERDAY YOU COME,val
+T004_aug_43,SPK_B,TIME,"Hey friend, Did you come yesterday? if possible.",hey friend did you come yesterday if possible,YESTERDAY YOU COME,val
+T004_aug_44,SPK_C,TIME,"Listen, Did you come yesterday? please.",listen did you come yesterday please,YESTERDAY YOU COME,val
+T004_aug_45,SPK_D,TIME,"Listen, Did you come yesterday? thank you.",listen did you come yesterday thank you,YESTERDAY YOU COME,val
+T004_aug_46,SPK_E,TIME,"Listen, Did you come yesterday? as soon as possible.",listen did you come yesterday as soon as possible,YESTERDAY YOU COME,val
+T009_orig,SPK_A,TIME,We finished our project yesterday evening.,we finished our project yesterday evening,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_0,SPK_A,TIME,We finished our project yesterday evening right now.,we finished our project yesterday evening right now,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_1,SPK_B,TIME,We finished our project yesterday evening if possible.,we finished our project yesterday evening if possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_2,SPK_C,TIME,"Excuse me, We finished our project yesterday evening please.",excuse me we finished our project yesterday evening please,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_3,SPK_D,TIME,"Excuse me, We finished our project yesterday evening thank you.",excuse me we finished our project yesterday evening thank you,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_4,SPK_E,TIME,"Excuse me, We finished our project yesterday evening as soon as possible.",excuse me we finished our project yesterday evening as soon as possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_5,SPK_F,TIME,"Hello, We finished our project yesterday evening",hello we finished our project yesterday evening,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_6,SPK_A,TIME,"Hello, We finished our project yesterday evening right now.",hello we finished our project yesterday evening right now,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_7,SPK_B,TIME,"Hello, We finished our project yesterday evening if possible.",hello we finished our project yesterday evening if possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_8,SPK_C,TIME,"Sir, We finished our project yesterday evening please.",sir we finished our project yesterday evening please,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_9,SPK_D,TIME,"Sir, We finished our project yesterday evening thank you.",sir we finished our project yesterday evening thank you,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_10,SPK_E,TIME,"Sir, We finished our project yesterday evening as soon as possible.",sir we finished our project yesterday evening as soon as possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_11,SPK_F,TIME,"Madam, We finished our project yesterday evening",madam we finished our project yesterday evening,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_12,SPK_A,TIME,"Madam, We finished our project yesterday evening right now.",madam we finished our project yesterday evening right now,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_13,SPK_B,TIME,"Madam, We finished our project yesterday evening if possible.",madam we finished our project yesterday evening if possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_14,SPK_C,TIME,"Please tell me, We finished our project yesterday evening please.",please tell me we finished our project yesterday evening please,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_15,SPK_D,TIME,"Please tell me, We finished our project yesterday evening thank you.",please tell me we finished our project yesterday evening thank you,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_16,SPK_E,TIME,"Please tell me, We finished our project yesterday evening as soon as possible.",please tell me we finished our project yesterday evening as soon as possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_17,SPK_F,TIME,"Can you tell me, We finished our project yesterday evening",can you tell me we finished our project yesterday evening,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_18,SPK_A,TIME,"Can you tell me, We finished our project yesterday evening right now.",can you tell me we finished our project yesterday evening right now,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_19,SPK_B,TIME,"Can you tell me, We finished our project yesterday evening if possible.",can you tell me we finished our project yesterday evening if possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_20,SPK_C,TIME,"Could you tell me, We finished our project yesterday evening please.",could you tell me we finished our project yesterday evening please,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_21,SPK_D,TIME,"Could you tell me, We finished our project yesterday evening thank you.",could you tell me we finished our project yesterday evening thank you,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_22,SPK_E,TIME,"Could you tell me, We finished our project yesterday evening as soon as possible.",could you tell me we finished our project yesterday evening as soon as possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_23,SPK_F,TIME,"I would like to ask, We finished our project yesterday evening",i would like to ask we finished our project yesterday evening,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_24,SPK_A,TIME,"I would like to ask, We finished our project yesterday evening right now.",i would like to ask we finished our project yesterday evening right now,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_25,SPK_B,TIME,"I would like to ask, We finished our project yesterday evening if possible.",i would like to ask we finished our project yesterday evening if possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_26,SPK_C,TIME,"Do you know, We finished our project yesterday evening please.",do you know we finished our project yesterday evening please,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_27,SPK_D,TIME,"Do you know, We finished our project yesterday evening thank you.",do you know we finished our project yesterday evening thank you,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_28,SPK_E,TIME,"Do you know, We finished our project yesterday evening as soon as possible.",do you know we finished our project yesterday evening as soon as possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_29,SPK_F,TIME,"Kindly inform me, We finished our project yesterday evening",kindly inform me we finished our project yesterday evening,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_30,SPK_A,TIME,"Kindly inform me, We finished our project yesterday evening right now.",kindly inform me we finished our project yesterday evening right now,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_31,SPK_B,TIME,"Kindly inform me, We finished our project yesterday evening if possible.",kindly inform me we finished our project yesterday evening if possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_32,SPK_C,TIME,"May I ask, We finished our project yesterday evening please.",may i ask we finished our project yesterday evening please,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_33,SPK_D,TIME,"May I ask, We finished our project yesterday evening thank you.",may i ask we finished our project yesterday evening thank you,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_34,SPK_E,TIME,"May I ask, We finished our project yesterday evening as soon as possible.",may i ask we finished our project yesterday evening as soon as possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_35,SPK_F,TIME,"Pardon me, We finished our project yesterday evening",pardon me we finished our project yesterday evening,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_36,SPK_A,TIME,"Pardon me, We finished our project yesterday evening right now.",pardon me we finished our project yesterday evening right now,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_37,SPK_B,TIME,"Pardon me, We finished our project yesterday evening if possible.",pardon me we finished our project yesterday evening if possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_38,SPK_C,TIME,"Quick question, We finished our project yesterday evening please.",quick question we finished our project yesterday evening please,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_39,SPK_D,TIME,"Quick question, We finished our project yesterday evening thank you.",quick question we finished our project yesterday evening thank you,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_40,SPK_E,TIME,"Quick question, We finished our project yesterday evening as soon as possible.",quick question we finished our project yesterday evening as soon as possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_41,SPK_F,TIME,"Hey friend, We finished our project yesterday evening",hey friend we finished our project yesterday evening,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_42,SPK_A,TIME,"Hey friend, We finished our project yesterday evening right now.",hey friend we finished our project yesterday evening right now,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_43,SPK_B,TIME,"Hey friend, We finished our project yesterday evening if possible.",hey friend we finished our project yesterday evening if possible,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_44,SPK_C,TIME,"Listen, We finished our project yesterday evening please.",listen we finished our project yesterday evening please,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_45,SPK_D,TIME,"Listen, We finished our project yesterday evening thank you.",listen we finished our project yesterday evening thank you,YESTERDAY EVENING PROJECT FINISH,val
+T009_aug_46,SPK_E,TIME,"Listen, We finished our project yesterday evening as soon as possible.",listen we finished our project yesterday evening as soon as possible,YESTERDAY EVENING PROJECT FINISH,val
+D004_orig,SPK_D,DAILY_LIFE,"Yes, I agree with you.",yes i agree with you,YES ME YOU AGREE,val
+D004_aug_0,SPK_A,DAILY_LIFE,"Yes, I agree with you right now.",yes i agree with you right now,YES ME YOU AGREE,val
+D004_aug_1,SPK_B,DAILY_LIFE,"Yes, I agree with you if possible.",yes i agree with you if possible,YES ME YOU AGREE,val
+D004_aug_2,SPK_C,DAILY_LIFE,"Excuse me, Yes, I agree with you please.",excuse me yes i agree with you please,YES ME YOU AGREE,val
+D004_aug_3,SPK_D,DAILY_LIFE,"Excuse me, Yes, I agree with you thank you.",excuse me yes i agree with you thank you,YES ME YOU AGREE,val
+D004_aug_4,SPK_E,DAILY_LIFE,"Excuse me, Yes, I agree with you as soon as possible.",excuse me yes i agree with you as soon as possible,YES ME YOU AGREE,val
+D004_aug_5,SPK_F,DAILY_LIFE,"Hello, Yes, I agree with you",hello yes i agree with you,YES ME YOU AGREE,val
+D004_aug_6,SPK_A,DAILY_LIFE,"Hello, Yes, I agree with you right now.",hello yes i agree with you right now,YES ME YOU AGREE,val
+D004_aug_7,SPK_B,DAILY_LIFE,"Hello, Yes, I agree with you if possible.",hello yes i agree with you if possible,YES ME YOU AGREE,val
+D004_aug_8,SPK_C,DAILY_LIFE,"Sir, Yes, I agree with you please.",sir yes i agree with you please,YES ME YOU AGREE,val
+D004_aug_9,SPK_D,DAILY_LIFE,"Sir, Yes, I agree with you thank you.",sir yes i agree with you thank you,YES ME YOU AGREE,val
+D004_aug_10,SPK_E,DAILY_LIFE,"Sir, Yes, I agree with you as soon as possible.",sir yes i agree with you as soon as possible,YES ME YOU AGREE,val
+D004_aug_11,SPK_F,DAILY_LIFE,"Madam, Yes, I agree with you",madam yes i agree with you,YES ME YOU AGREE,val
+D004_aug_12,SPK_A,DAILY_LIFE,"Madam, Yes, I agree with you right now.",madam yes i agree with you right now,YES ME YOU AGREE,val
+D004_aug_13,SPK_B,DAILY_LIFE,"Madam, Yes, I agree with you if possible.",madam yes i agree with you if possible,YES ME YOU AGREE,val
+D004_aug_14,SPK_C,DAILY_LIFE,"Please tell me, Yes, I agree with you please.",please tell me yes i agree with you please,YES ME YOU AGREE,val
+D004_aug_15,SPK_D,DAILY_LIFE,"Please tell me, Yes, I agree with you thank you.",please tell me yes i agree with you thank you,YES ME YOU AGREE,val
+D004_aug_16,SPK_E,DAILY_LIFE,"Please tell me, Yes, I agree with you as soon as possible.",please tell me yes i agree with you as soon as possible,YES ME YOU AGREE,val
+D004_aug_17,SPK_F,DAILY_LIFE,"Can you tell me, Yes, I agree with you",can you tell me yes i agree with you,YES ME YOU AGREE,val
+D004_aug_18,SPK_A,DAILY_LIFE,"Can you tell me, Yes, I agree with you right now.",can you tell me yes i agree with you right now,YES ME YOU AGREE,val
+D004_aug_19,SPK_B,DAILY_LIFE,"Can you tell me, Yes, I agree with you if possible.",can you tell me yes i agree with you if possible,YES ME YOU AGREE,val
+D004_aug_20,SPK_C,DAILY_LIFE,"Could you tell me, Yes, I agree with you please.",could you tell me yes i agree with you please,YES ME YOU AGREE,val
+D004_aug_21,SPK_D,DAILY_LIFE,"Could you tell me, Yes, I agree with you thank you.",could you tell me yes i agree with you thank you,YES ME YOU AGREE,val
+D004_aug_22,SPK_E,DAILY_LIFE,"Could you tell me, Yes, I agree with you as soon as possible.",could you tell me yes i agree with you as soon as possible,YES ME YOU AGREE,val
+D004_aug_23,SPK_F,DAILY_LIFE,"I would like to ask, Yes, I agree with you",i would like to ask yes i agree with you,YES ME YOU AGREE,val
+D004_aug_24,SPK_A,DAILY_LIFE,"I would like to ask, Yes, I agree with you right now.",i would like to ask yes i agree with you right now,YES ME YOU AGREE,val
+D004_aug_25,SPK_B,DAILY_LIFE,"I would like to ask, Yes, I agree with you if possible.",i would like to ask yes i agree with you if possible,YES ME YOU AGREE,val
+D004_aug_26,SPK_C,DAILY_LIFE,"Do you know, Yes, I agree with you please.",do you know yes i agree with you please,YES ME YOU AGREE,val
+D004_aug_27,SPK_D,DAILY_LIFE,"Do you know, Yes, I agree with you thank you.",do you know yes i agree with you thank you,YES ME YOU AGREE,val
+D004_aug_28,SPK_E,DAILY_LIFE,"Do you know, Yes, I agree with you as soon as possible.",do you know yes i agree with you as soon as possible,YES ME YOU AGREE,val
+D004_aug_29,SPK_F,DAILY_LIFE,"Kindly inform me, Yes, I agree with you",kindly inform me yes i agree with you,YES ME YOU AGREE,val
+D004_aug_30,SPK_A,DAILY_LIFE,"Kindly inform me, Yes, I agree with you right now.",kindly inform me yes i agree with you right now,YES ME YOU AGREE,val
+D004_aug_31,SPK_B,DAILY_LIFE,"Kindly inform me, Yes, I agree with you if possible.",kindly inform me yes i agree with you if possible,YES ME YOU AGREE,val
+D004_aug_32,SPK_C,DAILY_LIFE,"May I ask, Yes, I agree with you please.",may i ask yes i agree with you please,YES ME YOU AGREE,val
+D004_aug_33,SPK_D,DAILY_LIFE,"May I ask, Yes, I agree with you thank you.",may i ask yes i agree with you thank you,YES ME YOU AGREE,val
+D004_aug_34,SPK_E,DAILY_LIFE,"May I ask, Yes, I agree with you as soon as possible.",may i ask yes i agree with you as soon as possible,YES ME YOU AGREE,val
+D004_aug_35,SPK_F,DAILY_LIFE,"Pardon me, Yes, I agree with you",pardon me yes i agree with you,YES ME YOU AGREE,val
+D004_aug_36,SPK_A,DAILY_LIFE,"Pardon me, Yes, I agree with you right now.",pardon me yes i agree with you right now,YES ME YOU AGREE,val
+D004_aug_37,SPK_B,DAILY_LIFE,"Pardon me, Yes, I agree with you if possible.",pardon me yes i agree with you if possible,YES ME YOU AGREE,val
+D004_aug_38,SPK_C,DAILY_LIFE,"Quick question, Yes, I agree with you please.",quick question yes i agree with you please,YES ME YOU AGREE,val
+D004_aug_39,SPK_D,DAILY_LIFE,"Quick question, Yes, I agree with you thank you.",quick question yes i agree with you thank you,YES ME YOU AGREE,val
+D004_aug_40,SPK_E,DAILY_LIFE,"Quick question, Yes, I agree with you as soon as possible.",quick question yes i agree with you as soon as possible,YES ME YOU AGREE,val
+D004_aug_41,SPK_F,DAILY_LIFE,"Hey friend, Yes, I agree with you",hey friend yes i agree with you,YES ME YOU AGREE,val
+D004_aug_42,SPK_A,DAILY_LIFE,"Hey friend, Yes, I agree with you right now.",hey friend yes i agree with you right now,YES ME YOU AGREE,val
+D004_aug_43,SPK_B,DAILY_LIFE,"Hey friend, Yes, I agree with you if possible.",hey friend yes i agree with you if possible,YES ME YOU AGREE,val
+D004_aug_44,SPK_C,DAILY_LIFE,"Listen, Yes, I agree with you please.",listen yes i agree with you please,YES ME YOU AGREE,val
+D004_aug_45,SPK_D,DAILY_LIFE,"Listen, Yes, I agree with you thank you.",listen yes i agree with you thank you,YES ME YOU AGREE,val
+D004_aug_46,SPK_E,DAILY_LIFE,"Listen, Yes, I agree with you as soon as possible.",listen yes i agree with you as soon as possible,YES ME YOU AGREE,val
+D010_orig,SPK_B,DAILY_LIFE,Today the weather is very pleasant.,today the weather is very pleasant,TODAY WEATHER GOOD VERY,val
+D010_aug_0,SPK_A,DAILY_LIFE,Today the weather is very pleasant right now.,today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,val
+D010_aug_1,SPK_B,DAILY_LIFE,Today the weather is very pleasant if possible.,today the weather is very pleasant if possible,TODAY WEATHER GOOD VERY,val
+D010_aug_2,SPK_C,DAILY_LIFE,"Excuse me, Today the weather is very pleasant please.",excuse me today the weather is very pleasant please,TODAY WEATHER GOOD VERY,val
+D010_aug_3,SPK_D,DAILY_LIFE,"Excuse me, Today the weather is very pleasant thank you.",excuse me today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,val
+D010_aug_4,SPK_E,DAILY_LIFE,"Excuse me, Today the weather is very pleasant as soon as possible.",excuse me today the weather is very pleasant as soon as possible,TODAY WEATHER GOOD VERY,val
+D010_aug_5,SPK_F,DAILY_LIFE,"Hello, Today the weather is very pleasant",hello today the weather is very pleasant,TODAY WEATHER GOOD VERY,val
+D010_aug_6,SPK_A,DAILY_LIFE,"Hello, Today the weather is very pleasant right now.",hello today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,val
+D010_aug_7,SPK_B,DAILY_LIFE,"Hello, Today the weather is very pleasant if possible.",hello today the weather is very pleasant if possible,TODAY WEATHER GOOD VERY,val
+D010_aug_8,SPK_C,DAILY_LIFE,"Sir, Today the weather is very pleasant please.",sir today the weather is very pleasant please,TODAY WEATHER GOOD VERY,val
+D010_aug_9,SPK_D,DAILY_LIFE,"Sir, Today the weather is very pleasant thank you.",sir today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,val
+D010_aug_10,SPK_E,DAILY_LIFE,"Sir, Today the weather is very pleasant as soon as possible.",sir today the weather is very pleasant as soon as possible,TODAY WEATHER GOOD VERY,val
+D010_aug_11,SPK_F,DAILY_LIFE,"Madam, Today the weather is very pleasant",madam today the weather is very pleasant,TODAY WEATHER GOOD VERY,val
+D010_aug_12,SPK_A,DAILY_LIFE,"Madam, Today the weather is very pleasant right now.",madam today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,val
+D010_aug_13,SPK_B,DAILY_LIFE,"Madam, Today the weather is very pleasant if possible.",madam today the weather is very pleasant if possible,TODAY WEATHER GOOD VERY,val
+D010_aug_14,SPK_C,DAILY_LIFE,"Please tell me, Today the weather is very pleasant please.",please tell me today the weather is very pleasant please,TODAY WEATHER GOOD VERY,val
+D010_aug_15,SPK_D,DAILY_LIFE,"Please tell me, Today the weather is very pleasant thank you.",please tell me today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,val
+D010_aug_16,SPK_E,DAILY_LIFE,"Please tell me, Today the weather is very pleasant as soon as possible.",please tell me today the weather is very pleasant as soon as possible,TODAY WEATHER GOOD VERY,val
+D010_aug_17,SPK_F,DAILY_LIFE,"Can you tell me, Today the weather is very pleasant",can you tell me today the weather is very pleasant,TODAY WEATHER GOOD VERY,val
+D010_aug_18,SPK_A,DAILY_LIFE,"Can you tell me, Today the weather is very pleasant right now.",can you tell me today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,val
+D010_aug_19,SPK_B,DAILY_LIFE,"Can you tell me, Today the weather is very pleasant if possible.",can you tell me today the weather is very pleasant if possible,TODAY WEATHER GOOD VERY,val
+D010_aug_20,SPK_C,DAILY_LIFE,"Could you tell me, Today the weather is very pleasant please.",could you tell me today the weather is very pleasant please,TODAY WEATHER GOOD VERY,val
+D010_aug_21,SPK_D,DAILY_LIFE,"Could you tell me, Today the weather is very pleasant thank you.",could you tell me today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,val
+D010_aug_22,SPK_E,DAILY_LIFE,"Could you tell me, Today the weather is very pleasant as soon as possible.",could you tell me today the weather is very pleasant as soon as possible,TODAY WEATHER GOOD VERY,val
+D010_aug_23,SPK_F,DAILY_LIFE,"I would like to ask, Today the weather is very pleasant",i would like to ask today the weather is very pleasant,TODAY WEATHER GOOD VERY,val
+D010_aug_24,SPK_A,DAILY_LIFE,"I would like to ask, Today the weather is very pleasant right now.",i would like to ask today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,val
+D010_aug_25,SPK_B,DAILY_LIFE,"I would like to ask, Today the weather is very pleasant if possible.",i would like to ask today the weather is very pleasant if possible,TODAY WEATHER GOOD VERY,val
+D010_aug_26,SPK_C,DAILY_LIFE,"Do you know, Today the weather is very pleasant please.",do you know today the weather is very pleasant please,TODAY WEATHER GOOD VERY,val
+D010_aug_27,SPK_D,DAILY_LIFE,"Do you know, Today the weather is very pleasant thank you.",do you know today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,val
+D010_aug_28,SPK_E,DAILY_LIFE,"Do you know, Today the weather is very pleasant as soon as possible.",do you know today the weather is very pleasant as soon as possible,TODAY WEATHER GOOD VERY,val
+D010_aug_29,SPK_F,DAILY_LIFE,"Kindly inform me, Today the weather is very pleasant",kindly inform me today the weather is very pleasant,TODAY WEATHER GOOD VERY,val
+D010_aug_30,SPK_A,DAILY_LIFE,"Kindly inform me, Today the weather is very pleasant right now.",kindly inform me today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,val
+D010_aug_31,SPK_B,DAILY_LIFE,"Kindly inform me, Today the weather is very pleasant if possible.",kindly inform me today the weather is very pleasant if possible,TODAY WEATHER GOOD VERY,val
+D010_aug_32,SPK_C,DAILY_LIFE,"May I ask, Today the weather is very pleasant please.",may i ask today the weather is very pleasant please,TODAY WEATHER GOOD VERY,val
+D010_aug_33,SPK_D,DAILY_LIFE,"May I ask, Today the weather is very pleasant thank you.",may i ask today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,val
+D010_aug_34,SPK_E,DAILY_LIFE,"May I ask, Today the weather is very pleasant as soon as possible.",may i ask today the weather is very pleasant as soon as possible,TODAY WEATHER GOOD VERY,val
+D010_aug_35,SPK_F,DAILY_LIFE,"Pardon me, Today the weather is very pleasant",pardon me today the weather is very pleasant,TODAY WEATHER GOOD VERY,val
+D010_aug_36,SPK_A,DAILY_LIFE,"Pardon me, Today the weather is very pleasant right now.",pardon me today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,val
+D010_aug_37,SPK_B,DAILY_LIFE,"Pardon me, Today the weather is very pleasant if possible.",pardon me today the weather is very pleasant if possible,TODAY WEATHER GOOD VERY,val
+D010_aug_38,SPK_C,DAILY_LIFE,"Quick question, Today the weather is very pleasant please.",quick question today the weather is very pleasant please,TODAY WEATHER GOOD VERY,val
+D010_aug_39,SPK_D,DAILY_LIFE,"Quick question, Today the weather is very pleasant thank you.",quick question today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,val
+D010_aug_40,SPK_E,DAILY_LIFE,"Quick question, Today the weather is very pleasant as soon as possible.",quick question today the weather is very pleasant as soon as possible,TODAY WEATHER GOOD VERY,val
+D010_aug_41,SPK_F,DAILY_LIFE,"Hey friend, Today the weather is very pleasant",hey friend today the weather is very pleasant,TODAY WEATHER GOOD VERY,val
+D010_aug_42,SPK_A,DAILY_LIFE,"Hey friend, Today the weather is very pleasant right now.",hey friend today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,val
+D010_aug_43,SPK_B,DAILY_LIFE,"Hey friend, Today the weather is very pleasant if possible.",hey friend today the weather is very pleasant if possible,TODAY WEATHER GOOD VERY,val
+D010_aug_44,SPK_C,DAILY_LIFE,"Listen, Today the weather is very pleasant please.",listen today the weather is very pleasant please,TODAY WEATHER GOOD VERY,val
+D010_aug_45,SPK_D,DAILY_LIFE,"Listen, Today the weather is very pleasant thank you.",listen today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,val
+D010_aug_46,SPK_E,DAILY_LIFE,"Listen, Today the weather is very pleasant as soon as possible.",listen today the weather is very pleasant as soon as possible,TODAY WEATHER GOOD VERY,val
+C004_orig,SPK_A,COMMERCE,Do you accept credit card payments?,do you accept credit card payments,CARD MONEY ACCEPT CAN,val
+C004_aug_0,SPK_A,COMMERCE,Do you accept credit card payments? right now.,do you accept credit card payments right now,CARD MONEY ACCEPT CAN,val
+C004_aug_1,SPK_B,COMMERCE,Do you accept credit card payments? if possible.,do you accept credit card payments if possible,CARD MONEY ACCEPT CAN,val
+C004_aug_2,SPK_C,COMMERCE,"Excuse me, Do you accept credit card payments? please.",excuse me do you accept credit card payments please,CARD MONEY ACCEPT CAN,val
+C004_aug_3,SPK_D,COMMERCE,"Excuse me, Do you accept credit card payments? thank you.",excuse me do you accept credit card payments thank you,CARD MONEY ACCEPT CAN,val
+C004_aug_4,SPK_E,COMMERCE,"Excuse me, Do you accept credit card payments? as soon as possible.",excuse me do you accept credit card payments as soon as possible,CARD MONEY ACCEPT CAN,val
+C004_aug_5,SPK_F,COMMERCE,"Hello, Do you accept credit card payments?",hello do you accept credit card payments,CARD MONEY ACCEPT CAN,val
+C004_aug_6,SPK_A,COMMERCE,"Hello, Do you accept credit card payments? right now.",hello do you accept credit card payments right now,CARD MONEY ACCEPT CAN,val
+C004_aug_7,SPK_B,COMMERCE,"Hello, Do you accept credit card payments? if possible.",hello do you accept credit card payments if possible,CARD MONEY ACCEPT CAN,val
+C004_aug_8,SPK_C,COMMERCE,"Sir, Do you accept credit card payments? please.",sir do you accept credit card payments please,CARD MONEY ACCEPT CAN,val
+C004_aug_9,SPK_D,COMMERCE,"Sir, Do you accept credit card payments? thank you.",sir do you accept credit card payments thank you,CARD MONEY ACCEPT CAN,val
+C004_aug_10,SPK_E,COMMERCE,"Sir, Do you accept credit card payments? as soon as possible.",sir do you accept credit card payments as soon as possible,CARD MONEY ACCEPT CAN,val
+C004_aug_11,SPK_F,COMMERCE,"Madam, Do you accept credit card payments?",madam do you accept credit card payments,CARD MONEY ACCEPT CAN,val
+C004_aug_12,SPK_A,COMMERCE,"Madam, Do you accept credit card payments? right now.",madam do you accept credit card payments right now,CARD MONEY ACCEPT CAN,val
+C004_aug_13,SPK_B,COMMERCE,"Madam, Do you accept credit card payments? if possible.",madam do you accept credit card payments if possible,CARD MONEY ACCEPT CAN,val
+C004_aug_14,SPK_C,COMMERCE,"Please tell me, Do you accept credit card payments? please.",please tell me do you accept credit card payments please,CARD MONEY ACCEPT CAN,val
+C004_aug_15,SPK_D,COMMERCE,"Please tell me, Do you accept credit card payments? thank you.",please tell me do you accept credit card payments thank you,CARD MONEY ACCEPT CAN,val
+C004_aug_16,SPK_E,COMMERCE,"Please tell me, Do you accept credit card payments? as soon as possible.",please tell me do you accept credit card payments as soon as possible,CARD MONEY ACCEPT CAN,val
+C004_aug_17,SPK_F,COMMERCE,"Can you tell me, Do you accept credit card payments?",can you tell me do you accept credit card payments,CARD MONEY ACCEPT CAN,val
+C004_aug_18,SPK_A,COMMERCE,"Can you tell me, Do you accept credit card payments? right now.",can you tell me do you accept credit card payments right now,CARD MONEY ACCEPT CAN,val
+C004_aug_19,SPK_B,COMMERCE,"Can you tell me, Do you accept credit card payments? if possible.",can you tell me do you accept credit card payments if possible,CARD MONEY ACCEPT CAN,val
+C004_aug_20,SPK_C,COMMERCE,"Could you tell me, Do you accept credit card payments? please.",could you tell me do you accept credit card payments please,CARD MONEY ACCEPT CAN,val
+C004_aug_21,SPK_D,COMMERCE,"Could you tell me, Do you accept credit card payments? thank you.",could you tell me do you accept credit card payments thank you,CARD MONEY ACCEPT CAN,val
+C004_aug_22,SPK_E,COMMERCE,"Could you tell me, Do you accept credit card payments? as soon as possible.",could you tell me do you accept credit card payments as soon as possible,CARD MONEY ACCEPT CAN,val
+C004_aug_23,SPK_F,COMMERCE,"I would like to ask, Do you accept credit card payments?",i would like to ask do you accept credit card payments,CARD MONEY ACCEPT CAN,val
+C004_aug_24,SPK_A,COMMERCE,"I would like to ask, Do you accept credit card payments? right now.",i would like to ask do you accept credit card payments right now,CARD MONEY ACCEPT CAN,val
+C004_aug_25,SPK_B,COMMERCE,"I would like to ask, Do you accept credit card payments? if possible.",i would like to ask do you accept credit card payments if possible,CARD MONEY ACCEPT CAN,val
+C004_aug_26,SPK_C,COMMERCE,"Do you know, Do you accept credit card payments? please.",do you know do you accept credit card payments please,CARD MONEY ACCEPT CAN,val
+C004_aug_27,SPK_D,COMMERCE,"Do you know, Do you accept credit card payments? thank you.",do you know do you accept credit card payments thank you,CARD MONEY ACCEPT CAN,val
+C004_aug_28,SPK_E,COMMERCE,"Do you know, Do you accept credit card payments? as soon as possible.",do you know do you accept credit card payments as soon as possible,CARD MONEY ACCEPT CAN,val
+C004_aug_29,SPK_F,COMMERCE,"Kindly inform me, Do you accept credit card payments?",kindly inform me do you accept credit card payments,CARD MONEY ACCEPT CAN,val
+C004_aug_30,SPK_A,COMMERCE,"Kindly inform me, Do you accept credit card payments? right now.",kindly inform me do you accept credit card payments right now,CARD MONEY ACCEPT CAN,val
+C004_aug_31,SPK_B,COMMERCE,"Kindly inform me, Do you accept credit card payments? if possible.",kindly inform me do you accept credit card payments if possible,CARD MONEY ACCEPT CAN,val
+C004_aug_32,SPK_C,COMMERCE,"May I ask, Do you accept credit card payments? please.",may i ask do you accept credit card payments please,CARD MONEY ACCEPT CAN,val
+C004_aug_33,SPK_D,COMMERCE,"May I ask, Do you accept credit card payments? thank you.",may i ask do you accept credit card payments thank you,CARD MONEY ACCEPT CAN,val
+C004_aug_34,SPK_E,COMMERCE,"May I ask, Do you accept credit card payments? as soon as possible.",may i ask do you accept credit card payments as soon as possible,CARD MONEY ACCEPT CAN,val
+C004_aug_35,SPK_F,COMMERCE,"Pardon me, Do you accept credit card payments?",pardon me do you accept credit card payments,CARD MONEY ACCEPT CAN,val
+C004_aug_36,SPK_A,COMMERCE,"Pardon me, Do you accept credit card payments? right now.",pardon me do you accept credit card payments right now,CARD MONEY ACCEPT CAN,val
+C004_aug_37,SPK_B,COMMERCE,"Pardon me, Do you accept credit card payments? if possible.",pardon me do you accept credit card payments if possible,CARD MONEY ACCEPT CAN,val
+C004_aug_38,SPK_C,COMMERCE,"Quick question, Do you accept credit card payments? please.",quick question do you accept credit card payments please,CARD MONEY ACCEPT CAN,val
+C004_aug_39,SPK_D,COMMERCE,"Quick question, Do you accept credit card payments? thank you.",quick question do you accept credit card payments thank you,CARD MONEY ACCEPT CAN,val
+C004_aug_40,SPK_E,COMMERCE,"Quick question, Do you accept credit card payments? as soon as possible.",quick question do you accept credit card payments as soon as possible,CARD MONEY ACCEPT CAN,val
+C004_aug_41,SPK_F,COMMERCE,"Hey friend, Do you accept credit card payments?",hey friend do you accept credit card payments,CARD MONEY ACCEPT CAN,val
+C004_aug_42,SPK_A,COMMERCE,"Hey friend, Do you accept credit card payments? right now.",hey friend do you accept credit card payments right now,CARD MONEY ACCEPT CAN,val
+C004_aug_43,SPK_B,COMMERCE,"Hey friend, Do you accept credit card payments? if possible.",hey friend do you accept credit card payments if possible,CARD MONEY ACCEPT CAN,val
+C004_aug_44,SPK_C,COMMERCE,"Listen, Do you accept credit card payments? please.",listen do you accept credit card payments please,CARD MONEY ACCEPT CAN,val
+C004_aug_45,SPK_D,COMMERCE,"Listen, Do you accept credit card payments? thank you.",listen do you accept credit card payments thank you,CARD MONEY ACCEPT CAN,val
+C004_aug_46,SPK_E,COMMERCE,"Listen, Do you accept credit card payments? as soon as possible.",listen do you accept credit card payments as soon as possible,CARD MONEY ACCEPT CAN,val
+C009_orig,SPK_B,COMMERCE,Can you offer a discount on this purchase?,can you offer a discount on this purchase,DISCOUNT COST REDUCE CAN,val
+C009_aug_0,SPK_A,COMMERCE,Can you offer a discount on this purchase? right now.,can you offer a discount on this purchase right now,DISCOUNT COST REDUCE CAN,val
+C009_aug_1,SPK_B,COMMERCE,Can you offer a discount on this purchase? if possible.,can you offer a discount on this purchase if possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_2,SPK_C,COMMERCE,"Excuse me, Can you offer a discount on this purchase? please.",excuse me can you offer a discount on this purchase please,DISCOUNT COST REDUCE CAN,val
+C009_aug_3,SPK_D,COMMERCE,"Excuse me, Can you offer a discount on this purchase? thank you.",excuse me can you offer a discount on this purchase thank you,DISCOUNT COST REDUCE CAN,val
+C009_aug_4,SPK_E,COMMERCE,"Excuse me, Can you offer a discount on this purchase? as soon as possible.",excuse me can you offer a discount on this purchase as soon as possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_5,SPK_F,COMMERCE,"Hello, Can you offer a discount on this purchase?",hello can you offer a discount on this purchase,DISCOUNT COST REDUCE CAN,val
+C009_aug_6,SPK_A,COMMERCE,"Hello, Can you offer a discount on this purchase? right now.",hello can you offer a discount on this purchase right now,DISCOUNT COST REDUCE CAN,val
+C009_aug_7,SPK_B,COMMERCE,"Hello, Can you offer a discount on this purchase? if possible.",hello can you offer a discount on this purchase if possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_8,SPK_C,COMMERCE,"Sir, Can you offer a discount on this purchase? please.",sir can you offer a discount on this purchase please,DISCOUNT COST REDUCE CAN,val
+C009_aug_9,SPK_D,COMMERCE,"Sir, Can you offer a discount on this purchase? thank you.",sir can you offer a discount on this purchase thank you,DISCOUNT COST REDUCE CAN,val
+C009_aug_10,SPK_E,COMMERCE,"Sir, Can you offer a discount on this purchase? as soon as possible.",sir can you offer a discount on this purchase as soon as possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_11,SPK_F,COMMERCE,"Madam, Can you offer a discount on this purchase?",madam can you offer a discount on this purchase,DISCOUNT COST REDUCE CAN,val
+C009_aug_12,SPK_A,COMMERCE,"Madam, Can you offer a discount on this purchase? right now.",madam can you offer a discount on this purchase right now,DISCOUNT COST REDUCE CAN,val
+C009_aug_13,SPK_B,COMMERCE,"Madam, Can you offer a discount on this purchase? if possible.",madam can you offer a discount on this purchase if possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_14,SPK_C,COMMERCE,"Please tell me, Can you offer a discount on this purchase? please.",please tell me can you offer a discount on this purchase please,DISCOUNT COST REDUCE CAN,val
+C009_aug_15,SPK_D,COMMERCE,"Please tell me, Can you offer a discount on this purchase? thank you.",please tell me can you offer a discount on this purchase thank you,DISCOUNT COST REDUCE CAN,val
+C009_aug_16,SPK_E,COMMERCE,"Please tell me, Can you offer a discount on this purchase? as soon as possible.",please tell me can you offer a discount on this purchase as soon as possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_17,SPK_F,COMMERCE,"Can you tell me, Can you offer a discount on this purchase?",can you tell me can you offer a discount on this purchase,DISCOUNT COST REDUCE CAN,val
+C009_aug_18,SPK_A,COMMERCE,"Can you tell me, Can you offer a discount on this purchase? right now.",can you tell me can you offer a discount on this purchase right now,DISCOUNT COST REDUCE CAN,val
+C009_aug_19,SPK_B,COMMERCE,"Can you tell me, Can you offer a discount on this purchase? if possible.",can you tell me can you offer a discount on this purchase if possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_20,SPK_C,COMMERCE,"Could you tell me, Can you offer a discount on this purchase? please.",could you tell me can you offer a discount on this purchase please,DISCOUNT COST REDUCE CAN,val
+C009_aug_21,SPK_D,COMMERCE,"Could you tell me, Can you offer a discount on this purchase? thank you.",could you tell me can you offer a discount on this purchase thank you,DISCOUNT COST REDUCE CAN,val
+C009_aug_22,SPK_E,COMMERCE,"Could you tell me, Can you offer a discount on this purchase? as soon as possible.",could you tell me can you offer a discount on this purchase as soon as possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_23,SPK_F,COMMERCE,"I would like to ask, Can you offer a discount on this purchase?",i would like to ask can you offer a discount on this purchase,DISCOUNT COST REDUCE CAN,val
+C009_aug_24,SPK_A,COMMERCE,"I would like to ask, Can you offer a discount on this purchase? right now.",i would like to ask can you offer a discount on this purchase right now,DISCOUNT COST REDUCE CAN,val
+C009_aug_25,SPK_B,COMMERCE,"I would like to ask, Can you offer a discount on this purchase? if possible.",i would like to ask can you offer a discount on this purchase if possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_26,SPK_C,COMMERCE,"Do you know, Can you offer a discount on this purchase? please.",do you know can you offer a discount on this purchase please,DISCOUNT COST REDUCE CAN,val
+C009_aug_27,SPK_D,COMMERCE,"Do you know, Can you offer a discount on this purchase? thank you.",do you know can you offer a discount on this purchase thank you,DISCOUNT COST REDUCE CAN,val
+C009_aug_28,SPK_E,COMMERCE,"Do you know, Can you offer a discount on this purchase? as soon as possible.",do you know can you offer a discount on this purchase as soon as possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_29,SPK_F,COMMERCE,"Kindly inform me, Can you offer a discount on this purchase?",kindly inform me can you offer a discount on this purchase,DISCOUNT COST REDUCE CAN,val
+C009_aug_30,SPK_A,COMMERCE,"Kindly inform me, Can you offer a discount on this purchase? right now.",kindly inform me can you offer a discount on this purchase right now,DISCOUNT COST REDUCE CAN,val
+C009_aug_31,SPK_B,COMMERCE,"Kindly inform me, Can you offer a discount on this purchase? if possible.",kindly inform me can you offer a discount on this purchase if possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_32,SPK_C,COMMERCE,"May I ask, Can you offer a discount on this purchase? please.",may i ask can you offer a discount on this purchase please,DISCOUNT COST REDUCE CAN,val
+C009_aug_33,SPK_D,COMMERCE,"May I ask, Can you offer a discount on this purchase? thank you.",may i ask can you offer a discount on this purchase thank you,DISCOUNT COST REDUCE CAN,val
+C009_aug_34,SPK_E,COMMERCE,"May I ask, Can you offer a discount on this purchase? as soon as possible.",may i ask can you offer a discount on this purchase as soon as possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_35,SPK_F,COMMERCE,"Pardon me, Can you offer a discount on this purchase?",pardon me can you offer a discount on this purchase,DISCOUNT COST REDUCE CAN,val
+C009_aug_36,SPK_A,COMMERCE,"Pardon me, Can you offer a discount on this purchase? right now.",pardon me can you offer a discount on this purchase right now,DISCOUNT COST REDUCE CAN,val
+C009_aug_37,SPK_B,COMMERCE,"Pardon me, Can you offer a discount on this purchase? if possible.",pardon me can you offer a discount on this purchase if possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_38,SPK_C,COMMERCE,"Quick question, Can you offer a discount on this purchase? please.",quick question can you offer a discount on this purchase please,DISCOUNT COST REDUCE CAN,val
+C009_aug_39,SPK_D,COMMERCE,"Quick question, Can you offer a discount on this purchase? thank you.",quick question can you offer a discount on this purchase thank you,DISCOUNT COST REDUCE CAN,val
+C009_aug_40,SPK_E,COMMERCE,"Quick question, Can you offer a discount on this purchase? as soon as possible.",quick question can you offer a discount on this purchase as soon as possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_41,SPK_F,COMMERCE,"Hey friend, Can you offer a discount on this purchase?",hey friend can you offer a discount on this purchase,DISCOUNT COST REDUCE CAN,val
+C009_aug_42,SPK_A,COMMERCE,"Hey friend, Can you offer a discount on this purchase? right now.",hey friend can you offer a discount on this purchase right now,DISCOUNT COST REDUCE CAN,val
+C009_aug_43,SPK_B,COMMERCE,"Hey friend, Can you offer a discount on this purchase? if possible.",hey friend can you offer a discount on this purchase if possible,DISCOUNT COST REDUCE CAN,val
+C009_aug_44,SPK_C,COMMERCE,"Listen, Can you offer a discount on this purchase? please.",listen can you offer a discount on this purchase please,DISCOUNT COST REDUCE CAN,val
+C009_aug_45,SPK_D,COMMERCE,"Listen, Can you offer a discount on this purchase? thank you.",listen can you offer a discount on this purchase thank you,DISCOUNT COST REDUCE CAN,val
+C009_aug_46,SPK_E,COMMERCE,"Listen, Can you offer a discount on this purchase? as soon as possible.",listen can you offer a discount on this purchase as soon as possible,DISCOUNT COST REDUCE CAN,val
+CG05_orig,SPK_A,COGNITION,I am feeling very happy today.,i am feeling very happy today,TODAY ME HAPPY VERY,val
+CG05_aug_0,SPK_A,COGNITION,I am feeling very happy today right now.,i am feeling very happy today right now,TODAY ME HAPPY VERY,val
+CG05_aug_1,SPK_B,COGNITION,I am feeling very happy today if possible.,i am feeling very happy today if possible,TODAY ME HAPPY VERY,val
+CG05_aug_2,SPK_C,COGNITION,"Excuse me, I am feeling very happy today please.",excuse me i am feeling very happy today please,TODAY ME HAPPY VERY,val
+CG05_aug_3,SPK_D,COGNITION,"Excuse me, I am feeling very happy today thank you.",excuse me i am feeling very happy today thank you,TODAY ME HAPPY VERY,val
+CG05_aug_4,SPK_E,COGNITION,"Excuse me, I am feeling very happy today as soon as possible.",excuse me i am feeling very happy today as soon as possible,TODAY ME HAPPY VERY,val
+CG05_aug_5,SPK_F,COGNITION,"Hello, I am feeling very happy today",hello i am feeling very happy today,TODAY ME HAPPY VERY,val
+CG05_aug_6,SPK_A,COGNITION,"Hello, I am feeling very happy today right now.",hello i am feeling very happy today right now,TODAY ME HAPPY VERY,val
+CG05_aug_7,SPK_B,COGNITION,"Hello, I am feeling very happy today if possible.",hello i am feeling very happy today if possible,TODAY ME HAPPY VERY,val
+CG05_aug_8,SPK_C,COGNITION,"Sir, I am feeling very happy today please.",sir i am feeling very happy today please,TODAY ME HAPPY VERY,val
+CG05_aug_9,SPK_D,COGNITION,"Sir, I am feeling very happy today thank you.",sir i am feeling very happy today thank you,TODAY ME HAPPY VERY,val
+CG05_aug_10,SPK_E,COGNITION,"Sir, I am feeling very happy today as soon as possible.",sir i am feeling very happy today as soon as possible,TODAY ME HAPPY VERY,val
+CG05_aug_11,SPK_F,COGNITION,"Madam, I am feeling very happy today",madam i am feeling very happy today,TODAY ME HAPPY VERY,val
+CG05_aug_12,SPK_A,COGNITION,"Madam, I am feeling very happy today right now.",madam i am feeling very happy today right now,TODAY ME HAPPY VERY,val
+CG05_aug_13,SPK_B,COGNITION,"Madam, I am feeling very happy today if possible.",madam i am feeling very happy today if possible,TODAY ME HAPPY VERY,val
+CG05_aug_14,SPK_C,COGNITION,"Please tell me, I am feeling very happy today please.",please tell me i am feeling very happy today please,TODAY ME HAPPY VERY,val
+CG05_aug_15,SPK_D,COGNITION,"Please tell me, I am feeling very happy today thank you.",please tell me i am feeling very happy today thank you,TODAY ME HAPPY VERY,val
+CG05_aug_16,SPK_E,COGNITION,"Please tell me, I am feeling very happy today as soon as possible.",please tell me i am feeling very happy today as soon as possible,TODAY ME HAPPY VERY,val
+CG05_aug_17,SPK_F,COGNITION,"Can you tell me, I am feeling very happy today",can you tell me i am feeling very happy today,TODAY ME HAPPY VERY,val
+CG05_aug_18,SPK_A,COGNITION,"Can you tell me, I am feeling very happy today right now.",can you tell me i am feeling very happy today right now,TODAY ME HAPPY VERY,val
+CG05_aug_19,SPK_B,COGNITION,"Can you tell me, I am feeling very happy today if possible.",can you tell me i am feeling very happy today if possible,TODAY ME HAPPY VERY,val
+CG05_aug_20,SPK_C,COGNITION,"Could you tell me, I am feeling very happy today please.",could you tell me i am feeling very happy today please,TODAY ME HAPPY VERY,val
+CG05_aug_21,SPK_D,COGNITION,"Could you tell me, I am feeling very happy today thank you.",could you tell me i am feeling very happy today thank you,TODAY ME HAPPY VERY,val
+CG05_aug_22,SPK_E,COGNITION,"Could you tell me, I am feeling very happy today as soon as possible.",could you tell me i am feeling very happy today as soon as possible,TODAY ME HAPPY VERY,val
+CG05_aug_23,SPK_F,COGNITION,"I would like to ask, I am feeling very happy today",i would like to ask i am feeling very happy today,TODAY ME HAPPY VERY,val
+CG05_aug_24,SPK_A,COGNITION,"I would like to ask, I am feeling very happy today right now.",i would like to ask i am feeling very happy today right now,TODAY ME HAPPY VERY,val
+CG05_aug_25,SPK_B,COGNITION,"I would like to ask, I am feeling very happy today if possible.",i would like to ask i am feeling very happy today if possible,TODAY ME HAPPY VERY,val
+CG05_aug_26,SPK_C,COGNITION,"Do you know, I am feeling very happy today please.",do you know i am feeling very happy today please,TODAY ME HAPPY VERY,val
+CG05_aug_27,SPK_D,COGNITION,"Do you know, I am feeling very happy today thank you.",do you know i am feeling very happy today thank you,TODAY ME HAPPY VERY,val
+CG05_aug_28,SPK_E,COGNITION,"Do you know, I am feeling very happy today as soon as possible.",do you know i am feeling very happy today as soon as possible,TODAY ME HAPPY VERY,val
+CG05_aug_29,SPK_F,COGNITION,"Kindly inform me, I am feeling very happy today",kindly inform me i am feeling very happy today,TODAY ME HAPPY VERY,val
+CG05_aug_30,SPK_A,COGNITION,"Kindly inform me, I am feeling very happy today right now.",kindly inform me i am feeling very happy today right now,TODAY ME HAPPY VERY,val
+CG05_aug_31,SPK_B,COGNITION,"Kindly inform me, I am feeling very happy today if possible.",kindly inform me i am feeling very happy today if possible,TODAY ME HAPPY VERY,val
+CG05_aug_32,SPK_C,COGNITION,"May I ask, I am feeling very happy today please.",may i ask i am feeling very happy today please,TODAY ME HAPPY VERY,val
+CG05_aug_33,SPK_D,COGNITION,"May I ask, I am feeling very happy today thank you.",may i ask i am feeling very happy today thank you,TODAY ME HAPPY VERY,val
+CG05_aug_34,SPK_E,COGNITION,"May I ask, I am feeling very happy today as soon as possible.",may i ask i am feeling very happy today as soon as possible,TODAY ME HAPPY VERY,val
+CG05_aug_35,SPK_F,COGNITION,"Pardon me, I am feeling very happy today",pardon me i am feeling very happy today,TODAY ME HAPPY VERY,val
+CG05_aug_36,SPK_A,COGNITION,"Pardon me, I am feeling very happy today right now.",pardon me i am feeling very happy today right now,TODAY ME HAPPY VERY,val
+CG05_aug_37,SPK_B,COGNITION,"Pardon me, I am feeling very happy today if possible.",pardon me i am feeling very happy today if possible,TODAY ME HAPPY VERY,val
+CG05_aug_38,SPK_C,COGNITION,"Quick question, I am feeling very happy today please.",quick question i am feeling very happy today please,TODAY ME HAPPY VERY,val
+CG05_aug_39,SPK_D,COGNITION,"Quick question, I am feeling very happy today thank you.",quick question i am feeling very happy today thank you,TODAY ME HAPPY VERY,val
+CG05_aug_40,SPK_E,COGNITION,"Quick question, I am feeling very happy today as soon as possible.",quick question i am feeling very happy today as soon as possible,TODAY ME HAPPY VERY,val
+CG05_aug_41,SPK_F,COGNITION,"Hey friend, I am feeling very happy today",hey friend i am feeling very happy today,TODAY ME HAPPY VERY,val
+CG05_aug_42,SPK_A,COGNITION,"Hey friend, I am feeling very happy today right now.",hey friend i am feeling very happy today right now,TODAY ME HAPPY VERY,val
+CG05_aug_43,SPK_B,COGNITION,"Hey friend, I am feeling very happy today if possible.",hey friend i am feeling very happy today if possible,TODAY ME HAPPY VERY,val
+CG05_aug_44,SPK_C,COGNITION,"Listen, I am feeling very happy today please.",listen i am feeling very happy today please,TODAY ME HAPPY VERY,val
+CG05_aug_45,SPK_D,COGNITION,"Listen, I am feeling very happy today thank you.",listen i am feeling very happy today thank you,TODAY ME HAPPY VERY,val
+CG05_aug_46,SPK_E,COGNITION,"Listen, I am feeling very happy today as soon as possible.",listen i am feeling very happy today as soon as possible,TODAY ME HAPPY VERY,val

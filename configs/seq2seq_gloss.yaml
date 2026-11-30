@@ -1,0 +1,17 @@
+# Seq2Seq ISL Gloss Translation Config
+model_name: seq2seq_transformer_translator
+model_type: seq2seq
+encoder_layers: 3
+decoder_layers: 3
+embed_dim: 128
+num_heads: 4
+ff_dim: 256
+max_src_len: 64
+max_tgt_len: 32
+dropout: 0.1
+learning_rate: 0.0005
+batch_size: 16
+epochs: 45
+teacher_forcing_ratio: 0.75
+beam_size: 3
+random_seed: 42

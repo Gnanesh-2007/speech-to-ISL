@@ -1,0 +1,222 @@
+sample_id,seed_id,speaker_id,category,english_text,cleaned_text,gloss_sequence,is_root,split
+A003_orig,A003,SPK_C,ASSISTANCE,I do not understand sign language.,i do not understand sign language,ME SIGN NOT_UNDERSTAND,True,val
+A003_aug_0,A003,SPK_A,ASSISTANCE,I do not understand sign language right now.,i do not understand sign language right now,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_1,A003,SPK_B,ASSISTANCE,"Excuse me, I do not understand sign language thank you.",excuse me i do not understand sign language thank you,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_2,A003,SPK_C,ASSISTANCE,"Hello, I do not understand sign language please.",hello i do not understand sign language please,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_3,A003,SPK_D,ASSISTANCE,"Hello, I do not understand sign language as soon as possible.",hello i do not understand sign language as soon as possible,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_4,A003,SPK_A,ASSISTANCE,"Please tell me, I do not understand sign language",please tell me i do not understand sign language,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_5,A003,SPK_B,ASSISTANCE,"Please tell me, I do not understand sign language right now.",please tell me i do not understand sign language right now,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_6,A003,SPK_C,ASSISTANCE,"Can you tell me, I do not understand sign language thank you.",can you tell me i do not understand sign language thank you,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_7,A003,SPK_D,ASSISTANCE,"Could you tell me, I do not understand sign language please.",could you tell me i do not understand sign language please,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_8,A003,SPK_A,ASSISTANCE,"Could you tell me, I do not understand sign language as soon as possible.",could you tell me i do not understand sign language as soon as possible,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_9,A003,SPK_B,ASSISTANCE,"I want to ask, I do not understand sign language",i want to ask i do not understand sign language,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_10,A003,SPK_C,ASSISTANCE,"I want to ask, I do not understand sign language right now.",i want to ask i do not understand sign language right now,ME SIGN NOT_UNDERSTAND,False,val
+A003_aug_11,A003,SPK_D,ASSISTANCE,"Kindly inform me, I do not understand sign language thank you.",kindly inform me i do not understand sign language thank you,ME SIGN NOT_UNDERSTAND,False,val
+A009_orig,A009,SPK_A,ASSISTANCE,Can you write it down on paper?,can you write it down on paper,PAPER WRITE PLEASE,True,val
+A009_aug_0,A009,SPK_A,ASSISTANCE,Can you write it down on paper? right now.,can you write it down on paper right now,PAPER WRITE PLEASE,False,val
+A009_aug_1,A009,SPK_B,ASSISTANCE,"Excuse me, Can you write it down on paper? thank you.",excuse me can you write it down on paper thank you,PAPER WRITE PLEASE,False,val
+A009_aug_2,A009,SPK_C,ASSISTANCE,"Hello, Can you write it down on paper? please.",hello can you write it down on paper please,PAPER WRITE PLEASE,False,val
+A009_aug_3,A009,SPK_D,ASSISTANCE,"Hello, Can you write it down on paper? as soon as possible.",hello can you write it down on paper as soon as possible,PAPER WRITE PLEASE,False,val
+A009_aug_4,A009,SPK_A,ASSISTANCE,"Please tell me, Can you write it down on paper?",please tell me can you write it down on paper,PAPER WRITE PLEASE,False,val
+A009_aug_5,A009,SPK_B,ASSISTANCE,"Please tell me, Can you write it down on paper? right now.",please tell me can you write it down on paper right now,PAPER WRITE PLEASE,False,val
+A009_aug_6,A009,SPK_C,ASSISTANCE,"Can you tell me, Can you write it down on paper? thank you.",can you tell me can you write it down on paper thank you,PAPER WRITE PLEASE,False,val
+A009_aug_7,A009,SPK_D,ASSISTANCE,"Could you tell me, Can you write it down on paper? please.",could you tell me can you write it down on paper please,PAPER WRITE PLEASE,False,val
+A009_aug_8,A009,SPK_A,ASSISTANCE,"Could you tell me, Can you write it down on paper? as soon as possible.",could you tell me can you write it down on paper as soon as possible,PAPER WRITE PLEASE,False,val
+A009_aug_9,A009,SPK_B,ASSISTANCE,"I want to ask, Can you write it down on paper?",i want to ask can you write it down on paper,PAPER WRITE PLEASE,False,val
+A009_aug_10,A009,SPK_C,ASSISTANCE,"I want to ask, Can you write it down on paper? right now.",i want to ask can you write it down on paper right now,PAPER WRITE PLEASE,False,val
+A009_aug_11,A009,SPK_D,ASSISTANCE,"Kindly inform me, Can you write it down on paper? thank you.",kindly inform me can you write it down on paper thank you,PAPER WRITE PLEASE,False,val
+CG03_orig,CG03,SPK_C,COGNITION,What is your opinion about this idea?,what is your opinion about this idea,IDEA YOUR OPINION WHAT,True,val
+CG03_aug_0,CG03,SPK_A,COGNITION,What is your opinion about this idea? right now.,what is your opinion about this idea right now,YOU OPINION IDEA RIGHT NOW WHAT,False,val
+CG03_aug_1,CG03,SPK_B,COGNITION,"Excuse me, What is your opinion about this idea? thank you.",excuse me what is your opinion about this idea thank you,EXCUSE ME YOU OPINION IDEA THANK_YOU WHAT,False,val
+CG03_aug_2,CG03,SPK_C,COGNITION,"Hello, What is your opinion about this idea? please.",hello what is your opinion about this idea please,HELLO YOU OPINION IDEA PLEASE WHAT,False,val
+CG03_aug_3,CG03,SPK_D,COGNITION,"Hello, What is your opinion about this idea? as soon as possible.",hello what is your opinion about this idea as soon as possible,HELLO YOU OPINION IDEA AS SOON AS POSSIBLE WHAT,False,val
+CG03_aug_4,CG03,SPK_A,COGNITION,"Please tell me, What is your opinion about this idea?",please tell me what is your opinion about this idea,PLEASE TELL ME YOU OPINION IDEA WHAT,False,val
+CG03_aug_5,CG03,SPK_B,COGNITION,"Please tell me, What is your opinion about this idea? right now.",please tell me what is your opinion about this idea right now,PLEASE TELL ME YOU OPINION IDEA RIGHT NOW WHAT,False,val
+CG03_aug_6,CG03,SPK_C,COGNITION,"Can you tell me, What is your opinion about this idea? thank you.",can you tell me what is your opinion about this idea thank you,YOU TELL ME OPINION IDEA THANK_YOU WHAT,False,val
+CG03_aug_7,CG03,SPK_D,COGNITION,"Could you tell me, What is your opinion about this idea? please.",could you tell me what is your opinion about this idea please,YOU TELL ME OPINION IDEA PLEASE WHAT,False,val
+CG03_aug_8,CG03,SPK_A,COGNITION,"Could you tell me, What is your opinion about this idea? as soon as possible.",could you tell me what is your opinion about this idea as soon as possible,YOU TELL ME OPINION IDEA AS SOON AS POSSIBLE WHAT,False,val
+CG03_aug_9,CG03,SPK_B,COGNITION,"I want to ask, What is your opinion about this idea?",i want to ask what is your opinion about this idea,ME WANT ASK YOU OPINION IDEA WHAT,False,val
+CG03_aug_10,CG03,SPK_C,COGNITION,"I want to ask, What is your opinion about this idea? right now.",i want to ask what is your opinion about this idea right now,ME WANT ASK YOU OPINION IDEA RIGHT NOW WHAT,False,val
+CG03_aug_11,CG03,SPK_D,COGNITION,"Kindly inform me, What is your opinion about this idea? thank you.",kindly inform me what is your opinion about this idea thank you,KINDLY INFORM ME YOU OPINION IDEA THANK_YOU WHAT,False,val
+C002_orig,C002,SPK_C,COMMERCE,What is the price of this book?,what is the price of this book,BOOK COST WHAT,True,val
+C002_aug_0,C002,SPK_A,COMMERCE,What is the price of this book? right now.,what is the price of this book right now,COST BOOK RIGHT NOW WHAT,False,val
+C002_aug_1,C002,SPK_B,COMMERCE,"Excuse me, What is the price of this book? thank you.",excuse me what is the price of this book thank you,EXCUSE ME COST BOOK THANK_YOU WHAT,False,val
+C002_aug_2,C002,SPK_C,COMMERCE,"Hello, What is the price of this book? please.",hello what is the price of this book please,HELLO COST BOOK PLEASE WHAT,False,val
+C002_aug_3,C002,SPK_D,COMMERCE,"Hello, What is the price of this book? as soon as possible.",hello what is the price of this book as soon as possible,HELLO COST BOOK AS SOON AS POSSIBLE WHAT,False,val
+C002_aug_4,C002,SPK_A,COMMERCE,"Please tell me, What is the price of this book?",please tell me what is the price of this book,PLEASE TELL ME COST BOOK WHAT,False,val
+C002_aug_5,C002,SPK_B,COMMERCE,"Please tell me, What is the price of this book? right now.",please tell me what is the price of this book right now,PLEASE TELL ME COST BOOK RIGHT NOW WHAT,False,val
+C002_aug_6,C002,SPK_C,COMMERCE,"Can you tell me, What is the price of this book? thank you.",can you tell me what is the price of this book thank you,YOU TELL ME COST BOOK THANK_YOU WHAT,False,val
+C002_aug_7,C002,SPK_D,COMMERCE,"Could you tell me, What is the price of this book? please.",could you tell me what is the price of this book please,YOU TELL ME COST BOOK PLEASE WHAT,False,val
+C002_aug_8,C002,SPK_A,COMMERCE,"Could you tell me, What is the price of this book? as soon as possible.",could you tell me what is the price of this book as soon as possible,YOU TELL ME COST BOOK AS SOON AS POSSIBLE WHAT,False,val
+C002_aug_9,C002,SPK_B,COMMERCE,"I want to ask, What is the price of this book?",i want to ask what is the price of this book,ME WANT ASK COST BOOK WHAT,False,val
+C002_aug_10,C002,SPK_C,COMMERCE,"I want to ask, What is the price of this book? right now.",i want to ask what is the price of this book right now,ME WANT ASK COST BOOK RIGHT NOW WHAT,False,val
+C002_aug_11,C002,SPK_D,COMMERCE,"Kindly inform me, What is the price of this book? thank you.",kindly inform me what is the price of this book thank you,KINDLY INFORM ME COST BOOK THANK_YOU WHAT,False,val
+CR03_orig,CR03,SPK_C,COURTESY,"Excuse me, can I pass through?",excuse me can i pass through,EXCUSE PASS PLEASE,True,val
+CR03_aug_0,CR03,SPK_A,COURTESY,"Excuse me, can I pass through? right now.",excuse me can i pass through right now,EXCUSE PASS PLEASE,False,val
+CR03_aug_1,CR03,SPK_B,COURTESY,"Excuse me, Excuse me, can I pass through? thank you.",excuse me excuse me can i pass through thank you,EXCUSE PASS PLEASE,False,val
+CR03_aug_2,CR03,SPK_C,COURTESY,"Hello, Excuse me, can I pass through? please.",hello excuse me can i pass through please,EXCUSE PASS PLEASE,False,val
+CR03_aug_3,CR03,SPK_D,COURTESY,"Hello, Excuse me, can I pass through? as soon as possible.",hello excuse me can i pass through as soon as possible,EXCUSE PASS PLEASE,False,val
+CR03_aug_4,CR03,SPK_A,COURTESY,"Please tell me, Excuse me, can I pass through?",please tell me excuse me can i pass through,EXCUSE PASS PLEASE,False,val
+CR03_aug_5,CR03,SPK_B,COURTESY,"Please tell me, Excuse me, can I pass through? right now.",please tell me excuse me can i pass through right now,EXCUSE PASS PLEASE,False,val
+CR03_aug_6,CR03,SPK_C,COURTESY,"Can you tell me, Excuse me, can I pass through? thank you.",can you tell me excuse me can i pass through thank you,EXCUSE PASS PLEASE,False,val
+CR03_aug_7,CR03,SPK_D,COURTESY,"Could you tell me, Excuse me, can I pass through? please.",could you tell me excuse me can i pass through please,EXCUSE PASS PLEASE,False,val
+CR03_aug_8,CR03,SPK_A,COURTESY,"Could you tell me, Excuse me, can I pass through? as soon as possible.",could you tell me excuse me can i pass through as soon as possible,EXCUSE PASS PLEASE,False,val
+CR03_aug_9,CR03,SPK_B,COURTESY,"I want to ask, Excuse me, can I pass through?",i want to ask excuse me can i pass through,EXCUSE PASS PLEASE,False,val
+CR03_aug_10,CR03,SPK_C,COURTESY,"I want to ask, Excuse me, can I pass through? right now.",i want to ask excuse me can i pass through right now,EXCUSE PASS PLEASE,False,val
+CR03_aug_11,CR03,SPK_D,COURTESY,"Kindly inform me, Excuse me, can I pass through? thank you.",kindly inform me excuse me can i pass through thank you,EXCUSE PASS PLEASE,False,val
+D002_orig,D002,SPK_B,DAILY_LIFE,Where can I get good food?,where can i get good food,FOOD GOOD WHERE,True,val
+D002_aug_0,D002,SPK_A,DAILY_LIFE,Where can I get good food? right now.,where can i get good food right now,ME GET GOOD FOOD RIGHT NOW WHERE,False,val
+D002_aug_1,D002,SPK_B,DAILY_LIFE,"Excuse me, Where can I get good food? thank you.",excuse me where can i get good food thank you,EXCUSE ME GET GOOD FOOD THANK_YOU WHERE,False,val
+D002_aug_2,D002,SPK_C,DAILY_LIFE,"Hello, Where can I get good food? please.",hello where can i get good food please,HELLO ME GET GOOD FOOD PLEASE WHERE,False,val
+D002_aug_3,D002,SPK_D,DAILY_LIFE,"Hello, Where can I get good food? as soon as possible.",hello where can i get good food as soon as possible,HELLO ME GET GOOD FOOD AS SOON AS POSSIBLE WHERE,False,val
+D002_aug_4,D002,SPK_A,DAILY_LIFE,"Please tell me, Where can I get good food?",please tell me where can i get good food,PLEASE TELL ME GET GOOD FOOD WHERE,False,val
+D002_aug_5,D002,SPK_B,DAILY_LIFE,"Please tell me, Where can I get good food? right now.",please tell me where can i get good food right now,PLEASE TELL ME GET GOOD FOOD RIGHT NOW WHERE,False,val
+D002_aug_6,D002,SPK_C,DAILY_LIFE,"Can you tell me, Where can I get good food? thank you.",can you tell me where can i get good food thank you,YOU TELL ME GET GOOD FOOD THANK_YOU WHERE,False,val
+D002_aug_7,D002,SPK_D,DAILY_LIFE,"Could you tell me, Where can I get good food? please.",could you tell me where can i get good food please,YOU TELL ME GET GOOD FOOD PLEASE WHERE,False,val
+D002_aug_8,D002,SPK_A,DAILY_LIFE,"Could you tell me, Where can I get good food? as soon as possible.",could you tell me where can i get good food as soon as possible,YOU TELL ME GET GOOD FOOD AS SOON AS POSSIBLE WHERE,False,val
+D002_aug_9,D002,SPK_B,DAILY_LIFE,"I want to ask, Where can I get good food?",i want to ask where can i get good food,ME WANT ASK GET GOOD FOOD WHERE,False,val
+D002_aug_10,D002,SPK_C,DAILY_LIFE,"I want to ask, Where can I get good food? right now.",i want to ask where can i get good food right now,ME WANT ASK GET GOOD FOOD RIGHT NOW WHERE,False,val
+D002_aug_11,D002,SPK_D,DAILY_LIFE,"Kindly inform me, Where can I get good food? thank you.",kindly inform me where can i get good food thank you,KINDLY INFORM ME GET GOOD FOOD THANK_YOU WHERE,False,val
+D008_orig,D008,SPK_D,DAILY_LIFE,I am going home to take rest.,i am going home to take rest,HOME GO REST ME,True,val
+D008_aug_0,D008,SPK_A,DAILY_LIFE,I am going home to take rest right now.,i am going home to take rest right now,HOME GO REST ME,False,val
+D008_aug_1,D008,SPK_B,DAILY_LIFE,"Excuse me, I am going home to take rest thank you.",excuse me i am going home to take rest thank you,HOME GO REST ME,False,val
+D008_aug_2,D008,SPK_C,DAILY_LIFE,"Hello, I am going home to take rest please.",hello i am going home to take rest please,HOME GO REST ME,False,val
+D008_aug_3,D008,SPK_D,DAILY_LIFE,"Hello, I am going home to take rest as soon as possible.",hello i am going home to take rest as soon as possible,HOME GO REST ME,False,val
+D008_aug_4,D008,SPK_A,DAILY_LIFE,"Please tell me, I am going home to take rest",please tell me i am going home to take rest,HOME GO REST ME,False,val
+D008_aug_5,D008,SPK_B,DAILY_LIFE,"Please tell me, I am going home to take rest right now.",please tell me i am going home to take rest right now,HOME GO REST ME,False,val
+D008_aug_6,D008,SPK_C,DAILY_LIFE,"Can you tell me, I am going home to take rest thank you.",can you tell me i am going home to take rest thank you,HOME GO REST ME,False,val
+D008_aug_7,D008,SPK_D,DAILY_LIFE,"Could you tell me, I am going home to take rest please.",could you tell me i am going home to take rest please,HOME GO REST ME,False,val
+D008_aug_8,D008,SPK_A,DAILY_LIFE,"Could you tell me, I am going home to take rest as soon as possible.",could you tell me i am going home to take rest as soon as possible,HOME GO REST ME,False,val
+D008_aug_9,D008,SPK_B,DAILY_LIFE,"I want to ask, I am going home to take rest",i want to ask i am going home to take rest,HOME GO REST ME,False,val
+D008_aug_10,D008,SPK_C,DAILY_LIFE,"I want to ask, I am going home to take rest right now.",i want to ask i am going home to take rest right now,HOME GO REST ME,False,val
+D008_aug_11,D008,SPK_D,DAILY_LIFE,"Kindly inform me, I am going home to take rest thank you.",kindly inform me i am going home to take rest thank you,HOME GO REST ME,False,val
+ED03_orig,ED03,SPK_C,EDUCATION,I want to learn sign language.,i want to learn sign language,ME SIGN LEARN WANT,True,val
+ED03_aug_0,ED03,SPK_A,EDUCATION,I want to learn sign language right now.,i want to learn sign language right now,ME SIGN LEARN WANT,False,val
+ED03_aug_1,ED03,SPK_B,EDUCATION,"Excuse me, I want to learn sign language thank you.",excuse me i want to learn sign language thank you,ME SIGN LEARN WANT,False,val
+ED03_aug_2,ED03,SPK_C,EDUCATION,"Hello, I want to learn sign language please.",hello i want to learn sign language please,ME SIGN LEARN WANT,False,val
+ED03_aug_3,ED03,SPK_D,EDUCATION,"Hello, I want to learn sign language as soon as possible.",hello i want to learn sign language as soon as possible,ME SIGN LEARN WANT,False,val
+ED03_aug_4,ED03,SPK_A,EDUCATION,"Please tell me, I want to learn sign language",please tell me i want to learn sign language,ME SIGN LEARN WANT,False,val
+ED03_aug_5,ED03,SPK_B,EDUCATION,"Please tell me, I want to learn sign language right now.",please tell me i want to learn sign language right now,ME SIGN LEARN WANT,False,val
+ED03_aug_6,ED03,SPK_C,EDUCATION,"Can you tell me, I want to learn sign language thank you.",can you tell me i want to learn sign language thank you,ME SIGN LEARN WANT,False,val
+ED03_aug_7,ED03,SPK_D,EDUCATION,"Could you tell me, I want to learn sign language please.",could you tell me i want to learn sign language please,ME SIGN LEARN WANT,False,val
+ED03_aug_8,ED03,SPK_A,EDUCATION,"Could you tell me, I want to learn sign language as soon as possible.",could you tell me i want to learn sign language as soon as possible,ME SIGN LEARN WANT,False,val
+ED03_aug_9,ED03,SPK_B,EDUCATION,"I want to ask, I want to learn sign language",i want to ask i want to learn sign language,ME SIGN LEARN WANT,False,val
+ED03_aug_10,ED03,SPK_C,EDUCATION,"I want to ask, I want to learn sign language right now.",i want to ask i want to learn sign language right now,ME SIGN LEARN WANT,False,val
+ED03_aug_11,ED03,SPK_D,EDUCATION,"Kindly inform me, I want to learn sign language thank you.",kindly inform me i want to learn sign language thank you,ME SIGN LEARN WANT,False,val
+ED06_orig,ED06,SPK_B,EDUCATION,The examination starts at nine in the morning.,the examination starts at nine in the morning,MORNING EXAM START TIME,True,val
+ED06_aug_0,ED06,SPK_A,EDUCATION,The examination starts at nine in the morning right now.,the examination starts at nine in the morning right now,MORNING EXAM START TIME,False,val
+ED06_aug_1,ED06,SPK_B,EDUCATION,"Excuse me, The examination starts at nine in the morning thank you.",excuse me the examination starts at nine in the morning thank you,MORNING EXAM START TIME,False,val
+ED06_aug_2,ED06,SPK_C,EDUCATION,"Hello, The examination starts at nine in the morning please.",hello the examination starts at nine in the morning please,MORNING EXAM START TIME,False,val
+ED06_aug_3,ED06,SPK_D,EDUCATION,"Hello, The examination starts at nine in the morning as soon as possible.",hello the examination starts at nine in the morning as soon as possible,MORNING EXAM START TIME,False,val
+ED06_aug_4,ED06,SPK_A,EDUCATION,"Please tell me, The examination starts at nine in the morning",please tell me the examination starts at nine in the morning,MORNING EXAM START TIME,False,val
+ED06_aug_5,ED06,SPK_B,EDUCATION,"Please tell me, The examination starts at nine in the morning right now.",please tell me the examination starts at nine in the morning right now,MORNING EXAM START TIME,False,val
+ED06_aug_6,ED06,SPK_C,EDUCATION,"Can you tell me, The examination starts at nine in the morning thank you.",can you tell me the examination starts at nine in the morning thank you,MORNING EXAM START TIME,False,val
+ED06_aug_7,ED06,SPK_D,EDUCATION,"Could you tell me, The examination starts at nine in the morning please.",could you tell me the examination starts at nine in the morning please,MORNING EXAM START TIME,False,val
+ED06_aug_8,ED06,SPK_A,EDUCATION,"Could you tell me, The examination starts at nine in the morning as soon as possible.",could you tell me the examination starts at nine in the morning as soon as possible,MORNING EXAM START TIME,False,val
+ED06_aug_9,ED06,SPK_B,EDUCATION,"I want to ask, The examination starts at nine in the morning",i want to ask the examination starts at nine in the morning,MORNING EXAM START TIME,False,val
+ED06_aug_10,ED06,SPK_C,EDUCATION,"I want to ask, The examination starts at nine in the morning right now.",i want to ask the examination starts at nine in the morning right now,MORNING EXAM START TIME,False,val
+ED06_aug_11,ED06,SPK_D,EDUCATION,"Kindly inform me, The examination starts at nine in the morning thank you.",kindly inform me the examination starts at nine in the morning thank you,MORNING EXAM START TIME,False,val
+E008_orig,E008,SPK_B,EMERGENCY,Call the police immediately.,call the police immediately,POLICE CALL NOW,True,val
+E008_aug_0,E008,SPK_A,EMERGENCY,Call the police immediately right now.,call the police immediately right now,POLICE CALL NOW,False,val
+E008_aug_1,E008,SPK_B,EMERGENCY,"Excuse me, Call the police immediately thank you.",excuse me call the police immediately thank you,POLICE CALL NOW,False,val
+E008_aug_2,E008,SPK_C,EMERGENCY,"Hello, Call the police immediately please.",hello call the police immediately please,POLICE CALL NOW,False,val
+E008_aug_3,E008,SPK_D,EMERGENCY,"Hello, Call the police immediately as soon as possible.",hello call the police immediately as soon as possible,POLICE CALL NOW,False,val
+E008_aug_4,E008,SPK_A,EMERGENCY,"Please tell me, Call the police immediately",please tell me call the police immediately,POLICE CALL NOW,False,val
+E008_aug_5,E008,SPK_B,EMERGENCY,"Please tell me, Call the police immediately right now.",please tell me call the police immediately right now,POLICE CALL NOW,False,val
+E008_aug_6,E008,SPK_C,EMERGENCY,"Can you tell me, Call the police immediately thank you.",can you tell me call the police immediately thank you,POLICE CALL NOW,False,val
+E008_aug_7,E008,SPK_D,EMERGENCY,"Could you tell me, Call the police immediately please.",could you tell me call the police immediately please,POLICE CALL NOW,False,val
+E008_aug_8,E008,SPK_A,EMERGENCY,"Could you tell me, Call the police immediately as soon as possible.",could you tell me call the police immediately as soon as possible,POLICE CALL NOW,False,val
+E008_aug_9,E008,SPK_B,EMERGENCY,"I want to ask, Call the police immediately",i want to ask call the police immediately,POLICE CALL NOW,False,val
+E008_aug_10,E008,SPK_C,EMERGENCY,"I want to ask, Call the police immediately right now.",i want to ask call the police immediately right now,POLICE CALL NOW,False,val
+E008_aug_11,E008,SPK_D,EMERGENCY,"Kindly inform me, Call the police immediately thank you.",kindly inform me call the police immediately thank you,POLICE CALL NOW,False,val
+E002_orig,E002,SPK_D,EMERGENCY,I need a doctor right now.,i need a doctor right now,DOCTOR ME NEED NOW,True,val
+E002_aug_0,E002,SPK_A,EMERGENCY,I need a doctor right now right now.,i need a doctor right now right now,DOCTOR ME NEED NOW,False,val
+E002_aug_1,E002,SPK_B,EMERGENCY,"Excuse me, I need a doctor right now thank you.",excuse me i need a doctor right now thank you,DOCTOR ME NEED NOW,False,val
+E002_aug_2,E002,SPK_C,EMERGENCY,"Hello, I need a doctor right now please.",hello i need a doctor right now please,DOCTOR ME NEED NOW,False,val
+E002_aug_3,E002,SPK_D,EMERGENCY,"Hello, I need a doctor right now as soon as possible.",hello i need a doctor right now as soon as possible,DOCTOR ME NEED NOW,False,val
+E002_aug_4,E002,SPK_A,EMERGENCY,"Please tell me, I need a doctor right now",please tell me i need a doctor right now,DOCTOR ME NEED NOW,False,val
+E002_aug_5,E002,SPK_B,EMERGENCY,"Please tell me, I need a doctor right now right now.",please tell me i need a doctor right now right now,DOCTOR ME NEED NOW,False,val
+E002_aug_6,E002,SPK_C,EMERGENCY,"Can you tell me, I need a doctor right now thank you.",can you tell me i need a doctor right now thank you,DOCTOR ME NEED NOW,False,val
+E002_aug_7,E002,SPK_D,EMERGENCY,"Could you tell me, I need a doctor right now please.",could you tell me i need a doctor right now please,DOCTOR ME NEED NOW,False,val
+E002_aug_8,E002,SPK_A,EMERGENCY,"Could you tell me, I need a doctor right now as soon as possible.",could you tell me i need a doctor right now as soon as possible,DOCTOR ME NEED NOW,False,val
+E002_aug_9,E002,SPK_B,EMERGENCY,"I want to ask, I need a doctor right now",i want to ask i need a doctor right now,DOCTOR ME NEED NOW,False,val
+E002_aug_10,E002,SPK_C,EMERGENCY,"I want to ask, I need a doctor right now right now.",i want to ask i need a doctor right now right now,DOCTOR ME NEED NOW,False,val
+E002_aug_11,E002,SPK_D,EMERGENCY,"Kindly inform me, I need a doctor right now thank you.",kindly inform me i need a doctor right now thank you,DOCTOR ME NEED NOW,False,val
+G006_orig,G006,SPK_B,GREETING,"Goodbye, see you tomorrow.",goodbye see you tomorrow,TOMORROW MEET GOODBYE,True,val
+G006_aug_0,G006,SPK_A,GREETING,"Goodbye, see you tomorrow right now.",goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,False,val
+G006_aug_1,G006,SPK_B,GREETING,"Excuse me, Goodbye, see you tomorrow thank you.",excuse me goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,False,val
+G006_aug_2,G006,SPK_C,GREETING,"Hello, Goodbye, see you tomorrow please.",hello goodbye see you tomorrow please,TOMORROW MEET GOODBYE,False,val
+G006_aug_3,G006,SPK_D,GREETING,"Hello, Goodbye, see you tomorrow as soon as possible.",hello goodbye see you tomorrow as soon as possible,TOMORROW MEET GOODBYE,False,val
+G006_aug_4,G006,SPK_A,GREETING,"Please tell me, Goodbye, see you tomorrow",please tell me goodbye see you tomorrow,TOMORROW MEET GOODBYE,False,val
+G006_aug_5,G006,SPK_B,GREETING,"Please tell me, Goodbye, see you tomorrow right now.",please tell me goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,False,val
+G006_aug_6,G006,SPK_C,GREETING,"Can you tell me, Goodbye, see you tomorrow thank you.",can you tell me goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,False,val
+G006_aug_7,G006,SPK_D,GREETING,"Could you tell me, Goodbye, see you tomorrow please.",could you tell me goodbye see you tomorrow please,TOMORROW MEET GOODBYE,False,val
+G006_aug_8,G006,SPK_A,GREETING,"Could you tell me, Goodbye, see you tomorrow as soon as possible.",could you tell me goodbye see you tomorrow as soon as possible,TOMORROW MEET GOODBYE,False,val
+G006_aug_9,G006,SPK_B,GREETING,"I want to ask, Goodbye, see you tomorrow",i want to ask goodbye see you tomorrow,TOMORROW MEET GOODBYE,False,val
+G006_aug_10,G006,SPK_C,GREETING,"I want to ask, Goodbye, see you tomorrow right now.",i want to ask goodbye see you tomorrow right now,TOMORROW MEET GOODBYE,False,val
+G006_aug_11,G006,SPK_D,GREETING,"Kindly inform me, Goodbye, see you tomorrow thank you.",kindly inform me goodbye see you tomorrow thank you,TOMORROW MEET GOODBYE,False,val
+G011_orig,G011,SPK_A,GREETING,"Hi there, hope you are doing well.",hi there hope you are doing well,HELLO YOU GOOD HOPE,True,val
+G011_aug_0,G011,SPK_A,GREETING,"Hi there, hope you are doing well right now.",hi there hope you are doing well right now,HELLO YOU GOOD HOPE,False,val
+G011_aug_1,G011,SPK_B,GREETING,"Excuse me, Hi there, hope you are doing well thank you.",excuse me hi there hope you are doing well thank you,HELLO YOU GOOD HOPE,False,val
+G011_aug_2,G011,SPK_C,GREETING,"Hello, Hi there, hope you are doing well please.",hello hi there hope you are doing well please,HELLO YOU GOOD HOPE,False,val
+G011_aug_3,G011,SPK_D,GREETING,"Hello, Hi there, hope you are doing well as soon as possible.",hello hi there hope you are doing well as soon as possible,HELLO YOU GOOD HOPE,False,val
+G011_aug_4,G011,SPK_A,GREETING,"Please tell me, Hi there, hope you are doing well",please tell me hi there hope you are doing well,HELLO YOU GOOD HOPE,False,val
+G011_aug_5,G011,SPK_B,GREETING,"Please tell me, Hi there, hope you are doing well right now.",please tell me hi there hope you are doing well right now,HELLO YOU GOOD HOPE,False,val
+G011_aug_6,G011,SPK_C,GREETING,"Can you tell me, Hi there, hope you are doing well thank you.",can you tell me hi there hope you are doing well thank you,HELLO YOU GOOD HOPE,False,val
+G011_aug_7,G011,SPK_D,GREETING,"Could you tell me, Hi there, hope you are doing well please.",could you tell me hi there hope you are doing well please,HELLO YOU GOOD HOPE,False,val
+G011_aug_8,G011,SPK_A,GREETING,"Could you tell me, Hi there, hope you are doing well as soon as possible.",could you tell me hi there hope you are doing well as soon as possible,HELLO YOU GOOD HOPE,False,val
+G011_aug_9,G011,SPK_B,GREETING,"I want to ask, Hi there, hope you are doing well",i want to ask hi there hope you are doing well,HELLO YOU GOOD HOPE,False,val
+G011_aug_10,G011,SPK_C,GREETING,"I want to ask, Hi there, hope you are doing well right now.",i want to ask hi there hope you are doing well right now,HELLO YOU GOOD HOPE,False,val
+G011_aug_11,G011,SPK_D,GREETING,"Kindly inform me, Hi there, hope you are doing well thank you.",kindly inform me hi there hope you are doing well thank you,HELLO YOU GOOD HOPE,False,val
+L012_orig,L012,SPK_D,LOCATION,How far is the metro station from here?,how far is the metro station from here,METRO_STATION DISTANCE WHERE,True,val
+L012_aug_0,L012,SPK_A,LOCATION,How far is the metro station from here? right now.,how far is the metro station from here right now,FAR METRO STATION FROM HERE RIGHT NOW HOW,False,val
+L012_aug_1,L012,SPK_B,LOCATION,"Excuse me, How far is the metro station from here? thank you.",excuse me how far is the metro station from here thank you,EXCUSE ME FAR METRO STATION FROM HERE THANK_YOU HOW,False,val
+L012_aug_2,L012,SPK_C,LOCATION,"Hello, How far is the metro station from here? please.",hello how far is the metro station from here please,HELLO FAR METRO STATION FROM HERE PLEASE HOW,False,val
+L012_aug_3,L012,SPK_D,LOCATION,"Hello, How far is the metro station from here? as soon as possible.",hello how far is the metro station from here as soon as possible,HELLO FAR METRO STATION FROM HERE AS SOON AS POSSIBLE HOW,False,val
+L012_aug_4,L012,SPK_A,LOCATION,"Please tell me, How far is the metro station from here?",please tell me how far is the metro station from here,PLEASE TELL ME FAR METRO STATION FROM HERE HOW,False,val
+L012_aug_5,L012,SPK_B,LOCATION,"Please tell me, How far is the metro station from here? right now.",please tell me how far is the metro station from here right now,PLEASE TELL ME FAR METRO STATION FROM HERE RIGHT NOW HOW,False,val
+L012_aug_6,L012,SPK_C,LOCATION,"Can you tell me, How far is the metro station from here? thank you.",can you tell me how far is the metro station from here thank you,YOU TELL ME FAR METRO STATION FROM HERE THANK_YOU HOW,False,val
+L012_aug_7,L012,SPK_D,LOCATION,"Could you tell me, How far is the metro station from here? please.",could you tell me how far is the metro station from here please,YOU TELL ME FAR METRO STATION FROM HERE PLEASE HOW,False,val
+L012_aug_8,L012,SPK_A,LOCATION,"Could you tell me, How far is the metro station from here? as soon as possible.",could you tell me how far is the metro station from here as soon as possible,YOU TELL ME FAR METRO STATION FROM HERE AS SOON AS POSSIBLE HOW,False,val
+L012_aug_9,L012,SPK_B,LOCATION,"I want to ask, How far is the metro station from here?",i want to ask how far is the metro station from here,ME WANT ASK FAR METRO STATION FROM HERE HOW,False,val
+L012_aug_10,L012,SPK_C,LOCATION,"I want to ask, How far is the metro station from here? right now.",i want to ask how far is the metro station from here right now,ME WANT ASK FAR METRO STATION FROM HERE RIGHT NOW HOW,False,val
+L012_aug_11,L012,SPK_D,LOCATION,"Kindly inform me, How far is the metro station from here? thank you.",kindly inform me how far is the metro station from here thank you,KINDLY INFORM ME FAR METRO STATION FROM HERE THANK_YOU HOW,False,val
+L007_orig,L007,SPK_C,LOCATION,Which way is the university canteen?,which way is the university canteen,CANTEEN FOOD WHERE,True,val
+L007_aug_0,L007,SPK_A,LOCATION,Which way is the university canteen? right now.,which way is the university canteen right now,WAY UNIVERSITY CANTEEN RIGHT NOW WHAT,False,val
+L007_aug_1,L007,SPK_B,LOCATION,"Excuse me, Which way is the university canteen? thank you.",excuse me which way is the university canteen thank you,EXCUSE ME WAY UNIVERSITY CANTEEN THANK_YOU WHAT,False,val
+L007_aug_2,L007,SPK_C,LOCATION,"Hello, Which way is the university canteen? please.",hello which way is the university canteen please,HELLO WAY UNIVERSITY CANTEEN PLEASE WHAT,False,val
+L007_aug_3,L007,SPK_D,LOCATION,"Hello, Which way is the university canteen? as soon as possible.",hello which way is the university canteen as soon as possible,HELLO WAY UNIVERSITY CANTEEN AS SOON AS POSSIBLE WHAT,False,val
+L007_aug_4,L007,SPK_A,LOCATION,"Please tell me, Which way is the university canteen?",please tell me which way is the university canteen,PLEASE TELL ME WAY UNIVERSITY CANTEEN WHAT,False,val
+L007_aug_5,L007,SPK_B,LOCATION,"Please tell me, Which way is the university canteen? right now.",please tell me which way is the university canteen right now,PLEASE TELL ME WAY UNIVERSITY CANTEEN RIGHT NOW WHAT,False,val
+L007_aug_6,L007,SPK_C,LOCATION,"Can you tell me, Which way is the university canteen? thank you.",can you tell me which way is the university canteen thank you,YOU TELL ME WAY UNIVERSITY CANTEEN THANK_YOU WHAT,False,val
+L007_aug_7,L007,SPK_D,LOCATION,"Could you tell me, Which way is the university canteen? please.",could you tell me which way is the university canteen please,YOU TELL ME WAY UNIVERSITY CANTEEN PLEASE WHAT,False,val
+L007_aug_8,L007,SPK_A,LOCATION,"Could you tell me, Which way is the university canteen? as soon as possible.",could you tell me which way is the university canteen as soon as possible,YOU TELL ME WAY UNIVERSITY CANTEEN AS SOON AS POSSIBLE WHAT,False,val
+L007_aug_9,L007,SPK_B,LOCATION,"I want to ask, Which way is the university canteen?",i want to ask which way is the university canteen,ME WANT ASK WAY UNIVERSITY CANTEEN WHAT,False,val
+L007_aug_10,L007,SPK_C,LOCATION,"I want to ask, Which way is the university canteen? right now.",i want to ask which way is the university canteen right now,ME WANT ASK WAY UNIVERSITY CANTEEN RIGHT NOW WHAT,False,val
+L007_aug_11,L007,SPK_D,LOCATION,"Kindly inform me, Which way is the university canteen? thank you.",kindly inform me which way is the university canteen thank you,KINDLY INFORM ME WAY UNIVERSITY CANTEEN THANK_YOU WHAT,False,val
+T010_orig,T010,SPK_B,TIME,What is the date today?,what is the date today,TODAY DATE WHAT,True,val
+T010_aug_0,T010,SPK_A,TIME,What is the date today? right now.,what is the date today right now,DATE TODAY RIGHT NOW WHAT,False,val
+T010_aug_1,T010,SPK_B,TIME,"Excuse me, What is the date today? thank you.",excuse me what is the date today thank you,EXCUSE ME DATE TODAY THANK_YOU WHAT,False,val
+T010_aug_2,T010,SPK_C,TIME,"Hello, What is the date today? please.",hello what is the date today please,HELLO DATE TODAY PLEASE WHAT,False,val
+T010_aug_3,T010,SPK_D,TIME,"Hello, What is the date today? as soon as possible.",hello what is the date today as soon as possible,HELLO DATE TODAY AS SOON AS POSSIBLE WHAT,False,val
+T010_aug_4,T010,SPK_A,TIME,"Please tell me, What is the date today?",please tell me what is the date today,PLEASE TELL ME DATE TODAY WHAT,False,val
+T010_aug_5,T010,SPK_B,TIME,"Please tell me, What is the date today? right now.",please tell me what is the date today right now,PLEASE TELL ME DATE TODAY RIGHT NOW WHAT,False,val
+T010_aug_6,T010,SPK_C,TIME,"Can you tell me, What is the date today? thank you.",can you tell me what is the date today thank you,YOU TELL ME DATE TODAY THANK_YOU WHAT,False,val
+T010_aug_7,T010,SPK_D,TIME,"Could you tell me, What is the date today? please.",could you tell me what is the date today please,YOU TELL ME DATE TODAY PLEASE WHAT,False,val
+T010_aug_8,T010,SPK_A,TIME,"Could you tell me, What is the date today? as soon as possible.",could you tell me what is the date today as soon as possible,YOU TELL ME DATE TODAY AS SOON AS POSSIBLE WHAT,False,val
+T010_aug_9,T010,SPK_B,TIME,"I want to ask, What is the date today?",i want to ask what is the date today,ME WANT ASK DATE TODAY WHAT,False,val
+T010_aug_10,T010,SPK_C,TIME,"I want to ask, What is the date today? right now.",i want to ask what is the date today right now,ME WANT ASK DATE TODAY RIGHT NOW WHAT,False,val
+T010_aug_11,T010,SPK_D,TIME,"Kindly inform me, What is the date today? thank you.",kindly inform me what is the date today thank you,KINDLY INFORM ME DATE TODAY THANK_YOU WHAT,False,val
+T002_orig,T002,SPK_B,TIME,What time will the class start?,what time will the class start,CLASSROOM START TIME WHAT,True,val
+T002_aug_0,T002,SPK_A,TIME,What time will the class start? right now.,what time will the class start right now,TIME CLASSROOM START RIGHT NOW WHAT,False,val
+T002_aug_1,T002,SPK_B,TIME,"Excuse me, What time will the class start? thank you.",excuse me what time will the class start thank you,EXCUSE ME TIME CLASSROOM START THANK_YOU WHAT,False,val
+T002_aug_2,T002,SPK_C,TIME,"Hello, What time will the class start? please.",hello what time will the class start please,HELLO TIME CLASSROOM START PLEASE WHAT,False,val
+T002_aug_3,T002,SPK_D,TIME,"Hello, What time will the class start? as soon as possible.",hello what time will the class start as soon as possible,HELLO TIME CLASSROOM START AS SOON AS POSSIBLE WHAT,False,val
+T002_aug_4,T002,SPK_A,TIME,"Please tell me, What time will the class start?",please tell me what time will the class start,PLEASE TELL ME TIME CLASSROOM START WHAT,False,val
+T002_aug_5,T002,SPK_B,TIME,"Please tell me, What time will the class start? right now.",please tell me what time will the class start right now,PLEASE TELL ME TIME CLASSROOM START RIGHT NOW WHAT,False,val
+T002_aug_6,T002,SPK_C,TIME,"Can you tell me, What time will the class start? thank you.",can you tell me what time will the class start thank you,YOU TELL ME TIME CLASSROOM START THANK_YOU WHAT,False,val
+T002_aug_7,T002,SPK_D,TIME,"Could you tell me, What time will the class start? please.",could you tell me what time will the class start please,YOU TELL ME TIME CLASSROOM START PLEASE WHAT,False,val
+T002_aug_8,T002,SPK_A,TIME,"Could you tell me, What time will the class start? as soon as possible.",could you tell me what time will the class start as soon as possible,YOU TELL ME TIME CLASSROOM START AS SOON AS POSSIBLE WHAT,False,val
+T002_aug_9,T002,SPK_B,TIME,"I want to ask, What time will the class start?",i want to ask what time will the class start,ME WANT ASK TIME CLASSROOM START WHAT,False,val
+T002_aug_10,T002,SPK_C,TIME,"I want to ask, What time will the class start? right now.",i want to ask what time will the class start right now,ME WANT ASK TIME CLASSROOM START RIGHT NOW WHAT,False,val
+T002_aug_11,T002,SPK_D,TIME,"Kindly inform me, What time will the class start? thank you.",kindly inform me what time will the class start thank you,KINDLY INFORM ME TIME CLASSROOM START THANK_YOU WHAT,False,val

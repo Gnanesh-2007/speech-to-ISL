@@ -1,0 +1,523 @@
+{
+  "HELLO": {
+    "category": "GREETING",
+    "english_equivalents": [
+      "hello",
+      "hi",
+      "hey",
+      "greetings"
+    ],
+    "handshape": "open_b_hand",
+    "location": "forehead_temple",
+    "movement": "salute_forward",
+    "two_handed": false,
+    "description": "Open palm placed near the temple and extended outwards in a gentle wave/salute."
+  },
+  "THANK_YOU": {
+    "category": "COURTESY",
+    "english_equivalents": [
+      "thank you",
+      "thanks",
+      "grateful",
+      "appreciate"
+    ],
+    "handshape": "flat_open_hand",
+    "location": "chin",
+    "movement": "forward_downward",
+    "two_handed": false,
+    "description": "Fingertips touch the chin, then hand moves forward and slightly down toward the other person."
+  },
+  "PLEASE": {
+    "category": "COURTESY",
+    "english_equivalents": [
+      "please",
+      "kindly"
+    ],
+    "handshape": "flat_open_hand",
+    "location": "chest",
+    "movement": "circular_chest",
+    "two_handed": false,
+    "description": "Open flat hand placed on the chest and moved in a gentle clockwise circle."
+  },
+  "HELP": {
+    "category": "ASSISTANCE",
+    "english_equivalents": [
+      "help",
+      "assist",
+      "assistance",
+      "support",
+      "aid"
+    ],
+    "handshape": "thumbs_up_on_palm",
+    "location": "neutral_space",
+    "movement": "upward_lift",
+    "two_handed": true,
+    "description": "Closed fist with thumb upright rests on the flat palm of the non-dominant hand and lifts upward."
+  },
+  "WHERE": {
+    "category": "QUESTION",
+    "english_equivalents": [
+      "where",
+      "which location",
+      "which place"
+    ],
+    "handshape": "open_palms_up",
+    "location": "chest_level",
+    "movement": "side_to_side_shake",
+    "two_handed": true,
+    "description": "Both hands open with palms facing upward, moving side-to-side with questioning facial expression."
+  },
+  "WHAT": {
+    "category": "QUESTION",
+    "english_equivalents": [
+      "what",
+      "which"
+    ],
+    "handshape": "index_finger_extended",
+    "location": "chest_level",
+    "movement": "horizontal_wiggle",
+    "two_handed": true,
+    "description": "Open palms or index finger side to side shrug motion."
+  },
+  "WHEN": {
+    "category": "QUESTION",
+    "english_equivalents": [
+      "when",
+      "what time",
+      "which day"
+    ],
+    "handshape": "index_circle",
+    "location": "neutral_space",
+    "movement": "circle_around_finger",
+    "two_handed": true,
+    "description": "Dominant index finger circles around non-dominant index finger and lands on fingertip."
+  },
+  "WHY": {
+    "category": "QUESTION",
+    "english_equivalents": [
+      "why",
+      "reason",
+      "for what"
+    ],
+    "handshape": "touch_forehead_y_hand",
+    "location": "forehead_to_neutral",
+    "movement": "downward_y",
+    "two_handed": false,
+    "description": "Middle fingers brush forehead and drop into a Y handshape."
+  },
+  "WHO": {
+    "category": "QUESTION",
+    "english_equivalents": [
+      "who",
+      "which person",
+      "whom"
+    ],
+    "handshape": "l_shape_index_wiggle",
+    "location": "chin_mouth",
+    "movement": "index_wiggle",
+    "two_handed": false,
+    "description": "Thumb placed on chin, index finger bends repeatedly."
+  },
+  "LIBRARY": {
+    "category": "LOCATION",
+    "english_equivalents": [
+      "library",
+      "reading room",
+      "book room"
+    ],
+    "handshape": "l_handshape",
+    "location": "neutral_space",
+    "movement": "circular_clockwise",
+    "two_handed": false,
+    "description": "An L handshape traced in small clockwise circles in neutral space."
+  },
+  "HOSPITAL": {
+    "category": "LOCATION",
+    "english_equivalents": [
+      "hospital",
+      "clinic",
+      "medical center",
+      "doctor room"
+    ],
+    "handshape": "h_or_cross_index_middle",
+    "location": "upper_arm",
+    "movement": "cross_shape_trace",
+    "two_handed": false,
+    "description": "Index and middle fingers trace a cross pattern on the upper left arm (red cross symbolism)."
+  },
+  "CLASSROOM": {
+    "category": "LOCATION",
+    "english_equivalents": [
+      "classroom",
+      "class",
+      "lecture hall",
+      "lecture room"
+    ],
+    "handshape": "c_handshape_to_room_box",
+    "location": "chest_level",
+    "movement": "c_hands_sweep_to_box",
+    "two_handed": true,
+    "description": "Two C hands form class circle, followed by hands framing four walls of a room."
+  },
+  "DOCTOR": {
+    "category": "PROFESSION",
+    "english_equivalents": [
+      "doctor",
+      "physician",
+      "medic"
+    ],
+    "handshape": "m_or_bent_fingers_on_wrist",
+    "location": "wrist_pulse",
+    "movement": "tap_pulse_twice",
+    "two_handed": true,
+    "description": "Bent fingertips tap the inner wrist pulse area twice."
+  },
+  "TEACHER": {
+    "category": "PROFESSION",
+    "english_equivalents": [
+      "teacher",
+      "professor",
+      "instructor",
+      "educator"
+    ],
+    "handshape": "flattened_o_from_temple",
+    "location": "temple_to_forward",
+    "movement": "teach_motion_plus_person",
+    "two_handed": true,
+    "description": "Fingers near temples move forward (teach) followed by person ending marker."
+  },
+  "STUDENT": {
+    "category": "PROFESSION",
+    "english_equivalents": [
+      "student",
+      "learner",
+      "pupil"
+    ],
+    "handshape": "grab_from_palm_to_head",
+    "location": "palm_to_forehead",
+    "movement": "learn_motion_plus_person",
+    "two_handed": true,
+    "description": "Hand takes knowledge from open palm into forehead followed by person sign."
+  },
+  "NAME": {
+    "category": "IDENTITY",
+    "english_equivalents": [
+      "name",
+      "called",
+      "named"
+    ],
+    "handshape": "h_fingers_crossed",
+    "location": "neutral_space",
+    "movement": "tap_crossed_h_twice",
+    "two_handed": true,
+    "description": "Index and middle fingers of both hands extended, tapping each other twice in an X cross."
+  },
+  "TIME": {
+    "category": "TIME",
+    "english_equivalents": [
+      "time",
+      "hour",
+      "clock",
+      "when"
+    ],
+    "handshape": "index_tap_wrist",
+    "location": "wrist_watch",
+    "movement": "tap_wrist_twice",
+    "two_handed": true,
+    "description": "Dominant index finger taps the back of the non-dominant wrist (wristwatch position)."
+  },
+  "TODAY": {
+    "category": "TIME",
+    "english_equivalents": [
+      "today",
+      "now",
+      "present day",
+      "currently"
+    ],
+    "handshape": "y_hands_drop",
+    "location": "chest_level",
+    "movement": "downward_pulse_twice",
+    "two_handed": true,
+    "description": "Both Y hands drop downward twice in front of the body."
+  },
+  "TOMORROW": {
+    "category": "TIME",
+    "english_equivalents": [
+      "tomorrow",
+      "next day"
+    ],
+    "handshape": "a_thumb_on_cheek",
+    "location": "cheek_jaw",
+    "movement": "arc_forward",
+    "two_handed": false,
+    "description": "Thumb touches cheek and arcs forward in an arc."
+  },
+  "YESTERDAY": {
+    "category": "TIME",
+    "english_equivalents": [
+      "yesterday",
+      "day before"
+    ],
+    "handshape": "a_thumb_on_chin",
+    "location": "chin_to_ear",
+    "movement": "arc_backward",
+    "two_handed": false,
+    "description": "Thumb touches chin and arcs backward toward the ear."
+  },
+  "EMERGENCY": {
+    "category": "EMERGENCY",
+    "english_equivalents": [
+      "emergency",
+      "urgent",
+      "danger",
+      "critical"
+    ],
+    "handshape": "e_handshape_wave",
+    "location": "head_level",
+    "movement": "rapid_shake",
+    "two_handed": false,
+    "description": "E handshape shaken rapidly from side to side in alarm."
+  },
+  "WATER": {
+    "category": "DAILY_LIFE",
+    "english_equivalents": [
+      "water",
+      "drink water",
+      "drinking water"
+    ],
+    "handshape": "w_handshape",
+    "location": "chin",
+    "movement": "tap_chin_twice",
+    "two_handed": false,
+    "description": "W handshape index finger taps the chin twice."
+  },
+  "FOOD": {
+    "category": "DAILY_LIFE",
+    "english_equivalents": [
+      "food",
+      "eat",
+      "meal",
+      "lunch",
+      "dinner",
+      "breakfast"
+    ],
+    "handshape": "flattened_o",
+    "location": "mouth",
+    "movement": "tap_mouth_twice",
+    "two_handed": false,
+    "description": "Squashed O handshape taps lips twice mimicking eating."
+  },
+  "YES": {
+    "category": "CONFIRMATION",
+    "english_equivalents": [
+      "yes",
+      "yeah",
+      "correct",
+      "right",
+      "agree"
+    ],
+    "handshape": "s_fist_nod",
+    "location": "chest_level",
+    "movement": "nod_fist_up_down",
+    "two_handed": false,
+    "description": "S fist nods up and down like a head nodding in affirmation."
+  },
+  "NO": {
+    "category": "CONFIRMATION",
+    "english_equivalents": [
+      "no",
+      "nope",
+      "incorrect",
+      "disagree",
+      "never"
+    ],
+    "handshape": "snap_index_middle_to_thumb",
+    "location": "chest_level",
+    "movement": "snap_fingers_shut",
+    "two_handed": false,
+    "description": "Index and middle finger snap together against the thumb."
+  },
+  "GOOD": {
+    "category": "DESCRIPTIVE",
+    "english_equivalents": [
+      "good",
+      "great",
+      "fine",
+      "well",
+      "nice"
+    ],
+    "handshape": "flat_chin_to_palm",
+    "location": "chin_to_open_palm",
+    "movement": "drop_to_palm",
+    "two_handed": true,
+    "description": "Fingertips touch chin and drop into the flat palm of the other hand."
+  },
+  "BAD": {
+    "category": "DESCRIPTIVE",
+    "english_equivalents": [
+      "bad",
+      "poor",
+      "terrible",
+      "wrong"
+    ],
+    "handshape": "flat_chin_turned_down",
+    "location": "chin_down",
+    "movement": "turn_palm_downward",
+    "two_handed": false,
+    "description": "Hand touches chin and turns down forcefully with a negative facial expression."
+  },
+  "ME": {
+    "category": "PRONOUN",
+    "english_equivalents": [
+      "me",
+      "i",
+      "myself",
+      "my",
+      "mine"
+    ],
+    "handshape": "index_point_chest",
+    "location": "center_chest",
+    "movement": "point_to_self",
+    "two_handed": false,
+    "description": "Index finger points directly at center of chest."
+  },
+  "YOU": {
+    "category": "PRONOUN",
+    "english_equivalents": [
+      "you",
+      "your",
+      "yours",
+      "yourself"
+    ],
+    "handshape": "index_point_forward",
+    "location": "neutral_space",
+    "movement": "point_to_person",
+    "two_handed": false,
+    "description": "Index finger points directly at the conversation partner."
+  },
+  "WE": {
+    "category": "PRONOUN",
+    "english_equivalents": [
+      "we",
+      "us",
+      "our",
+      "ourselves"
+    ],
+    "handshape": "index_arc_chest",
+    "location": "right_to_left_chest",
+    "movement": "arc_across_chest",
+    "two_handed": false,
+    "description": "Index finger points to right shoulder and arcs across to left shoulder."
+  },
+  "MEET": {
+    "category": "SOCIAL",
+    "english_equivalents": [
+      "meet",
+      "meeting",
+      "encounter",
+      "see each other"
+    ],
+    "handshape": "index_fingers_facing",
+    "location": "chest_level",
+    "movement": "bring_hands_together",
+    "two_handed": true,
+    "description": "Two index fingers upright representing two people coming together."
+  },
+  "SIGN": {
+    "category": "LANGUAGE",
+    "english_equivalents": [
+      "sign",
+      "signing",
+      "sign language",
+      "isl"
+    ],
+    "handshape": "index_circles_alternating",
+    "location": "chest_level",
+    "movement": "alternate_backward_circles",
+    "two_handed": true,
+    "description": "Both index fingers circle alternately backwards in chest space."
+  },
+  "LEARN": {
+    "category": "EDUCATION",
+    "english_equivalents": [
+      "learn",
+      "study",
+      "acquire knowledge"
+    ],
+    "handshape": "grab_from_palm_to_head",
+    "location": "palm_to_forehead",
+    "movement": "grasp_into_head",
+    "two_handed": true,
+    "description": "Dominant hand grasps information from open palm and presses into forehead."
+  },
+  "BUS_STAND": {
+    "category": "LOCATION",
+    "english_equivalents": [
+      "bus stand",
+      "bus stop",
+      "bus station",
+      "bus"
+    ],
+    "handshape": "steering_plus_stop",
+    "location": "neutral_space",
+    "movement": "steer_wheel_then_flat_stop",
+    "two_handed": true,
+    "description": "Hands mime turning steering wheel followed by flat hand coming to a stop."
+  },
+  "RAILWAY_STATION": {
+    "category": "LOCATION",
+    "english_equivalents": [
+      "railway station",
+      "train station",
+      "train"
+    ],
+    "handshape": "two_fingers_sliding_rails",
+    "location": "neutral_space",
+    "movement": "slide_fingers_forward_back",
+    "two_handed": true,
+    "description": "Index and middle fingers of dominant hand slide over non-dominant fingers like a train on tracks."
+  },
+  "COST": {
+    "category": "COMMERCE",
+    "english_equivalents": [
+      "cost",
+      "price",
+      "how much",
+      "money",
+      "expensive"
+    ],
+    "handshape": "rub_thumb_and_fingers",
+    "location": "chest_level",
+    "movement": "rub_money_sign",
+    "two_handed": false,
+    "description": "Thumb rubs across index and middle fingertips mimicking counting paper money."
+  },
+  "UNDERSTAND": {
+    "category": "COGNITION",
+    "english_equivalents": [
+      "understand",
+      "understood",
+      "comprehend",
+      "get it"
+    ],
+    "handshape": "flick_index_from_temple",
+    "location": "temple",
+    "movement": "flick_index_up",
+    "two_handed": false,
+    "description": "Index finger flicks upward near temple like a light bulb turning on."
+  },
+  "NOT_UNDERSTAND": {
+    "category": "COGNITION",
+    "english_equivalents": [
+      "do not understand",
+      "cannot understand",
+      "confused",
+      "dont understand"
+    ],
+    "handshape": "flick_index_with_headshake",
+    "location": "temple",
+    "movement": "flick_with_headshake",
+    "two_handed": false,
+    "description": "Index flick near temple accompanied by side-to-side headshake."
+  }
+}

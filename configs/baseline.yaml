@@ -1,0 +1,16 @@
+# Baseline Model Config
+model_name: baseline_classifier
+model_type: tfidf_mlp
+feature_extractor: tfidf
+ngram_range: [1, 2]
+max_features: 1000
+hidden_dims: [128, 64]
+dropout: 0.2
+batch_size: 16
+learning_rate: 0.001
+epochs: 30
+random_seed: 42
+data_split:
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15

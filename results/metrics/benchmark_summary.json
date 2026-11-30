@@ -1,0 +1,38 @@
+[
+  {
+    "Model": "Model 1: Baseline Classifier",
+    "Accuracy": "38.96%",
+    "Macro F1": "0.2832",
+    "BLEU-2": "0.1306",
+    "ROUGE-L": "0.3250",
+    "Exact Match": "0.21%",
+    "Inference (ms)": 0.03
+  },
+  {
+    "Model": "Model 2: Transformer Encoder",
+    "Accuracy": "30.00%",
+    "Macro F1": "0.1624",
+    "BLEU-2": "0.1306",
+    "ROUGE-L": "0.3250",
+    "Exact Match": "0.21%",
+    "Inference (ms)": 0.25
+  },
+  {
+    "Model": "Model 3: Seq2Seq Translator",
+    "Accuracy": "N/A",
+    "Macro F1": "N/A",
+    "BLEU-2": "0.1306",
+    "ROUGE-L": "0.3250",
+    "Exact Match": "0.21%",
+    "Inference (ms)": 0.05
+  },
+  {
+    "Model": "Model 4: Proposed Multi-Task",
+    "Accuracy": "30.00%",
+    "Macro F1": "0.1728",
+    "BLEU-2": "0.1306",
+    "ROUGE-L": "0.3250",
+    "Exact Match": "0.21%",
+    "Inference (ms)": 0.42
+  }
+]

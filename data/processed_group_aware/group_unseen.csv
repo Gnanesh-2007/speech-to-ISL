@@ -1,0 +1,21 @@
+sample_id,seed_id,speaker_id,category,english_text,cleaned_text,gloss_sequence,is_root,split
+G009_orig,G009,SPK_E,GREETING,"Hello friend, nice to see you today.",hello friend nice to see you today,HELLO FRIEND MEET TODAY GOOD,True,unseen
+G010_orig,G010,SPK_E,GREETING,"Greetings, how is your health?",greetings how is your health,HELLO HEALTH HOW,True,unseen
+CR09_orig,CR09,SPK_E,COURTESY,Kindly accept my apologies.,kindly accept my apologies,APOLOGIZE ME PLEASE,True,unseen
+L013_orig,L013,SPK_E,LOCATION,I am looking for the college hospital.,i am looking for the college hospital,HOSPITAL WHERE,True,unseen
+L014_orig,L014,SPK_E,LOCATION,Could you show me where the reading library is situated?,could you show me where the reading library is situated,LIBRARY WHERE,True,unseen
+L015_orig,L015,SPK_E,LOCATION,Where can I find the student hostel building?,where can i find the student hostel building,HOSTEL BUILDING WHERE,True,unseen
+A011_orig,A011,SPK_E,ASSISTANCE,Could you please help me fill this application form?,could you please help me fill this application form,FORM FILL HELP PLEASE,True,unseen
+A012_orig,A012,SPK_E,ASSISTANCE,"I do not know how to proceed, please assist.",i do not know how to proceed please assist,HOW DO NOT_KNOW HELP PLEASE,True,unseen
+E011_orig,E011,SPK_E,EMERGENCY,Urgent medical assistance required at the hospital.,urgent medical assistance required at the hospital,HOSPITAL EMERGENCY DOCTOR HELP,True,unseen
+E012_orig,E012,SPK_E,EMERGENCY,"Critical danger, evacuate immediately.",critical danger evacuate immediately,DANGER CRITICAL EVACUATE QUICK,True,unseen
+ED012_orig,ED012,SPK_E,EDUCATION,Are all students studying in the classroom?,are all students studying in the classroom,STUDENT CLASSROOM LEARN,True,unseen
+ED013_orig,ED013,SPK_E,EDUCATION,The professor is teaching artificial intelligence in room four.,the professor is teaching artificial intelligence in room four,PROFESSOR AI TEACH ROOM,True,unseen
+T011_orig,T011,SPK_E,TIME,When does the railway train arrive tomorrow?,when does the railway train arrive tomorrow,TOMORROW RAILWAY_STATION WHEN,True,unseen
+T012_orig,T012,SPK_E,TIME,At what hour will the seminar conclude today?,at what hour will the seminar conclude today,TODAY SEMINAR END TIME WHAT,True,unseen
+D011_orig,D011,SPK_E,DAILY_LIFE,Could you please pass the drinking water bottle?,could you please pass the drinking water bottle,WATER BOTTLE GIVE PLEASE,True,unseen
+D012_orig,D012,SPK_E,DAILY_LIFE,I need some healthy vegetarian meal.,i need some healthy vegetarian meal,FOOD VEG HEALTHY ME NEED,True,unseen
+C010_orig,C010,SPK_E,COMMERCE,What is the total bill amount for these items?,what is the total bill amount for these items,ITEMS TOTAL COST WHAT,True,unseen
+C011_orig,C011,SPK_E,COMMERCE,Can I get a refund for this damaged product?,can i get a refund for this damaged product,MONEY REFUND RETURN CAN,True,unseen
+CG09_orig,CG09,SPK_E,COGNITION,I am completely confused about the instructions.,i am completely confused about the instructions,INSTRUCTION CONFUSED NOT_UNDERSTAND,True,unseen
+CG010_orig,CG010,SPK_E,COGNITION,Do you believe this approach will succeed?,do you believe this approach will succeed,APPROACH SUCCESS BELIEVE YOU,True,unseen

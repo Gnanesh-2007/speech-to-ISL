@@ -1,0 +1,5 @@
+Model,Accuracy,Macro F1,BLEU-2,ROUGE-L,Exact Match,Inference (ms)
+Model 1: Baseline Classifier,38.96%,0.2832,0.1306,0.3250,0.21%,0.03
+Model 2: Transformer Encoder,30.00%,0.1624,0.1306,0.3250,0.21%,0.25
+Model 3: Seq2Seq Translator,N/A,N/A,0.1306,0.3250,0.21%,0.05
+Model 4: Proposed Multi-Task,30.00%,0.1728,0.1306,0.3250,0.21%,0.42

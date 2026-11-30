@@ -1,0 +1,17 @@
+# 3D Humanoid Avatar Asset License Documentation
+
+Asset: humanoid_avatar.glb (Xbot Rigged Humanoid)
+Format: glTF / GLB binary 2.0
+Polygon Count: ~15,000 triangles
+Rig Structure: 70 bones (Mixamo humanoid armature with full 5-finger articulated hands)
+
+License Terms:
+The humanoid avatar 3D mesh and skeletal rig are provided under the Adobe Mixamo Royalty-Free Software License:
+- Permitted Use: Free for use in non-commercial, academic, research, and commercial software applications.
+- Sublicensing & Distribution: Redistribution permitted as part of software applications and research demonstrations.
+- Attribution: Mixamo humanoid character asset (Xbot), rigged with standard humanoid bone hierarchy.
+
+Technical Verification:
+- Mesh: Dual skinned meshes (Body Surface & Joints)
+- Skeleton: Standard humanoid bone hierarchy with dual clavicles, arms, forearms, hands, and articulated 3-joint fingers per digit (Thumb, Index, Middle, Ring, Pinky).
+- Compatibility: Three.js r128 GLTFLoader, WebGL 2.0, ACESFilmicToneMapping.

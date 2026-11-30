@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Member 3 — Student Preparation Guide</title>
+<style>
+:root {
+    --accent: #ea580c;
+    --accent-dark: #9a3412;
+    --accent-bg: #fff7ed;
+}
+
+@page {
+    size: A4 portrait;
+    margin: 16mm 14mm 16mm 14mm;
+}
+* { box-sizing: border-box; }
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: #1f2937;
+    background-color: #ffffff;
+    line-height: 1.5;
+    font-size: 10pt;
+    margin: 0;
+    padding: 0;
+}
+h1, h2, h3 { color: #111827; font-weight: 700; margin-top: 1.2em; margin-bottom: 0.4em; page-break-after: avoid; }
+h1 { font-size: 18pt; line-height: 1.25; margin-top: 0; }
+h2 { font-size: 13pt; border-left: 5px solid var(--accent, #2563eb); padding-left: 10px; margin-top: 1.4em; }
+h3 { font-size: 10.5pt; color: #374151; margin-top: 1em; }
+p { margin: 0.5em 0; }
+
+.header-card {
+    background-color: var(--accent-bg, #eff6ff);
+    border: 2px solid var(--accent, #2563eb);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 18px;
+}
+.header-card h1 { margin: 0 0 4px 0; color: var(--accent-dark, #1e3a8a); }
+.header-card .role-title { font-size: 11pt; font-weight: 600; color: var(--accent, #2563eb); margin-bottom: 8px; }
+.header-card .one-liner { font-size: 9.5pt; color: #374151; background: #ffffff; padding: 8px 12px; border-radius: 6px; border: 1px solid #cbd5e1; }
+
+.speech-box {
+    background-color: #f0fdf4;
+    border: 2px solid #22c55e;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 14px 0;
+    page-break-inside: avoid;
+}
+.speech-title {
+    font-weight: 700;
+    color: #15803d;
+    font-size: 10.5pt;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+}
+.speech-content {
+    font-size: 9.5pt;
+    color: #14532d;
+    font-style: italic;
+    line-height: 1.55;
+}
+
+.step-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin: 10px 0;
+    page-break-inside: avoid;
+}
+.step-title {
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 9.5pt;
+    margin-bottom: 4px;
+}
+.step-desc {
+    font-size: 9pt;
+    color: #475569;
+    margin: 0;
+}
+
+.connection-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 8.5pt;
+    page-break-inside: avoid;
+}
+.connection-table th, .connection-table td {
+    border: 1px solid #cbd5e1;
+    padding: 8px 10px;
+    text-align: left;
+}
+.connection-table th {
+    background-color: #f1f5f9;
+    font-weight: 700;
+    color: #1e293b;
+}
+.connection-table tr:nth-child(even) td {
+    background-color: #f8fafc;
+}
+
+.qa-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid var(--accent, #2563eb);
+    border-radius: 0 6px 6px 0;
+    padding: 10px 14px;
+    margin: 10px 0;
+    page-break-inside: avoid;
+}
+.qa-q {
+    font-weight: 700;
+    color: var(--accent-dark, #1e3a8a);
+    font-size: 9.5pt;
+    margin-bottom: 4px;
+}
+.qa-a {
+    font-size: 9pt;
+    color: #334155;
+    line-height: 1.45;
+}
+
+.cheat-sheet {
+    background-color: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin: 12px 0;
+    font-size: 8.5pt;
+}
+.cheat-sheet strong { color: #92400e; }
+
+.badge {
+    display: inline-block;
+    padding: 2px 6px;
+    font-size: 8pt;
+    font-weight: 600;
+    border-radius: 4px;
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.page-break { page-break-before: always; }
+ul, ol { margin: 0.4em 0; padding-left: 18px; }
+li { margin: 0.25em 0; }
+.footer {
+    text-align: center;
+    font-size: 8pt;
+    color: #94a3b8;
+    margin-top: 20px;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 8px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="header-card">
+    <span class="badge">Team Member 3</span>
+    <h1>3D Avatar & Sign Language Animation</h1>
+    <div class="role-title">Pillar: 3D Graphics, WebGL & Skeletal Kinematics</div>
+    <div class="one-liner">
+        <strong>In Plain English:</strong> "I make the 3D human avatar visible, clear, and animate its hands, arms, and fingers to perform authentic Indian Sign Language gestures in real time."
+    </div>
+</div>
+
+<h2>1. Why Your Part is Crucial (The Big Picture)</h2>
+<p>
+Deaf and hard-of-hearing individuals communicate visually through body language, arm movements, and hand shapes. A speech-to-text system is not enough—deaf users need to <strong>see the signs performed by an avatar</strong>.
+</p>
+<p>
+Your job was to build the 3D visual engine in the web browser using Three.js, ensure the character is centered and visible, and make sure its arms and fingers move naturally without weird glitches.
+</p>
+
+<div class="speech-box">
+    <div class="speech-title">🎤 What to Say in Front of Your Teacher (1-Minute Presentation Script)</div>
+    <div class="speech-content">
+        "Hello Sir/Madam. I am Member 3, and I am responsible for the 3D Avatar, WebGL Graphics, and Sign Kinematics.<br><br>
+        I integrated our 70-bone humanoid avatar into the web browser using Three.js. I solved key graphics challenges: fixing an issue where the avatar was initially invisible or zoomed out by building an auto-centering camera solver, and fixing backwards elbow bending by calibrating the positive and negative rotation angles for left and right arms.<br><br>
+        I created our gesture library for signs like HELLO, THANK YOU, HELP, and WHERE. Using smoothstep interpolation, our avatar transitions smoothly between signs at a stable 60 frames per second."
+    </div>
+</div>
+
+<h2>2. What You Actually Did (In 4 Simple Steps)</h2>
+
+<div class="step-card">
+    <div class="step-title">Step 1: Built the 3D WebGL Viewer (<code>avatar/threejs_viewer.html</code>)</div>
+    <div class="step-desc">
+        Integrated a 70-bone humanoid 3D model (<code>humanoid_avatar.glb</code>) into the browser using Three.js. Added studio lighting (Key, Fill, Rim lights) and realistic skin/clothing materials.
+    </div>
+</div>
+
+<div class="step-card">
+    <div class="step-title">Step 2: Fixed the Invisible Avatar Bug (Frustum Culling)</div>
+    <div class="step-desc">
+        The 3D model asset had an internal scale of 0.01, which confused the 3D camera into thinking the character was outside the screen. You wrote code (<code>child.frustumCulled = false</code>) that forces the browser to always render the model clearly.
+    </div>
+</div>
+
+<div class="step-card">
+    <div class="step-title">Step 3: Built Auto-Centering & Fixed Backwards Elbows</div>
+    <div class="step-desc">
+        • <strong>Auto Camera Focus:</strong> Created <code>fitCameraToCharacter()</code> to automatically frame the avatar's upper body and chest signing area.<br>
+        • <strong>Elbow Fix:</strong> In 3D human models, left and right arms are mirrored. Bending the right arm forward requires a positive angle (+1.2), while the left arm requires a negative angle (-1.2). You fixed this so the arms bend naturally forward!
+    </div>
+</div>
+
+<div class="step-card">
+    <div class="step-title">Step 4: Animated Real ISL Signs (<code>avatar/gestures_map.json</code>)</div>
+    <div class="step-desc">
+        Created accurate signs (HELLO, THANK_YOU, PLEASE, HELP, WHERE, TIME, DOCTOR, etc.) with proper hand positions and finger bends. Added smooth transitions so the avatar doesn't snap robotically.
+    </div>
+</div>
+
+<div class="page-break"></div>
+
+<h2>3. How Your Work Connects to the Rest of the Team</h2>
+<table class="connection-table">
+    <thead>
+        <tr>
+            <th>Teammate</th>
+            <th>What Happens Between You</th>
+            <th>Simple Explanation</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>Member 1 & 2<br>(Translation)</strong></td>
+            <td><strong>They send you the signs to display</strong></td>
+            <td>Member 1 (rules) or Member 2 (AI) generates the list of words (e.g. <code>['HOSPITAL', 'WHERE']</code>). Your 3D engine receives these words and looks them up in your gesture dictionary to play the animations.</td>
+        </tr>
+        <tr>
+            <td><strong>Member 4<br>(Website Integration)</strong></td>
+            <td><strong>Member 4 puts your 3D canvas on the website</strong></td>
+            <td>Member 4 embeds your <code>threejs_viewer.html</code> inside the Streamlit web application with a 680-pixel high display window, and sends playback signals when the user clicks 'Translate'.</td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>4. Questions the Teacher Might Ask You (With Simple Answers)</h2>
+
+<div class="qa-card">
+    <div class="qa-q">Q1: Why was the 3D model invisible or broken at first, and how did you fix it?</div>
+    <div class="qa-a">
+        <strong>Answer:</strong> "The 3D character asset was scaled down by 0.01 in its internal rig. Three.js uses bounding box calculations to decide if an object is visible to the camera (frustum culling). Because of the scale mismatch, it thought the character was off-screen. I solved it by disabling frustum culling on all meshes (<code>child.frustumCulled = false</code>) and adding an automatic camera centering solver."
+    </div>
+</div>
+
+<div class="qa-card">
+    <div class="qa-q">Q2: Why were the avatar's elbows bending backwards previously?</div>
+    <div class="qa-a">
+        <strong>Answer:</strong> "In 3D character rigs, the left and right arm bone axes are mirrored. If you use the same positive rotation angle on both arms, the right arm bends forward, but the left arm bends backwards like a broken joint. I fixed it by making the right forearm rotation positive (+1.2 radians) and the left forearm rotation negative (-1.2 radians)."
+    </div>
+</div>
+
+<div class="qa-card">
+    <div class="qa-q">Q3: How do you make the animations look smooth instead of robotic?</div>
+    <div class="qa-a">
+        <strong>Answer:</strong> "We use cubic smoothstep interpolation. Instead of jumping instantly between hand positions, the bones accelerate gently and decelerate smoothly into each pose over 1.2 seconds, running at a smooth 60 frames per second."
+    </div>
+</div>
+
+<div class="qa-card">
+    <div class="qa-q">Q4: How do you ensure the signs are accurate Indian Sign Language?</div>
+    <div class="qa-a">
+        <strong>Answer:</strong> "We separate visual smoothness from linguistic correctness. Every gesture in our dictionary (<code>avatar/gestures_map.json</code>) is verified based on 4 sign language rules: Handshape, Palm Orientation, Body Location, and Movement trajectory against official ISL references."
+    </div>
+</div>
+
+<div class="cheat-sheet">
+    <strong>Quick Cheat Sheet to Remember on the Spot:</strong><br>
+    • Your main code file: <code>avatar/threejs_viewer.html</code> and <code>avatar/gestures_map.json</code>.<br>
+    • 3D Model: <strong>70-bone humanoid avatar</strong> (<code>humanoid_avatar.glb</code>).<br>
+    • Performance: <strong>60 FPS</strong> smooth rendering.<br>
+    • Key bug fixes: Frustum culling override + signed elbow rotation (+y right, -y left).
+</div>
+
+<div class="footer">Speech-to-ISL Student Review Guide — Member 3 — Easy Preparation</div>
+</body>
+</html>

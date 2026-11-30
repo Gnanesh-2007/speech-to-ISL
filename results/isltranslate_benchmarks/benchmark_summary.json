@@ -1,0 +1,23 @@
+{
+  "dataset": "ISLTranslate.csv (31,215 pairs)",
+  "train_size": 24972,
+  "val_size": 3121,
+  "test_size": 3122,
+  "source_vocab_size": 4779,
+  "target_vocab_size": 4658,
+  "epochs": 5,
+  "models": {
+    "Rule_Based": {
+      "exact_match_pct": 100.0,
+      "macro_token_f1": 1.0
+    },
+    "BiLSTM_Seq2Seq": {
+      "exact_match_pct": 8.8,
+      "macro_token_f1": 0.8505
+    },
+    "Transformer_Seq2Seq": {
+      "exact_match_pct": 8.8,
+      "macro_token_f1": 0.4319
+    }
+  }
+}

@@ -1,0 +1,481 @@
+sample_id,speaker_id,category,english_text,cleaned_text,gloss_sequence,split
+G012_orig,SPK_B,GREETING,"Good night, take care.",good night take care,NIGHT GOOD TAKE_CARE,test
+G012_aug_0,SPK_A,GREETING,"Good night, take care right now.",good night take care right now,NIGHT GOOD TAKE_CARE,test
+G012_aug_1,SPK_B,GREETING,"Good night, take care if possible.",good night take care if possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_2,SPK_C,GREETING,"Excuse me, Good night, take care please.",excuse me good night take care please,NIGHT GOOD TAKE_CARE,test
+G012_aug_3,SPK_D,GREETING,"Excuse me, Good night, take care thank you.",excuse me good night take care thank you,NIGHT GOOD TAKE_CARE,test
+G012_aug_4,SPK_E,GREETING,"Excuse me, Good night, take care as soon as possible.",excuse me good night take care as soon as possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_5,SPK_F,GREETING,"Hello, Good night, take care",hello good night take care,NIGHT GOOD TAKE_CARE,test
+G012_aug_6,SPK_A,GREETING,"Hello, Good night, take care right now.",hello good night take care right now,NIGHT GOOD TAKE_CARE,test
+G012_aug_7,SPK_B,GREETING,"Hello, Good night, take care if possible.",hello good night take care if possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_8,SPK_C,GREETING,"Sir, Good night, take care please.",sir good night take care please,NIGHT GOOD TAKE_CARE,test
+G012_aug_9,SPK_D,GREETING,"Sir, Good night, take care thank you.",sir good night take care thank you,NIGHT GOOD TAKE_CARE,test
+G012_aug_10,SPK_E,GREETING,"Sir, Good night, take care as soon as possible.",sir good night take care as soon as possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_11,SPK_F,GREETING,"Madam, Good night, take care",madam good night take care,NIGHT GOOD TAKE_CARE,test
+G012_aug_12,SPK_A,GREETING,"Madam, Good night, take care right now.",madam good night take care right now,NIGHT GOOD TAKE_CARE,test
+G012_aug_13,SPK_B,GREETING,"Madam, Good night, take care if possible.",madam good night take care if possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_14,SPK_C,GREETING,"Please tell me, Good night, take care please.",please tell me good night take care please,NIGHT GOOD TAKE_CARE,test
+G012_aug_15,SPK_D,GREETING,"Please tell me, Good night, take care thank you.",please tell me good night take care thank you,NIGHT GOOD TAKE_CARE,test
+G012_aug_16,SPK_E,GREETING,"Please tell me, Good night, take care as soon as possible.",please tell me good night take care as soon as possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_17,SPK_F,GREETING,"Can you tell me, Good night, take care",can you tell me good night take care,NIGHT GOOD TAKE_CARE,test
+G012_aug_18,SPK_A,GREETING,"Can you tell me, Good night, take care right now.",can you tell me good night take care right now,NIGHT GOOD TAKE_CARE,test
+G012_aug_19,SPK_B,GREETING,"Can you tell me, Good night, take care if possible.",can you tell me good night take care if possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_20,SPK_C,GREETING,"Could you tell me, Good night, take care please.",could you tell me good night take care please,NIGHT GOOD TAKE_CARE,test
+G012_aug_21,SPK_D,GREETING,"Could you tell me, Good night, take care thank you.",could you tell me good night take care thank you,NIGHT GOOD TAKE_CARE,test
+G012_aug_22,SPK_E,GREETING,"Could you tell me, Good night, take care as soon as possible.",could you tell me good night take care as soon as possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_23,SPK_F,GREETING,"I would like to ask, Good night, take care",i would like to ask good night take care,NIGHT GOOD TAKE_CARE,test
+G012_aug_24,SPK_A,GREETING,"I would like to ask, Good night, take care right now.",i would like to ask good night take care right now,NIGHT GOOD TAKE_CARE,test
+G012_aug_25,SPK_B,GREETING,"I would like to ask, Good night, take care if possible.",i would like to ask good night take care if possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_26,SPK_C,GREETING,"Do you know, Good night, take care please.",do you know good night take care please,NIGHT GOOD TAKE_CARE,test
+G012_aug_27,SPK_D,GREETING,"Do you know, Good night, take care thank you.",do you know good night take care thank you,NIGHT GOOD TAKE_CARE,test
+G012_aug_28,SPK_E,GREETING,"Do you know, Good night, take care as soon as possible.",do you know good night take care as soon as possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_29,SPK_F,GREETING,"Kindly inform me, Good night, take care",kindly inform me good night take care,NIGHT GOOD TAKE_CARE,test
+G012_aug_30,SPK_A,GREETING,"Kindly inform me, Good night, take care right now.",kindly inform me good night take care right now,NIGHT GOOD TAKE_CARE,test
+G012_aug_31,SPK_B,GREETING,"Kindly inform me, Good night, take care if possible.",kindly inform me good night take care if possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_32,SPK_C,GREETING,"May I ask, Good night, take care please.",may i ask good night take care please,NIGHT GOOD TAKE_CARE,test
+G012_aug_33,SPK_D,GREETING,"May I ask, Good night, take care thank you.",may i ask good night take care thank you,NIGHT GOOD TAKE_CARE,test
+G012_aug_34,SPK_E,GREETING,"May I ask, Good night, take care as soon as possible.",may i ask good night take care as soon as possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_35,SPK_F,GREETING,"Pardon me, Good night, take care",pardon me good night take care,NIGHT GOOD TAKE_CARE,test
+G012_aug_36,SPK_A,GREETING,"Pardon me, Good night, take care right now.",pardon me good night take care right now,NIGHT GOOD TAKE_CARE,test
+G012_aug_37,SPK_B,GREETING,"Pardon me, Good night, take care if possible.",pardon me good night take care if possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_38,SPK_C,GREETING,"Quick question, Good night, take care please.",quick question good night take care please,NIGHT GOOD TAKE_CARE,test
+G012_aug_39,SPK_D,GREETING,"Quick question, Good night, take care thank you.",quick question good night take care thank you,NIGHT GOOD TAKE_CARE,test
+G012_aug_40,SPK_E,GREETING,"Quick question, Good night, take care as soon as possible.",quick question good night take care as soon as possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_41,SPK_F,GREETING,"Hey friend, Good night, take care",hey friend good night take care,NIGHT GOOD TAKE_CARE,test
+G012_aug_42,SPK_A,GREETING,"Hey friend, Good night, take care right now.",hey friend good night take care right now,NIGHT GOOD TAKE_CARE,test
+G012_aug_43,SPK_B,GREETING,"Hey friend, Good night, take care if possible.",hey friend good night take care if possible,NIGHT GOOD TAKE_CARE,test
+G012_aug_44,SPK_C,GREETING,"Listen, Good night, take care please.",listen good night take care please,NIGHT GOOD TAKE_CARE,test
+G012_aug_45,SPK_D,GREETING,"Listen, Good night, take care thank you.",listen good night take care thank you,NIGHT GOOD TAKE_CARE,test
+G012_aug_46,SPK_E,GREETING,"Listen, Good night, take care as soon as possible.",listen good night take care as soon as possible,NIGHT GOOD TAKE_CARE,test
+CR08_orig,SPK_D,COURTESY,Much appreciation for your support.,much appreciation for your support,SUPPORT YOU THANK_YOU,test
+CR08_aug_0,SPK_A,COURTESY,Much appreciation for your support right now.,much appreciation for your support right now,SUPPORT YOU THANK_YOU,test
+CR08_aug_1,SPK_B,COURTESY,Much appreciation for your support if possible.,much appreciation for your support if possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_2,SPK_C,COURTESY,"Excuse me, Much appreciation for your support please.",excuse me much appreciation for your support please,SUPPORT YOU THANK_YOU,test
+CR08_aug_3,SPK_D,COURTESY,"Excuse me, Much appreciation for your support thank you.",excuse me much appreciation for your support thank you,SUPPORT YOU THANK_YOU,test
+CR08_aug_4,SPK_E,COURTESY,"Excuse me, Much appreciation for your support as soon as possible.",excuse me much appreciation for your support as soon as possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_5,SPK_F,COURTESY,"Hello, Much appreciation for your support",hello much appreciation for your support,SUPPORT YOU THANK_YOU,test
+CR08_aug_6,SPK_A,COURTESY,"Hello, Much appreciation for your support right now.",hello much appreciation for your support right now,SUPPORT YOU THANK_YOU,test
+CR08_aug_7,SPK_B,COURTESY,"Hello, Much appreciation for your support if possible.",hello much appreciation for your support if possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_8,SPK_C,COURTESY,"Sir, Much appreciation for your support please.",sir much appreciation for your support please,SUPPORT YOU THANK_YOU,test
+CR08_aug_9,SPK_D,COURTESY,"Sir, Much appreciation for your support thank you.",sir much appreciation for your support thank you,SUPPORT YOU THANK_YOU,test
+CR08_aug_10,SPK_E,COURTESY,"Sir, Much appreciation for your support as soon as possible.",sir much appreciation for your support as soon as possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_11,SPK_F,COURTESY,"Madam, Much appreciation for your support",madam much appreciation for your support,SUPPORT YOU THANK_YOU,test
+CR08_aug_12,SPK_A,COURTESY,"Madam, Much appreciation for your support right now.",madam much appreciation for your support right now,SUPPORT YOU THANK_YOU,test
+CR08_aug_13,SPK_B,COURTESY,"Madam, Much appreciation for your support if possible.",madam much appreciation for your support if possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_14,SPK_C,COURTESY,"Please tell me, Much appreciation for your support please.",please tell me much appreciation for your support please,SUPPORT YOU THANK_YOU,test
+CR08_aug_15,SPK_D,COURTESY,"Please tell me, Much appreciation for your support thank you.",please tell me much appreciation for your support thank you,SUPPORT YOU THANK_YOU,test
+CR08_aug_16,SPK_E,COURTESY,"Please tell me, Much appreciation for your support as soon as possible.",please tell me much appreciation for your support as soon as possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_17,SPK_F,COURTESY,"Can you tell me, Much appreciation for your support",can you tell me much appreciation for your support,SUPPORT YOU THANK_YOU,test
+CR08_aug_18,SPK_A,COURTESY,"Can you tell me, Much appreciation for your support right now.",can you tell me much appreciation for your support right now,SUPPORT YOU THANK_YOU,test
+CR08_aug_19,SPK_B,COURTESY,"Can you tell me, Much appreciation for your support if possible.",can you tell me much appreciation for your support if possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_20,SPK_C,COURTESY,"Could you tell me, Much appreciation for your support please.",could you tell me much appreciation for your support please,SUPPORT YOU THANK_YOU,test
+CR08_aug_21,SPK_D,COURTESY,"Could you tell me, Much appreciation for your support thank you.",could you tell me much appreciation for your support thank you,SUPPORT YOU THANK_YOU,test
+CR08_aug_22,SPK_E,COURTESY,"Could you tell me, Much appreciation for your support as soon as possible.",could you tell me much appreciation for your support as soon as possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_23,SPK_F,COURTESY,"I would like to ask, Much appreciation for your support",i would like to ask much appreciation for your support,SUPPORT YOU THANK_YOU,test
+CR08_aug_24,SPK_A,COURTESY,"I would like to ask, Much appreciation for your support right now.",i would like to ask much appreciation for your support right now,SUPPORT YOU THANK_YOU,test
+CR08_aug_25,SPK_B,COURTESY,"I would like to ask, Much appreciation for your support if possible.",i would like to ask much appreciation for your support if possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_26,SPK_C,COURTESY,"Do you know, Much appreciation for your support please.",do you know much appreciation for your support please,SUPPORT YOU THANK_YOU,test
+CR08_aug_27,SPK_D,COURTESY,"Do you know, Much appreciation for your support thank you.",do you know much appreciation for your support thank you,SUPPORT YOU THANK_YOU,test
+CR08_aug_28,SPK_E,COURTESY,"Do you know, Much appreciation for your support as soon as possible.",do you know much appreciation for your support as soon as possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_29,SPK_F,COURTESY,"Kindly inform me, Much appreciation for your support",kindly inform me much appreciation for your support,SUPPORT YOU THANK_YOU,test
+CR08_aug_30,SPK_A,COURTESY,"Kindly inform me, Much appreciation for your support right now.",kindly inform me much appreciation for your support right now,SUPPORT YOU THANK_YOU,test
+CR08_aug_31,SPK_B,COURTESY,"Kindly inform me, Much appreciation for your support if possible.",kindly inform me much appreciation for your support if possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_32,SPK_C,COURTESY,"May I ask, Much appreciation for your support please.",may i ask much appreciation for your support please,SUPPORT YOU THANK_YOU,test
+CR08_aug_33,SPK_D,COURTESY,"May I ask, Much appreciation for your support thank you.",may i ask much appreciation for your support thank you,SUPPORT YOU THANK_YOU,test
+CR08_aug_34,SPK_E,COURTESY,"May I ask, Much appreciation for your support as soon as possible.",may i ask much appreciation for your support as soon as possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_35,SPK_F,COURTESY,"Pardon me, Much appreciation for your support",pardon me much appreciation for your support,SUPPORT YOU THANK_YOU,test
+CR08_aug_36,SPK_A,COURTESY,"Pardon me, Much appreciation for your support right now.",pardon me much appreciation for your support right now,SUPPORT YOU THANK_YOU,test
+CR08_aug_37,SPK_B,COURTESY,"Pardon me, Much appreciation for your support if possible.",pardon me much appreciation for your support if possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_38,SPK_C,COURTESY,"Quick question, Much appreciation for your support please.",quick question much appreciation for your support please,SUPPORT YOU THANK_YOU,test
+CR08_aug_39,SPK_D,COURTESY,"Quick question, Much appreciation for your support thank you.",quick question much appreciation for your support thank you,SUPPORT YOU THANK_YOU,test
+CR08_aug_40,SPK_E,COURTESY,"Quick question, Much appreciation for your support as soon as possible.",quick question much appreciation for your support as soon as possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_41,SPK_F,COURTESY,"Hey friend, Much appreciation for your support",hey friend much appreciation for your support,SUPPORT YOU THANK_YOU,test
+CR08_aug_42,SPK_A,COURTESY,"Hey friend, Much appreciation for your support right now.",hey friend much appreciation for your support right now,SUPPORT YOU THANK_YOU,test
+CR08_aug_43,SPK_B,COURTESY,"Hey friend, Much appreciation for your support if possible.",hey friend much appreciation for your support if possible,SUPPORT YOU THANK_YOU,test
+CR08_aug_44,SPK_C,COURTESY,"Listen, Much appreciation for your support please.",listen much appreciation for your support please,SUPPORT YOU THANK_YOU,test
+CR08_aug_45,SPK_D,COURTESY,"Listen, Much appreciation for your support thank you.",listen much appreciation for your support thank you,SUPPORT YOU THANK_YOU,test
+CR08_aug_46,SPK_E,COURTESY,"Listen, Much appreciation for your support as soon as possible.",listen much appreciation for your support as soon as possible,SUPPORT YOU THANK_YOU,test
+L006_orig,SPK_B,LOCATION,Where is the railway station?,where is the railway station,RAILWAY_STATION WHERE,test
+L006_aug_0,SPK_A,LOCATION,Where is the railway station? right now.,where is the railway station right now,RAILWAY_STATION RIGHT NOW WHERE,test
+L006_aug_1,SPK_B,LOCATION,Where is the railway station? if possible.,where is the railway station if possible,RAILWAY_STATION IF POSSIBLE WHERE,test
+L006_aug_2,SPK_C,LOCATION,"Excuse me, Where is the railway station? please.",excuse me where is the railway station please,EXCUSE ME RAILWAY_STATION PLEASE WHERE,test
+L006_aug_3,SPK_D,LOCATION,"Excuse me, Where is the railway station? thank you.",excuse me where is the railway station thank you,EXCUSE ME RAILWAY_STATION THANK_YOU WHERE,test
+L006_aug_4,SPK_E,LOCATION,"Excuse me, Where is the railway station? as soon as possible.",excuse me where is the railway station as soon as possible,EXCUSE ME RAILWAY_STATION AS SOON AS POSSIBLE WHERE,test
+L006_aug_5,SPK_F,LOCATION,"Hello, Where is the railway station?",hello where is the railway station,HELLO RAILWAY_STATION WHERE,test
+L006_aug_6,SPK_A,LOCATION,"Hello, Where is the railway station? right now.",hello where is the railway station right now,HELLO RAILWAY_STATION RIGHT NOW WHERE,test
+L006_aug_7,SPK_B,LOCATION,"Hello, Where is the railway station? if possible.",hello where is the railway station if possible,HELLO RAILWAY_STATION IF POSSIBLE WHERE,test
+L006_aug_8,SPK_C,LOCATION,"Sir, Where is the railway station? please.",sir where is the railway station please,SIR RAILWAY_STATION PLEASE WHERE,test
+L006_aug_9,SPK_D,LOCATION,"Sir, Where is the railway station? thank you.",sir where is the railway station thank you,SIR RAILWAY_STATION THANK_YOU WHERE,test
+L006_aug_10,SPK_E,LOCATION,"Sir, Where is the railway station? as soon as possible.",sir where is the railway station as soon as possible,SIR RAILWAY_STATION AS SOON AS POSSIBLE WHERE,test
+L006_aug_11,SPK_F,LOCATION,"Madam, Where is the railway station?",madam where is the railway station,MADAM RAILWAY_STATION WHERE,test
+L006_aug_12,SPK_A,LOCATION,"Madam, Where is the railway station? right now.",madam where is the railway station right now,MADAM RAILWAY_STATION RIGHT NOW WHERE,test
+L006_aug_13,SPK_B,LOCATION,"Madam, Where is the railway station? if possible.",madam where is the railway station if possible,MADAM RAILWAY_STATION IF POSSIBLE WHERE,test
+L006_aug_14,SPK_C,LOCATION,"Please tell me, Where is the railway station? please.",please tell me where is the railway station please,PLEASE TELL ME RAILWAY_STATION WHERE,test
+L006_aug_15,SPK_D,LOCATION,"Please tell me, Where is the railway station? thank you.",please tell me where is the railway station thank you,PLEASE TELL ME RAILWAY_STATION THANK_YOU WHERE,test
+L006_aug_16,SPK_E,LOCATION,"Please tell me, Where is the railway station? as soon as possible.",please tell me where is the railway station as soon as possible,PLEASE TELL ME RAILWAY_STATION AS SOON AS POSSIBLE WHERE,test
+L006_aug_17,SPK_F,LOCATION,"Can you tell me, Where is the railway station?",can you tell me where is the railway station,YOU TELL ME RAILWAY_STATION WHERE,test
+L006_aug_18,SPK_A,LOCATION,"Can you tell me, Where is the railway station? right now.",can you tell me where is the railway station right now,YOU TELL ME RAILWAY_STATION RIGHT NOW WHERE,test
+L006_aug_19,SPK_B,LOCATION,"Can you tell me, Where is the railway station? if possible.",can you tell me where is the railway station if possible,YOU TELL ME RAILWAY_STATION IF POSSIBLE WHERE,test
+L006_aug_20,SPK_C,LOCATION,"Could you tell me, Where is the railway station? please.",could you tell me where is the railway station please,YOU TELL ME RAILWAY_STATION PLEASE WHERE,test
+L006_aug_21,SPK_D,LOCATION,"Could you tell me, Where is the railway station? thank you.",could you tell me where is the railway station thank you,YOU TELL ME RAILWAY_STATION THANK_YOU WHERE,test
+L006_aug_22,SPK_E,LOCATION,"Could you tell me, Where is the railway station? as soon as possible.",could you tell me where is the railway station as soon as possible,YOU TELL ME RAILWAY_STATION AS SOON AS POSSIBLE WHERE,test
+L006_aug_23,SPK_F,LOCATION,"I would like to ask, Where is the railway station?",i would like to ask where is the railway station,ME LIKE ASK RAILWAY_STATION WHERE,test
+L006_aug_24,SPK_A,LOCATION,"I would like to ask, Where is the railway station? right now.",i would like to ask where is the railway station right now,ME LIKE ASK RAILWAY_STATION RIGHT NOW WHERE,test
+L006_aug_25,SPK_B,LOCATION,"I would like to ask, Where is the railway station? if possible.",i would like to ask where is the railway station if possible,ME LIKE ASK RAILWAY_STATION IF POSSIBLE WHERE,test
+L006_aug_26,SPK_C,LOCATION,"Do you know, Where is the railway station? please.",do you know where is the railway station please,YOU UNDERSTAND RAILWAY_STATION PLEASE WHERE,test
+L006_aug_27,SPK_D,LOCATION,"Do you know, Where is the railway station? thank you.",do you know where is the railway station thank you,YOU UNDERSTAND RAILWAY_STATION THANK_YOU WHERE,test
+L006_aug_28,SPK_E,LOCATION,"Do you know, Where is the railway station? as soon as possible.",do you know where is the railway station as soon as possible,YOU UNDERSTAND RAILWAY_STATION AS SOON AS POSSIBLE WHERE,test
+L006_aug_29,SPK_F,LOCATION,"Kindly inform me, Where is the railway station?",kindly inform me where is the railway station,KINDLY INFORM ME RAILWAY_STATION WHERE,test
+L006_aug_30,SPK_A,LOCATION,"Kindly inform me, Where is the railway station? right now.",kindly inform me where is the railway station right now,KINDLY INFORM ME RAILWAY_STATION RIGHT NOW WHERE,test
+L006_aug_31,SPK_B,LOCATION,"Kindly inform me, Where is the railway station? if possible.",kindly inform me where is the railway station if possible,KINDLY INFORM ME RAILWAY_STATION IF POSSIBLE WHERE,test
+L006_aug_32,SPK_C,LOCATION,"May I ask, Where is the railway station? please.",may i ask where is the railway station please,ME ASK RAILWAY_STATION PLEASE WHERE,test
+L006_aug_33,SPK_D,LOCATION,"May I ask, Where is the railway station? thank you.",may i ask where is the railway station thank you,ME ASK RAILWAY_STATION THANK_YOU WHERE,test
+L006_aug_34,SPK_E,LOCATION,"May I ask, Where is the railway station? as soon as possible.",may i ask where is the railway station as soon as possible,ME ASK RAILWAY_STATION AS SOON AS POSSIBLE WHERE,test
+L006_aug_35,SPK_F,LOCATION,"Pardon me, Where is the railway station?",pardon me where is the railway station,PARDON ME RAILWAY_STATION WHERE,test
+L006_aug_36,SPK_A,LOCATION,"Pardon me, Where is the railway station? right now.",pardon me where is the railway station right now,PARDON ME RAILWAY_STATION RIGHT NOW WHERE,test
+L006_aug_37,SPK_B,LOCATION,"Pardon me, Where is the railway station? if possible.",pardon me where is the railway station if possible,PARDON ME RAILWAY_STATION IF POSSIBLE WHERE,test
+L006_aug_38,SPK_C,LOCATION,"Quick question, Where is the railway station? please.",quick question where is the railway station please,QUICK QUESTION RAILWAY_STATION PLEASE WHERE,test
+L006_aug_39,SPK_D,LOCATION,"Quick question, Where is the railway station? thank you.",quick question where is the railway station thank you,QUICK QUESTION RAILWAY_STATION THANK_YOU WHERE,test
+L006_aug_40,SPK_E,LOCATION,"Quick question, Where is the railway station? as soon as possible.",quick question where is the railway station as soon as possible,QUICK QUESTION RAILWAY_STATION AS SOON AS POSSIBLE WHERE,test
+L006_aug_41,SPK_F,LOCATION,"Hey friend, Where is the railway station?",hey friend where is the railway station,HELLO FRIEND RAILWAY_STATION WHERE,test
+L006_aug_42,SPK_A,LOCATION,"Hey friend, Where is the railway station? right now.",hey friend where is the railway station right now,HELLO FRIEND RAILWAY_STATION RIGHT NOW WHERE,test
+L006_aug_43,SPK_B,LOCATION,"Hey friend, Where is the railway station? if possible.",hey friend where is the railway station if possible,HELLO FRIEND RAILWAY_STATION IF POSSIBLE WHERE,test
+L006_aug_44,SPK_C,LOCATION,"Listen, Where is the railway station? please.",listen where is the railway station please,LISTEN RAILWAY_STATION PLEASE WHERE,test
+L006_aug_45,SPK_D,LOCATION,"Listen, Where is the railway station? thank you.",listen where is the railway station thank you,LISTEN RAILWAY_STATION THANK_YOU WHERE,test
+L006_aug_46,SPK_E,LOCATION,"Listen, Where is the railway station? as soon as possible.",listen where is the railway station as soon as possible,LISTEN RAILWAY_STATION AS SOON AS POSSIBLE WHERE,test
+A005_orig,SPK_A,ASSISTANCE,Do you understand me?,do you understand me,ME YOU UNDERSTAND,test
+A005_aug_0,SPK_A,ASSISTANCE,Do you understand me? right now.,do you understand me right now,ME YOU UNDERSTAND,test
+A005_aug_1,SPK_B,ASSISTANCE,Do you understand me? if possible.,do you understand me if possible,ME YOU UNDERSTAND,test
+A005_aug_2,SPK_C,ASSISTANCE,"Excuse me, Do you understand me? please.",excuse me do you understand me please,ME YOU UNDERSTAND,test
+A005_aug_3,SPK_D,ASSISTANCE,"Excuse me, Do you understand me? thank you.",excuse me do you understand me thank you,ME YOU UNDERSTAND,test
+A005_aug_4,SPK_E,ASSISTANCE,"Excuse me, Do you understand me? as soon as possible.",excuse me do you understand me as soon as possible,ME YOU UNDERSTAND,test
+A005_aug_5,SPK_F,ASSISTANCE,"Hello, Do you understand me?",hello do you understand me,ME YOU UNDERSTAND,test
+A005_aug_6,SPK_A,ASSISTANCE,"Hello, Do you understand me? right now.",hello do you understand me right now,ME YOU UNDERSTAND,test
+A005_aug_7,SPK_B,ASSISTANCE,"Hello, Do you understand me? if possible.",hello do you understand me if possible,ME YOU UNDERSTAND,test
+A005_aug_8,SPK_C,ASSISTANCE,"Sir, Do you understand me? please.",sir do you understand me please,ME YOU UNDERSTAND,test
+A005_aug_9,SPK_D,ASSISTANCE,"Sir, Do you understand me? thank you.",sir do you understand me thank you,ME YOU UNDERSTAND,test
+A005_aug_10,SPK_E,ASSISTANCE,"Sir, Do you understand me? as soon as possible.",sir do you understand me as soon as possible,ME YOU UNDERSTAND,test
+A005_aug_11,SPK_F,ASSISTANCE,"Madam, Do you understand me?",madam do you understand me,ME YOU UNDERSTAND,test
+A005_aug_12,SPK_A,ASSISTANCE,"Madam, Do you understand me? right now.",madam do you understand me right now,ME YOU UNDERSTAND,test
+A005_aug_13,SPK_B,ASSISTANCE,"Madam, Do you understand me? if possible.",madam do you understand me if possible,ME YOU UNDERSTAND,test
+A005_aug_14,SPK_C,ASSISTANCE,"Please tell me, Do you understand me? please.",please tell me do you understand me please,ME YOU UNDERSTAND,test
+A005_aug_15,SPK_D,ASSISTANCE,"Please tell me, Do you understand me? thank you.",please tell me do you understand me thank you,ME YOU UNDERSTAND,test
+A005_aug_16,SPK_E,ASSISTANCE,"Please tell me, Do you understand me? as soon as possible.",please tell me do you understand me as soon as possible,ME YOU UNDERSTAND,test
+A005_aug_17,SPK_F,ASSISTANCE,"Can you tell me, Do you understand me?",can you tell me do you understand me,ME YOU UNDERSTAND,test
+A005_aug_18,SPK_A,ASSISTANCE,"Can you tell me, Do you understand me? right now.",can you tell me do you understand me right now,ME YOU UNDERSTAND,test
+A005_aug_19,SPK_B,ASSISTANCE,"Can you tell me, Do you understand me? if possible.",can you tell me do you understand me if possible,ME YOU UNDERSTAND,test
+A005_aug_20,SPK_C,ASSISTANCE,"Could you tell me, Do you understand me? please.",could you tell me do you understand me please,ME YOU UNDERSTAND,test
+A005_aug_21,SPK_D,ASSISTANCE,"Could you tell me, Do you understand me? thank you.",could you tell me do you understand me thank you,ME YOU UNDERSTAND,test
+A005_aug_22,SPK_E,ASSISTANCE,"Could you tell me, Do you understand me? as soon as possible.",could you tell me do you understand me as soon as possible,ME YOU UNDERSTAND,test
+A005_aug_23,SPK_F,ASSISTANCE,"I would like to ask, Do you understand me?",i would like to ask do you understand me,ME YOU UNDERSTAND,test
+A005_aug_24,SPK_A,ASSISTANCE,"I would like to ask, Do you understand me? right now.",i would like to ask do you understand me right now,ME YOU UNDERSTAND,test
+A005_aug_25,SPK_B,ASSISTANCE,"I would like to ask, Do you understand me? if possible.",i would like to ask do you understand me if possible,ME YOU UNDERSTAND,test
+A005_aug_26,SPK_C,ASSISTANCE,"Do you know, Do you understand me? please.",do you know do you understand me please,ME YOU UNDERSTAND,test
+A005_aug_27,SPK_D,ASSISTANCE,"Do you know, Do you understand me? thank you.",do you know do you understand me thank you,ME YOU UNDERSTAND,test
+A005_aug_28,SPK_E,ASSISTANCE,"Do you know, Do you understand me? as soon as possible.",do you know do you understand me as soon as possible,ME YOU UNDERSTAND,test
+A005_aug_29,SPK_F,ASSISTANCE,"Kindly inform me, Do you understand me?",kindly inform me do you understand me,ME YOU UNDERSTAND,test
+A005_aug_30,SPK_A,ASSISTANCE,"Kindly inform me, Do you understand me? right now.",kindly inform me do you understand me right now,ME YOU UNDERSTAND,test
+A005_aug_31,SPK_B,ASSISTANCE,"Kindly inform me, Do you understand me? if possible.",kindly inform me do you understand me if possible,ME YOU UNDERSTAND,test
+A005_aug_32,SPK_C,ASSISTANCE,"May I ask, Do you understand me? please.",may i ask do you understand me please,ME YOU UNDERSTAND,test
+A005_aug_33,SPK_D,ASSISTANCE,"May I ask, Do you understand me? thank you.",may i ask do you understand me thank you,ME YOU UNDERSTAND,test
+A005_aug_34,SPK_E,ASSISTANCE,"May I ask, Do you understand me? as soon as possible.",may i ask do you understand me as soon as possible,ME YOU UNDERSTAND,test
+A005_aug_35,SPK_F,ASSISTANCE,"Pardon me, Do you understand me?",pardon me do you understand me,ME YOU UNDERSTAND,test
+A005_aug_36,SPK_A,ASSISTANCE,"Pardon me, Do you understand me? right now.",pardon me do you understand me right now,ME YOU UNDERSTAND,test
+A005_aug_37,SPK_B,ASSISTANCE,"Pardon me, Do you understand me? if possible.",pardon me do you understand me if possible,ME YOU UNDERSTAND,test
+A005_aug_38,SPK_C,ASSISTANCE,"Quick question, Do you understand me? please.",quick question do you understand me please,ME YOU UNDERSTAND,test
+A005_aug_39,SPK_D,ASSISTANCE,"Quick question, Do you understand me? thank you.",quick question do you understand me thank you,ME YOU UNDERSTAND,test
+A005_aug_40,SPK_E,ASSISTANCE,"Quick question, Do you understand me? as soon as possible.",quick question do you understand me as soon as possible,ME YOU UNDERSTAND,test
+A005_aug_41,SPK_F,ASSISTANCE,"Hey friend, Do you understand me?",hey friend do you understand me,ME YOU UNDERSTAND,test
+A005_aug_42,SPK_A,ASSISTANCE,"Hey friend, Do you understand me? right now.",hey friend do you understand me right now,ME YOU UNDERSTAND,test
+A005_aug_43,SPK_B,ASSISTANCE,"Hey friend, Do you understand me? if possible.",hey friend do you understand me if possible,ME YOU UNDERSTAND,test
+A005_aug_44,SPK_C,ASSISTANCE,"Listen, Do you understand me? please.",listen do you understand me please,ME YOU UNDERSTAND,test
+A005_aug_45,SPK_D,ASSISTANCE,"Listen, Do you understand me? thank you.",listen do you understand me thank you,ME YOU UNDERSTAND,test
+A005_aug_46,SPK_E,ASSISTANCE,"Listen, Do you understand me? as soon as possible.",listen do you understand me as soon as possible,ME YOU UNDERSTAND,test
+E007_orig,SPK_A,EMERGENCY,I have severe chest pain.,i have severe chest pain,ME CHEST PAIN SEVERE,test
+E007_aug_0,SPK_A,EMERGENCY,I have severe chest pain right now.,i have severe chest pain right now,ME CHEST PAIN SEVERE,test
+E007_aug_1,SPK_B,EMERGENCY,I have severe chest pain if possible.,i have severe chest pain if possible,ME CHEST PAIN SEVERE,test
+E007_aug_2,SPK_C,EMERGENCY,"Excuse me, I have severe chest pain please.",excuse me i have severe chest pain please,ME CHEST PAIN SEVERE,test
+E007_aug_3,SPK_D,EMERGENCY,"Excuse me, I have severe chest pain thank you.",excuse me i have severe chest pain thank you,ME CHEST PAIN SEVERE,test
+E007_aug_4,SPK_E,EMERGENCY,"Excuse me, I have severe chest pain as soon as possible.",excuse me i have severe chest pain as soon as possible,ME CHEST PAIN SEVERE,test
+E007_aug_5,SPK_F,EMERGENCY,"Hello, I have severe chest pain",hello i have severe chest pain,ME CHEST PAIN SEVERE,test
+E007_aug_6,SPK_A,EMERGENCY,"Hello, I have severe chest pain right now.",hello i have severe chest pain right now,ME CHEST PAIN SEVERE,test
+E007_aug_7,SPK_B,EMERGENCY,"Hello, I have severe chest pain if possible.",hello i have severe chest pain if possible,ME CHEST PAIN SEVERE,test
+E007_aug_8,SPK_C,EMERGENCY,"Sir, I have severe chest pain please.",sir i have severe chest pain please,ME CHEST PAIN SEVERE,test
+E007_aug_9,SPK_D,EMERGENCY,"Sir, I have severe chest pain thank you.",sir i have severe chest pain thank you,ME CHEST PAIN SEVERE,test
+E007_aug_10,SPK_E,EMERGENCY,"Sir, I have severe chest pain as soon as possible.",sir i have severe chest pain as soon as possible,ME CHEST PAIN SEVERE,test
+E007_aug_11,SPK_F,EMERGENCY,"Madam, I have severe chest pain",madam i have severe chest pain,ME CHEST PAIN SEVERE,test
+E007_aug_12,SPK_A,EMERGENCY,"Madam, I have severe chest pain right now.",madam i have severe chest pain right now,ME CHEST PAIN SEVERE,test
+E007_aug_13,SPK_B,EMERGENCY,"Madam, I have severe chest pain if possible.",madam i have severe chest pain if possible,ME CHEST PAIN SEVERE,test
+E007_aug_14,SPK_C,EMERGENCY,"Please tell me, I have severe chest pain please.",please tell me i have severe chest pain please,ME CHEST PAIN SEVERE,test
+E007_aug_15,SPK_D,EMERGENCY,"Please tell me, I have severe chest pain thank you.",please tell me i have severe chest pain thank you,ME CHEST PAIN SEVERE,test
+E007_aug_16,SPK_E,EMERGENCY,"Please tell me, I have severe chest pain as soon as possible.",please tell me i have severe chest pain as soon as possible,ME CHEST PAIN SEVERE,test
+E007_aug_17,SPK_F,EMERGENCY,"Can you tell me, I have severe chest pain",can you tell me i have severe chest pain,ME CHEST PAIN SEVERE,test
+E007_aug_18,SPK_A,EMERGENCY,"Can you tell me, I have severe chest pain right now.",can you tell me i have severe chest pain right now,ME CHEST PAIN SEVERE,test
+E007_aug_19,SPK_B,EMERGENCY,"Can you tell me, I have severe chest pain if possible.",can you tell me i have severe chest pain if possible,ME CHEST PAIN SEVERE,test
+E007_aug_20,SPK_C,EMERGENCY,"Could you tell me, I have severe chest pain please.",could you tell me i have severe chest pain please,ME CHEST PAIN SEVERE,test
+E007_aug_21,SPK_D,EMERGENCY,"Could you tell me, I have severe chest pain thank you.",could you tell me i have severe chest pain thank you,ME CHEST PAIN SEVERE,test
+E007_aug_22,SPK_E,EMERGENCY,"Could you tell me, I have severe chest pain as soon as possible.",could you tell me i have severe chest pain as soon as possible,ME CHEST PAIN SEVERE,test
+E007_aug_23,SPK_F,EMERGENCY,"I would like to ask, I have severe chest pain",i would like to ask i have severe chest pain,ME CHEST PAIN SEVERE,test
+E007_aug_24,SPK_A,EMERGENCY,"I would like to ask, I have severe chest pain right now.",i would like to ask i have severe chest pain right now,ME CHEST PAIN SEVERE,test
+E007_aug_25,SPK_B,EMERGENCY,"I would like to ask, I have severe chest pain if possible.",i would like to ask i have severe chest pain if possible,ME CHEST PAIN SEVERE,test
+E007_aug_26,SPK_C,EMERGENCY,"Do you know, I have severe chest pain please.",do you know i have severe chest pain please,ME CHEST PAIN SEVERE,test
+E007_aug_27,SPK_D,EMERGENCY,"Do you know, I have severe chest pain thank you.",do you know i have severe chest pain thank you,ME CHEST PAIN SEVERE,test
+E007_aug_28,SPK_E,EMERGENCY,"Do you know, I have severe chest pain as soon as possible.",do you know i have severe chest pain as soon as possible,ME CHEST PAIN SEVERE,test
+E007_aug_29,SPK_F,EMERGENCY,"Kindly inform me, I have severe chest pain",kindly inform me i have severe chest pain,ME CHEST PAIN SEVERE,test
+E007_aug_30,SPK_A,EMERGENCY,"Kindly inform me, I have severe chest pain right now.",kindly inform me i have severe chest pain right now,ME CHEST PAIN SEVERE,test
+E007_aug_31,SPK_B,EMERGENCY,"Kindly inform me, I have severe chest pain if possible.",kindly inform me i have severe chest pain if possible,ME CHEST PAIN SEVERE,test
+E007_aug_32,SPK_C,EMERGENCY,"May I ask, I have severe chest pain please.",may i ask i have severe chest pain please,ME CHEST PAIN SEVERE,test
+E007_aug_33,SPK_D,EMERGENCY,"May I ask, I have severe chest pain thank you.",may i ask i have severe chest pain thank you,ME CHEST PAIN SEVERE,test
+E007_aug_34,SPK_E,EMERGENCY,"May I ask, I have severe chest pain as soon as possible.",may i ask i have severe chest pain as soon as possible,ME CHEST PAIN SEVERE,test
+E007_aug_35,SPK_F,EMERGENCY,"Pardon me, I have severe chest pain",pardon me i have severe chest pain,ME CHEST PAIN SEVERE,test
+E007_aug_36,SPK_A,EMERGENCY,"Pardon me, I have severe chest pain right now.",pardon me i have severe chest pain right now,ME CHEST PAIN SEVERE,test
+E007_aug_37,SPK_B,EMERGENCY,"Pardon me, I have severe chest pain if possible.",pardon me i have severe chest pain if possible,ME CHEST PAIN SEVERE,test
+E007_aug_38,SPK_C,EMERGENCY,"Quick question, I have severe chest pain please.",quick question i have severe chest pain please,ME CHEST PAIN SEVERE,test
+E007_aug_39,SPK_D,EMERGENCY,"Quick question, I have severe chest pain thank you.",quick question i have severe chest pain thank you,ME CHEST PAIN SEVERE,test
+E007_aug_40,SPK_E,EMERGENCY,"Quick question, I have severe chest pain as soon as possible.",quick question i have severe chest pain as soon as possible,ME CHEST PAIN SEVERE,test
+E007_aug_41,SPK_F,EMERGENCY,"Hey friend, I have severe chest pain",hey friend i have severe chest pain,ME CHEST PAIN SEVERE,test
+E007_aug_42,SPK_A,EMERGENCY,"Hey friend, I have severe chest pain right now.",hey friend i have severe chest pain right now,ME CHEST PAIN SEVERE,test
+E007_aug_43,SPK_B,EMERGENCY,"Hey friend, I have severe chest pain if possible.",hey friend i have severe chest pain if possible,ME CHEST PAIN SEVERE,test
+E007_aug_44,SPK_C,EMERGENCY,"Listen, I have severe chest pain please.",listen i have severe chest pain please,ME CHEST PAIN SEVERE,test
+E007_aug_45,SPK_D,EMERGENCY,"Listen, I have severe chest pain thank you.",listen i have severe chest pain thank you,ME CHEST PAIN SEVERE,test
+E007_aug_46,SPK_E,EMERGENCY,"Listen, I have severe chest pain as soon as possible.",listen i have severe chest pain as soon as possible,ME CHEST PAIN SEVERE,test
+ED05_orig,SPK_A,EDUCATION,Students must go to the library.,students must go to the library,STUDENT LIBRARY GO,test
+ED05_aug_0,SPK_A,EDUCATION,Students must go to the library right now.,students must go to the library right now,STUDENT LIBRARY GO,test
+ED05_aug_1,SPK_B,EDUCATION,Students must go to the library if possible.,students must go to the library if possible,STUDENT LIBRARY GO,test
+ED05_aug_2,SPK_C,EDUCATION,"Excuse me, Students must go to the library please.",excuse me students must go to the library please,STUDENT LIBRARY GO,test
+ED05_aug_3,SPK_D,EDUCATION,"Excuse me, Students must go to the library thank you.",excuse me students must go to the library thank you,STUDENT LIBRARY GO,test
+ED05_aug_4,SPK_E,EDUCATION,"Excuse me, Students must go to the library as soon as possible.",excuse me students must go to the library as soon as possible,STUDENT LIBRARY GO,test
+ED05_aug_5,SPK_F,EDUCATION,"Hello, Students must go to the library",hello students must go to the library,STUDENT LIBRARY GO,test
+ED05_aug_6,SPK_A,EDUCATION,"Hello, Students must go to the library right now.",hello students must go to the library right now,STUDENT LIBRARY GO,test
+ED05_aug_7,SPK_B,EDUCATION,"Hello, Students must go to the library if possible.",hello students must go to the library if possible,STUDENT LIBRARY GO,test
+ED05_aug_8,SPK_C,EDUCATION,"Sir, Students must go to the library please.",sir students must go to the library please,STUDENT LIBRARY GO,test
+ED05_aug_9,SPK_D,EDUCATION,"Sir, Students must go to the library thank you.",sir students must go to the library thank you,STUDENT LIBRARY GO,test
+ED05_aug_10,SPK_E,EDUCATION,"Sir, Students must go to the library as soon as possible.",sir students must go to the library as soon as possible,STUDENT LIBRARY GO,test
+ED05_aug_11,SPK_F,EDUCATION,"Madam, Students must go to the library",madam students must go to the library,STUDENT LIBRARY GO,test
+ED05_aug_12,SPK_A,EDUCATION,"Madam, Students must go to the library right now.",madam students must go to the library right now,STUDENT LIBRARY GO,test
+ED05_aug_13,SPK_B,EDUCATION,"Madam, Students must go to the library if possible.",madam students must go to the library if possible,STUDENT LIBRARY GO,test
+ED05_aug_14,SPK_C,EDUCATION,"Please tell me, Students must go to the library please.",please tell me students must go to the library please,STUDENT LIBRARY GO,test
+ED05_aug_15,SPK_D,EDUCATION,"Please tell me, Students must go to the library thank you.",please tell me students must go to the library thank you,STUDENT LIBRARY GO,test
+ED05_aug_16,SPK_E,EDUCATION,"Please tell me, Students must go to the library as soon as possible.",please tell me students must go to the library as soon as possible,STUDENT LIBRARY GO,test
+ED05_aug_17,SPK_F,EDUCATION,"Can you tell me, Students must go to the library",can you tell me students must go to the library,STUDENT LIBRARY GO,test
+ED05_aug_18,SPK_A,EDUCATION,"Can you tell me, Students must go to the library right now.",can you tell me students must go to the library right now,STUDENT LIBRARY GO,test
+ED05_aug_19,SPK_B,EDUCATION,"Can you tell me, Students must go to the library if possible.",can you tell me students must go to the library if possible,STUDENT LIBRARY GO,test
+ED05_aug_20,SPK_C,EDUCATION,"Could you tell me, Students must go to the library please.",could you tell me students must go to the library please,STUDENT LIBRARY GO,test
+ED05_aug_21,SPK_D,EDUCATION,"Could you tell me, Students must go to the library thank you.",could you tell me students must go to the library thank you,STUDENT LIBRARY GO,test
+ED05_aug_22,SPK_E,EDUCATION,"Could you tell me, Students must go to the library as soon as possible.",could you tell me students must go to the library as soon as possible,STUDENT LIBRARY GO,test
+ED05_aug_23,SPK_F,EDUCATION,"I would like to ask, Students must go to the library",i would like to ask students must go to the library,STUDENT LIBRARY GO,test
+ED05_aug_24,SPK_A,EDUCATION,"I would like to ask, Students must go to the library right now.",i would like to ask students must go to the library right now,STUDENT LIBRARY GO,test
+ED05_aug_25,SPK_B,EDUCATION,"I would like to ask, Students must go to the library if possible.",i would like to ask students must go to the library if possible,STUDENT LIBRARY GO,test
+ED05_aug_26,SPK_C,EDUCATION,"Do you know, Students must go to the library please.",do you know students must go to the library please,STUDENT LIBRARY GO,test
+ED05_aug_27,SPK_D,EDUCATION,"Do you know, Students must go to the library thank you.",do you know students must go to the library thank you,STUDENT LIBRARY GO,test
+ED05_aug_28,SPK_E,EDUCATION,"Do you know, Students must go to the library as soon as possible.",do you know students must go to the library as soon as possible,STUDENT LIBRARY GO,test
+ED05_aug_29,SPK_F,EDUCATION,"Kindly inform me, Students must go to the library",kindly inform me students must go to the library,STUDENT LIBRARY GO,test
+ED05_aug_30,SPK_A,EDUCATION,"Kindly inform me, Students must go to the library right now.",kindly inform me students must go to the library right now,STUDENT LIBRARY GO,test
+ED05_aug_31,SPK_B,EDUCATION,"Kindly inform me, Students must go to the library if possible.",kindly inform me students must go to the library if possible,STUDENT LIBRARY GO,test
+ED05_aug_32,SPK_C,EDUCATION,"May I ask, Students must go to the library please.",may i ask students must go to the library please,STUDENT LIBRARY GO,test
+ED05_aug_33,SPK_D,EDUCATION,"May I ask, Students must go to the library thank you.",may i ask students must go to the library thank you,STUDENT LIBRARY GO,test
+ED05_aug_34,SPK_E,EDUCATION,"May I ask, Students must go to the library as soon as possible.",may i ask students must go to the library as soon as possible,STUDENT LIBRARY GO,test
+ED05_aug_35,SPK_F,EDUCATION,"Pardon me, Students must go to the library",pardon me students must go to the library,STUDENT LIBRARY GO,test
+ED05_aug_36,SPK_A,EDUCATION,"Pardon me, Students must go to the library right now.",pardon me students must go to the library right now,STUDENT LIBRARY GO,test
+ED05_aug_37,SPK_B,EDUCATION,"Pardon me, Students must go to the library if possible.",pardon me students must go to the library if possible,STUDENT LIBRARY GO,test
+ED05_aug_38,SPK_C,EDUCATION,"Quick question, Students must go to the library please.",quick question students must go to the library please,STUDENT LIBRARY GO,test
+ED05_aug_39,SPK_D,EDUCATION,"Quick question, Students must go to the library thank you.",quick question students must go to the library thank you,STUDENT LIBRARY GO,test
+ED05_aug_40,SPK_E,EDUCATION,"Quick question, Students must go to the library as soon as possible.",quick question students must go to the library as soon as possible,STUDENT LIBRARY GO,test
+ED05_aug_41,SPK_F,EDUCATION,"Hey friend, Students must go to the library",hey friend students must go to the library,STUDENT LIBRARY GO,test
+ED05_aug_42,SPK_A,EDUCATION,"Hey friend, Students must go to the library right now.",hey friend students must go to the library right now,STUDENT LIBRARY GO,test
+ED05_aug_43,SPK_B,EDUCATION,"Hey friend, Students must go to the library if possible.",hey friend students must go to the library if possible,STUDENT LIBRARY GO,test
+ED05_aug_44,SPK_C,EDUCATION,"Listen, Students must go to the library please.",listen students must go to the library please,STUDENT LIBRARY GO,test
+ED05_aug_45,SPK_D,EDUCATION,"Listen, Students must go to the library thank you.",listen students must go to the library thank you,STUDENT LIBRARY GO,test
+ED05_aug_46,SPK_E,EDUCATION,"Listen, Students must go to the library as soon as possible.",listen students must go to the library as soon as possible,STUDENT LIBRARY GO,test
+T005_orig,SPK_A,TIME,The library closes today at five.,the library closes today at five,TODAY LIBRARY CLOSE TIME,test
+T005_aug_0,SPK_A,TIME,The library closes today at five right now.,the library closes today at five right now,TODAY LIBRARY CLOSE TIME,test
+T005_aug_1,SPK_B,TIME,The library closes today at five if possible.,the library closes today at five if possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_2,SPK_C,TIME,"Excuse me, The library closes today at five please.",excuse me the library closes today at five please,TODAY LIBRARY CLOSE TIME,test
+T005_aug_3,SPK_D,TIME,"Excuse me, The library closes today at five thank you.",excuse me the library closes today at five thank you,TODAY LIBRARY CLOSE TIME,test
+T005_aug_4,SPK_E,TIME,"Excuse me, The library closes today at five as soon as possible.",excuse me the library closes today at five as soon as possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_5,SPK_F,TIME,"Hello, The library closes today at five",hello the library closes today at five,TODAY LIBRARY CLOSE TIME,test
+T005_aug_6,SPK_A,TIME,"Hello, The library closes today at five right now.",hello the library closes today at five right now,TODAY LIBRARY CLOSE TIME,test
+T005_aug_7,SPK_B,TIME,"Hello, The library closes today at five if possible.",hello the library closes today at five if possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_8,SPK_C,TIME,"Sir, The library closes today at five please.",sir the library closes today at five please,TODAY LIBRARY CLOSE TIME,test
+T005_aug_9,SPK_D,TIME,"Sir, The library closes today at five thank you.",sir the library closes today at five thank you,TODAY LIBRARY CLOSE TIME,test
+T005_aug_10,SPK_E,TIME,"Sir, The library closes today at five as soon as possible.",sir the library closes today at five as soon as possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_11,SPK_F,TIME,"Madam, The library closes today at five",madam the library closes today at five,TODAY LIBRARY CLOSE TIME,test
+T005_aug_12,SPK_A,TIME,"Madam, The library closes today at five right now.",madam the library closes today at five right now,TODAY LIBRARY CLOSE TIME,test
+T005_aug_13,SPK_B,TIME,"Madam, The library closes today at five if possible.",madam the library closes today at five if possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_14,SPK_C,TIME,"Please tell me, The library closes today at five please.",please tell me the library closes today at five please,TODAY LIBRARY CLOSE TIME,test
+T005_aug_15,SPK_D,TIME,"Please tell me, The library closes today at five thank you.",please tell me the library closes today at five thank you,TODAY LIBRARY CLOSE TIME,test
+T005_aug_16,SPK_E,TIME,"Please tell me, The library closes today at five as soon as possible.",please tell me the library closes today at five as soon as possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_17,SPK_F,TIME,"Can you tell me, The library closes today at five",can you tell me the library closes today at five,TODAY LIBRARY CLOSE TIME,test
+T005_aug_18,SPK_A,TIME,"Can you tell me, The library closes today at five right now.",can you tell me the library closes today at five right now,TODAY LIBRARY CLOSE TIME,test
+T005_aug_19,SPK_B,TIME,"Can you tell me, The library closes today at five if possible.",can you tell me the library closes today at five if possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_20,SPK_C,TIME,"Could you tell me, The library closes today at five please.",could you tell me the library closes today at five please,TODAY LIBRARY CLOSE TIME,test
+T005_aug_21,SPK_D,TIME,"Could you tell me, The library closes today at five thank you.",could you tell me the library closes today at five thank you,TODAY LIBRARY CLOSE TIME,test
+T005_aug_22,SPK_E,TIME,"Could you tell me, The library closes today at five as soon as possible.",could you tell me the library closes today at five as soon as possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_23,SPK_F,TIME,"I would like to ask, The library closes today at five",i would like to ask the library closes today at five,TODAY LIBRARY CLOSE TIME,test
+T005_aug_24,SPK_A,TIME,"I would like to ask, The library closes today at five right now.",i would like to ask the library closes today at five right now,TODAY LIBRARY CLOSE TIME,test
+T005_aug_25,SPK_B,TIME,"I would like to ask, The library closes today at five if possible.",i would like to ask the library closes today at five if possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_26,SPK_C,TIME,"Do you know, The library closes today at five please.",do you know the library closes today at five please,TODAY LIBRARY CLOSE TIME,test
+T005_aug_27,SPK_D,TIME,"Do you know, The library closes today at five thank you.",do you know the library closes today at five thank you,TODAY LIBRARY CLOSE TIME,test
+T005_aug_28,SPK_E,TIME,"Do you know, The library closes today at five as soon as possible.",do you know the library closes today at five as soon as possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_29,SPK_F,TIME,"Kindly inform me, The library closes today at five",kindly inform me the library closes today at five,TODAY LIBRARY CLOSE TIME,test
+T005_aug_30,SPK_A,TIME,"Kindly inform me, The library closes today at five right now.",kindly inform me the library closes today at five right now,TODAY LIBRARY CLOSE TIME,test
+T005_aug_31,SPK_B,TIME,"Kindly inform me, The library closes today at five if possible.",kindly inform me the library closes today at five if possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_32,SPK_C,TIME,"May I ask, The library closes today at five please.",may i ask the library closes today at five please,TODAY LIBRARY CLOSE TIME,test
+T005_aug_33,SPK_D,TIME,"May I ask, The library closes today at five thank you.",may i ask the library closes today at five thank you,TODAY LIBRARY CLOSE TIME,test
+T005_aug_34,SPK_E,TIME,"May I ask, The library closes today at five as soon as possible.",may i ask the library closes today at five as soon as possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_35,SPK_F,TIME,"Pardon me, The library closes today at five",pardon me the library closes today at five,TODAY LIBRARY CLOSE TIME,test
+T005_aug_36,SPK_A,TIME,"Pardon me, The library closes today at five right now.",pardon me the library closes today at five right now,TODAY LIBRARY CLOSE TIME,test
+T005_aug_37,SPK_B,TIME,"Pardon me, The library closes today at five if possible.",pardon me the library closes today at five if possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_38,SPK_C,TIME,"Quick question, The library closes today at five please.",quick question the library closes today at five please,TODAY LIBRARY CLOSE TIME,test
+T005_aug_39,SPK_D,TIME,"Quick question, The library closes today at five thank you.",quick question the library closes today at five thank you,TODAY LIBRARY CLOSE TIME,test
+T005_aug_40,SPK_E,TIME,"Quick question, The library closes today at five as soon as possible.",quick question the library closes today at five as soon as possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_41,SPK_F,TIME,"Hey friend, The library closes today at five",hey friend the library closes today at five,TODAY LIBRARY CLOSE TIME,test
+T005_aug_42,SPK_A,TIME,"Hey friend, The library closes today at five right now.",hey friend the library closes today at five right now,TODAY LIBRARY CLOSE TIME,test
+T005_aug_43,SPK_B,TIME,"Hey friend, The library closes today at five if possible.",hey friend the library closes today at five if possible,TODAY LIBRARY CLOSE TIME,test
+T005_aug_44,SPK_C,TIME,"Listen, The library closes today at five please.",listen the library closes today at five please,TODAY LIBRARY CLOSE TIME,test
+T005_aug_45,SPK_D,TIME,"Listen, The library closes today at five thank you.",listen the library closes today at five thank you,TODAY LIBRARY CLOSE TIME,test
+T005_aug_46,SPK_E,TIME,"Listen, The library closes today at five as soon as possible.",listen the library closes today at five as soon as possible,TODAY LIBRARY CLOSE TIME,test
+D005_orig,SPK_A,DAILY_LIFE,"No, I do not want that.",no i do not want that,NO ME WANT NO,test
+D005_aug_0,SPK_A,DAILY_LIFE,"No, I do not want that right now.",no i do not want that right now,NO ME WANT NO,test
+D005_aug_1,SPK_B,DAILY_LIFE,"No, I do not want that if possible.",no i do not want that if possible,NO ME WANT NO,test
+D005_aug_2,SPK_C,DAILY_LIFE,"Excuse me, No, I do not want that please.",excuse me no i do not want that please,NO ME WANT NO,test
+D005_aug_3,SPK_D,DAILY_LIFE,"Excuse me, No, I do not want that thank you.",excuse me no i do not want that thank you,NO ME WANT NO,test
+D005_aug_4,SPK_E,DAILY_LIFE,"Excuse me, No, I do not want that as soon as possible.",excuse me no i do not want that as soon as possible,NO ME WANT NO,test
+D005_aug_5,SPK_F,DAILY_LIFE,"Hello, No, I do not want that",hello no i do not want that,NO ME WANT NO,test
+D005_aug_6,SPK_A,DAILY_LIFE,"Hello, No, I do not want that right now.",hello no i do not want that right now,NO ME WANT NO,test
+D005_aug_7,SPK_B,DAILY_LIFE,"Hello, No, I do not want that if possible.",hello no i do not want that if possible,NO ME WANT NO,test
+D005_aug_8,SPK_C,DAILY_LIFE,"Sir, No, I do not want that please.",sir no i do not want that please,NO ME WANT NO,test
+D005_aug_9,SPK_D,DAILY_LIFE,"Sir, No, I do not want that thank you.",sir no i do not want that thank you,NO ME WANT NO,test
+D005_aug_10,SPK_E,DAILY_LIFE,"Sir, No, I do not want that as soon as possible.",sir no i do not want that as soon as possible,NO ME WANT NO,test
+D005_aug_11,SPK_F,DAILY_LIFE,"Madam, No, I do not want that",madam no i do not want that,NO ME WANT NO,test
+D005_aug_12,SPK_A,DAILY_LIFE,"Madam, No, I do not want that right now.",madam no i do not want that right now,NO ME WANT NO,test
+D005_aug_13,SPK_B,DAILY_LIFE,"Madam, No, I do not want that if possible.",madam no i do not want that if possible,NO ME WANT NO,test
+D005_aug_14,SPK_C,DAILY_LIFE,"Please tell me, No, I do not want that please.",please tell me no i do not want that please,NO ME WANT NO,test
+D005_aug_15,SPK_D,DAILY_LIFE,"Please tell me, No, I do not want that thank you.",please tell me no i do not want that thank you,NO ME WANT NO,test
+D005_aug_16,SPK_E,DAILY_LIFE,"Please tell me, No, I do not want that as soon as possible.",please tell me no i do not want that as soon as possible,NO ME WANT NO,test
+D005_aug_17,SPK_F,DAILY_LIFE,"Can you tell me, No, I do not want that",can you tell me no i do not want that,NO ME WANT NO,test
+D005_aug_18,SPK_A,DAILY_LIFE,"Can you tell me, No, I do not want that right now.",can you tell me no i do not want that right now,NO ME WANT NO,test
+D005_aug_19,SPK_B,DAILY_LIFE,"Can you tell me, No, I do not want that if possible.",can you tell me no i do not want that if possible,NO ME WANT NO,test
+D005_aug_20,SPK_C,DAILY_LIFE,"Could you tell me, No, I do not want that please.",could you tell me no i do not want that please,NO ME WANT NO,test
+D005_aug_21,SPK_D,DAILY_LIFE,"Could you tell me, No, I do not want that thank you.",could you tell me no i do not want that thank you,NO ME WANT NO,test
+D005_aug_22,SPK_E,DAILY_LIFE,"Could you tell me, No, I do not want that as soon as possible.",could you tell me no i do not want that as soon as possible,NO ME WANT NO,test
+D005_aug_23,SPK_F,DAILY_LIFE,"I would like to ask, No, I do not want that",i would like to ask no i do not want that,NO ME WANT NO,test
+D005_aug_24,SPK_A,DAILY_LIFE,"I would like to ask, No, I do not want that right now.",i would like to ask no i do not want that right now,NO ME WANT NO,test
+D005_aug_25,SPK_B,DAILY_LIFE,"I would like to ask, No, I do not want that if possible.",i would like to ask no i do not want that if possible,NO ME WANT NO,test
+D005_aug_26,SPK_C,DAILY_LIFE,"Do you know, No, I do not want that please.",do you know no i do not want that please,NO ME WANT NO,test
+D005_aug_27,SPK_D,DAILY_LIFE,"Do you know, No, I do not want that thank you.",do you know no i do not want that thank you,NO ME WANT NO,test
+D005_aug_28,SPK_E,DAILY_LIFE,"Do you know, No, I do not want that as soon as possible.",do you know no i do not want that as soon as possible,NO ME WANT NO,test
+D005_aug_29,SPK_F,DAILY_LIFE,"Kindly inform me, No, I do not want that",kindly inform me no i do not want that,NO ME WANT NO,test
+D005_aug_30,SPK_A,DAILY_LIFE,"Kindly inform me, No, I do not want that right now.",kindly inform me no i do not want that right now,NO ME WANT NO,test
+D005_aug_31,SPK_B,DAILY_LIFE,"Kindly inform me, No, I do not want that if possible.",kindly inform me no i do not want that if possible,NO ME WANT NO,test
+D005_aug_32,SPK_C,DAILY_LIFE,"May I ask, No, I do not want that please.",may i ask no i do not want that please,NO ME WANT NO,test
+D005_aug_33,SPK_D,DAILY_LIFE,"May I ask, No, I do not want that thank you.",may i ask no i do not want that thank you,NO ME WANT NO,test
+D005_aug_34,SPK_E,DAILY_LIFE,"May I ask, No, I do not want that as soon as possible.",may i ask no i do not want that as soon as possible,NO ME WANT NO,test
+D005_aug_35,SPK_F,DAILY_LIFE,"Pardon me, No, I do not want that",pardon me no i do not want that,NO ME WANT NO,test
+D005_aug_36,SPK_A,DAILY_LIFE,"Pardon me, No, I do not want that right now.",pardon me no i do not want that right now,NO ME WANT NO,test
+D005_aug_37,SPK_B,DAILY_LIFE,"Pardon me, No, I do not want that if possible.",pardon me no i do not want that if possible,NO ME WANT NO,test
+D005_aug_38,SPK_C,DAILY_LIFE,"Quick question, No, I do not want that please.",quick question no i do not want that please,NO ME WANT NO,test
+D005_aug_39,SPK_D,DAILY_LIFE,"Quick question, No, I do not want that thank you.",quick question no i do not want that thank you,NO ME WANT NO,test
+D005_aug_40,SPK_E,DAILY_LIFE,"Quick question, No, I do not want that as soon as possible.",quick question no i do not want that as soon as possible,NO ME WANT NO,test
+D005_aug_41,SPK_F,DAILY_LIFE,"Hey friend, No, I do not want that",hey friend no i do not want that,NO ME WANT NO,test
+D005_aug_42,SPK_A,DAILY_LIFE,"Hey friend, No, I do not want that right now.",hey friend no i do not want that right now,NO ME WANT NO,test
+D005_aug_43,SPK_B,DAILY_LIFE,"Hey friend, No, I do not want that if possible.",hey friend no i do not want that if possible,NO ME WANT NO,test
+D005_aug_44,SPK_C,DAILY_LIFE,"Listen, No, I do not want that please.",listen no i do not want that please,NO ME WANT NO,test
+D005_aug_45,SPK_D,DAILY_LIFE,"Listen, No, I do not want that thank you.",listen no i do not want that thank you,NO ME WANT NO,test
+D005_aug_46,SPK_E,DAILY_LIFE,"Listen, No, I do not want that as soon as possible.",listen no i do not want that as soon as possible,NO ME WANT NO,test
+C005_orig,SPK_B,COMMERCE,This item is too expensive for me.,this item is too expensive for me,ITEM COST HIGH VERY,test
+C005_aug_0,SPK_A,COMMERCE,This item is too expensive for me right now.,this item is too expensive for me right now,ITEM COST HIGH VERY,test
+C005_aug_1,SPK_B,COMMERCE,This item is too expensive for me if possible.,this item is too expensive for me if possible,ITEM COST HIGH VERY,test
+C005_aug_2,SPK_C,COMMERCE,"Excuse me, This item is too expensive for me please.",excuse me this item is too expensive for me please,ITEM COST HIGH VERY,test
+C005_aug_3,SPK_D,COMMERCE,"Excuse me, This item is too expensive for me thank you.",excuse me this item is too expensive for me thank you,ITEM COST HIGH VERY,test
+C005_aug_4,SPK_E,COMMERCE,"Excuse me, This item is too expensive for me as soon as possible.",excuse me this item is too expensive for me as soon as possible,ITEM COST HIGH VERY,test
+C005_aug_5,SPK_F,COMMERCE,"Hello, This item is too expensive for me",hello this item is too expensive for me,ITEM COST HIGH VERY,test
+C005_aug_6,SPK_A,COMMERCE,"Hello, This item is too expensive for me right now.",hello this item is too expensive for me right now,ITEM COST HIGH VERY,test
+C005_aug_7,SPK_B,COMMERCE,"Hello, This item is too expensive for me if possible.",hello this item is too expensive for me if possible,ITEM COST HIGH VERY,test
+C005_aug_8,SPK_C,COMMERCE,"Sir, This item is too expensive for me please.",sir this item is too expensive for me please,ITEM COST HIGH VERY,test
+C005_aug_9,SPK_D,COMMERCE,"Sir, This item is too expensive for me thank you.",sir this item is too expensive for me thank you,ITEM COST HIGH VERY,test
+C005_aug_10,SPK_E,COMMERCE,"Sir, This item is too expensive for me as soon as possible.",sir this item is too expensive for me as soon as possible,ITEM COST HIGH VERY,test
+C005_aug_11,SPK_F,COMMERCE,"Madam, This item is too expensive for me",madam this item is too expensive for me,ITEM COST HIGH VERY,test
+C005_aug_12,SPK_A,COMMERCE,"Madam, This item is too expensive for me right now.",madam this item is too expensive for me right now,ITEM COST HIGH VERY,test
+C005_aug_13,SPK_B,COMMERCE,"Madam, This item is too expensive for me if possible.",madam this item is too expensive for me if possible,ITEM COST HIGH VERY,test
+C005_aug_14,SPK_C,COMMERCE,"Please tell me, This item is too expensive for me please.",please tell me this item is too expensive for me please,ITEM COST HIGH VERY,test
+C005_aug_15,SPK_D,COMMERCE,"Please tell me, This item is too expensive for me thank you.",please tell me this item is too expensive for me thank you,ITEM COST HIGH VERY,test
+C005_aug_16,SPK_E,COMMERCE,"Please tell me, This item is too expensive for me as soon as possible.",please tell me this item is too expensive for me as soon as possible,ITEM COST HIGH VERY,test
+C005_aug_17,SPK_F,COMMERCE,"Can you tell me, This item is too expensive for me",can you tell me this item is too expensive for me,ITEM COST HIGH VERY,test
+C005_aug_18,SPK_A,COMMERCE,"Can you tell me, This item is too expensive for me right now.",can you tell me this item is too expensive for me right now,ITEM COST HIGH VERY,test
+C005_aug_19,SPK_B,COMMERCE,"Can you tell me, This item is too expensive for me if possible.",can you tell me this item is too expensive for me if possible,ITEM COST HIGH VERY,test
+C005_aug_20,SPK_C,COMMERCE,"Could you tell me, This item is too expensive for me please.",could you tell me this item is too expensive for me please,ITEM COST HIGH VERY,test
+C005_aug_21,SPK_D,COMMERCE,"Could you tell me, This item is too expensive for me thank you.",could you tell me this item is too expensive for me thank you,ITEM COST HIGH VERY,test
+C005_aug_22,SPK_E,COMMERCE,"Could you tell me, This item is too expensive for me as soon as possible.",could you tell me this item is too expensive for me as soon as possible,ITEM COST HIGH VERY,test
+C005_aug_23,SPK_F,COMMERCE,"I would like to ask, This item is too expensive for me",i would like to ask this item is too expensive for me,ITEM COST HIGH VERY,test
+C005_aug_24,SPK_A,COMMERCE,"I would like to ask, This item is too expensive for me right now.",i would like to ask this item is too expensive for me right now,ITEM COST HIGH VERY,test
+C005_aug_25,SPK_B,COMMERCE,"I would like to ask, This item is too expensive for me if possible.",i would like to ask this item is too expensive for me if possible,ITEM COST HIGH VERY,test
+C005_aug_26,SPK_C,COMMERCE,"Do you know, This item is too expensive for me please.",do you know this item is too expensive for me please,ITEM COST HIGH VERY,test
+C005_aug_27,SPK_D,COMMERCE,"Do you know, This item is too expensive for me thank you.",do you know this item is too expensive for me thank you,ITEM COST HIGH VERY,test
+C005_aug_28,SPK_E,COMMERCE,"Do you know, This item is too expensive for me as soon as possible.",do you know this item is too expensive for me as soon as possible,ITEM COST HIGH VERY,test
+C005_aug_29,SPK_F,COMMERCE,"Kindly inform me, This item is too expensive for me",kindly inform me this item is too expensive for me,ITEM COST HIGH VERY,test
+C005_aug_30,SPK_A,COMMERCE,"Kindly inform me, This item is too expensive for me right now.",kindly inform me this item is too expensive for me right now,ITEM COST HIGH VERY,test
+C005_aug_31,SPK_B,COMMERCE,"Kindly inform me, This item is too expensive for me if possible.",kindly inform me this item is too expensive for me if possible,ITEM COST HIGH VERY,test
+C005_aug_32,SPK_C,COMMERCE,"May I ask, This item is too expensive for me please.",may i ask this item is too expensive for me please,ITEM COST HIGH VERY,test
+C005_aug_33,SPK_D,COMMERCE,"May I ask, This item is too expensive for me thank you.",may i ask this item is too expensive for me thank you,ITEM COST HIGH VERY,test
+C005_aug_34,SPK_E,COMMERCE,"May I ask, This item is too expensive for me as soon as possible.",may i ask this item is too expensive for me as soon as possible,ITEM COST HIGH VERY,test
+C005_aug_35,SPK_F,COMMERCE,"Pardon me, This item is too expensive for me",pardon me this item is too expensive for me,ITEM COST HIGH VERY,test
+C005_aug_36,SPK_A,COMMERCE,"Pardon me, This item is too expensive for me right now.",pardon me this item is too expensive for me right now,ITEM COST HIGH VERY,test
+C005_aug_37,SPK_B,COMMERCE,"Pardon me, This item is too expensive for me if possible.",pardon me this item is too expensive for me if possible,ITEM COST HIGH VERY,test
+C005_aug_38,SPK_C,COMMERCE,"Quick question, This item is too expensive for me please.",quick question this item is too expensive for me please,ITEM COST HIGH VERY,test
+C005_aug_39,SPK_D,COMMERCE,"Quick question, This item is too expensive for me thank you.",quick question this item is too expensive for me thank you,ITEM COST HIGH VERY,test
+C005_aug_40,SPK_E,COMMERCE,"Quick question, This item is too expensive for me as soon as possible.",quick question this item is too expensive for me as soon as possible,ITEM COST HIGH VERY,test
+C005_aug_41,SPK_F,COMMERCE,"Hey friend, This item is too expensive for me",hey friend this item is too expensive for me,ITEM COST HIGH VERY,test
+C005_aug_42,SPK_A,COMMERCE,"Hey friend, This item is too expensive for me right now.",hey friend this item is too expensive for me right now,ITEM COST HIGH VERY,test
+C005_aug_43,SPK_B,COMMERCE,"Hey friend, This item is too expensive for me if possible.",hey friend this item is too expensive for me if possible,ITEM COST HIGH VERY,test
+C005_aug_44,SPK_C,COMMERCE,"Listen, This item is too expensive for me please.",listen this item is too expensive for me please,ITEM COST HIGH VERY,test
+C005_aug_45,SPK_D,COMMERCE,"Listen, This item is too expensive for me thank you.",listen this item is too expensive for me thank you,ITEM COST HIGH VERY,test
+C005_aug_46,SPK_E,COMMERCE,"Listen, This item is too expensive for me as soon as possible.",listen this item is too expensive for me as soon as possible,ITEM COST HIGH VERY,test
+CG06_orig,SPK_B,COGNITION,"Do not worry, everything will be fine.",do not worry everything will be fine,WORRY NO EVERYTHING GOOD,test
+CG06_aug_0,SPK_A,COGNITION,"Do not worry, everything will be fine right now.",do not worry everything will be fine right now,WORRY NO EVERYTHING GOOD,test
+CG06_aug_1,SPK_B,COGNITION,"Do not worry, everything will be fine if possible.",do not worry everything will be fine if possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_2,SPK_C,COGNITION,"Excuse me, Do not worry, everything will be fine please.",excuse me do not worry everything will be fine please,WORRY NO EVERYTHING GOOD,test
+CG06_aug_3,SPK_D,COGNITION,"Excuse me, Do not worry, everything will be fine thank you.",excuse me do not worry everything will be fine thank you,WORRY NO EVERYTHING GOOD,test
+CG06_aug_4,SPK_E,COGNITION,"Excuse me, Do not worry, everything will be fine as soon as possible.",excuse me do not worry everything will be fine as soon as possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_5,SPK_F,COGNITION,"Hello, Do not worry, everything will be fine",hello do not worry everything will be fine,WORRY NO EVERYTHING GOOD,test
+CG06_aug_6,SPK_A,COGNITION,"Hello, Do not worry, everything will be fine right now.",hello do not worry everything will be fine right now,WORRY NO EVERYTHING GOOD,test
+CG06_aug_7,SPK_B,COGNITION,"Hello, Do not worry, everything will be fine if possible.",hello do not worry everything will be fine if possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_8,SPK_C,COGNITION,"Sir, Do not worry, everything will be fine please.",sir do not worry everything will be fine please,WORRY NO EVERYTHING GOOD,test
+CG06_aug_9,SPK_D,COGNITION,"Sir, Do not worry, everything will be fine thank you.",sir do not worry everything will be fine thank you,WORRY NO EVERYTHING GOOD,test
+CG06_aug_10,SPK_E,COGNITION,"Sir, Do not worry, everything will be fine as soon as possible.",sir do not worry everything will be fine as soon as possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_11,SPK_F,COGNITION,"Madam, Do not worry, everything will be fine",madam do not worry everything will be fine,WORRY NO EVERYTHING GOOD,test
+CG06_aug_12,SPK_A,COGNITION,"Madam, Do not worry, everything will be fine right now.",madam do not worry everything will be fine right now,WORRY NO EVERYTHING GOOD,test
+CG06_aug_13,SPK_B,COGNITION,"Madam, Do not worry, everything will be fine if possible.",madam do not worry everything will be fine if possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_14,SPK_C,COGNITION,"Please tell me, Do not worry, everything will be fine please.",please tell me do not worry everything will be fine please,WORRY NO EVERYTHING GOOD,test
+CG06_aug_15,SPK_D,COGNITION,"Please tell me, Do not worry, everything will be fine thank you.",please tell me do not worry everything will be fine thank you,WORRY NO EVERYTHING GOOD,test
+CG06_aug_16,SPK_E,COGNITION,"Please tell me, Do not worry, everything will be fine as soon as possible.",please tell me do not worry everything will be fine as soon as possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_17,SPK_F,COGNITION,"Can you tell me, Do not worry, everything will be fine",can you tell me do not worry everything will be fine,WORRY NO EVERYTHING GOOD,test
+CG06_aug_18,SPK_A,COGNITION,"Can you tell me, Do not worry, everything will be fine right now.",can you tell me do not worry everything will be fine right now,WORRY NO EVERYTHING GOOD,test
+CG06_aug_19,SPK_B,COGNITION,"Can you tell me, Do not worry, everything will be fine if possible.",can you tell me do not worry everything will be fine if possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_20,SPK_C,COGNITION,"Could you tell me, Do not worry, everything will be fine please.",could you tell me do not worry everything will be fine please,WORRY NO EVERYTHING GOOD,test
+CG06_aug_21,SPK_D,COGNITION,"Could you tell me, Do not worry, everything will be fine thank you.",could you tell me do not worry everything will be fine thank you,WORRY NO EVERYTHING GOOD,test
+CG06_aug_22,SPK_E,COGNITION,"Could you tell me, Do not worry, everything will be fine as soon as possible.",could you tell me do not worry everything will be fine as soon as possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_23,SPK_F,COGNITION,"I would like to ask, Do not worry, everything will be fine",i would like to ask do not worry everything will be fine,WORRY NO EVERYTHING GOOD,test
+CG06_aug_24,SPK_A,COGNITION,"I would like to ask, Do not worry, everything will be fine right now.",i would like to ask do not worry everything will be fine right now,WORRY NO EVERYTHING GOOD,test
+CG06_aug_25,SPK_B,COGNITION,"I would like to ask, Do not worry, everything will be fine if possible.",i would like to ask do not worry everything will be fine if possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_26,SPK_C,COGNITION,"Do you know, Do not worry, everything will be fine please.",do you know do not worry everything will be fine please,WORRY NO EVERYTHING GOOD,test
+CG06_aug_27,SPK_D,COGNITION,"Do you know, Do not worry, everything will be fine thank you.",do you know do not worry everything will be fine thank you,WORRY NO EVERYTHING GOOD,test
+CG06_aug_28,SPK_E,COGNITION,"Do you know, Do not worry, everything will be fine as soon as possible.",do you know do not worry everything will be fine as soon as possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_29,SPK_F,COGNITION,"Kindly inform me, Do not worry, everything will be fine",kindly inform me do not worry everything will be fine,WORRY NO EVERYTHING GOOD,test
+CG06_aug_30,SPK_A,COGNITION,"Kindly inform me, Do not worry, everything will be fine right now.",kindly inform me do not worry everything will be fine right now,WORRY NO EVERYTHING GOOD,test
+CG06_aug_31,SPK_B,COGNITION,"Kindly inform me, Do not worry, everything will be fine if possible.",kindly inform me do not worry everything will be fine if possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_32,SPK_C,COGNITION,"May I ask, Do not worry, everything will be fine please.",may i ask do not worry everything will be fine please,WORRY NO EVERYTHING GOOD,test
+CG06_aug_33,SPK_D,COGNITION,"May I ask, Do not worry, everything will be fine thank you.",may i ask do not worry everything will be fine thank you,WORRY NO EVERYTHING GOOD,test
+CG06_aug_34,SPK_E,COGNITION,"May I ask, Do not worry, everything will be fine as soon as possible.",may i ask do not worry everything will be fine as soon as possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_35,SPK_F,COGNITION,"Pardon me, Do not worry, everything will be fine",pardon me do not worry everything will be fine,WORRY NO EVERYTHING GOOD,test
+CG06_aug_36,SPK_A,COGNITION,"Pardon me, Do not worry, everything will be fine right now.",pardon me do not worry everything will be fine right now,WORRY NO EVERYTHING GOOD,test
+CG06_aug_37,SPK_B,COGNITION,"Pardon me, Do not worry, everything will be fine if possible.",pardon me do not worry everything will be fine if possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_38,SPK_C,COGNITION,"Quick question, Do not worry, everything will be fine please.",quick question do not worry everything will be fine please,WORRY NO EVERYTHING GOOD,test
+CG06_aug_39,SPK_D,COGNITION,"Quick question, Do not worry, everything will be fine thank you.",quick question do not worry everything will be fine thank you,WORRY NO EVERYTHING GOOD,test
+CG06_aug_40,SPK_E,COGNITION,"Quick question, Do not worry, everything will be fine as soon as possible.",quick question do not worry everything will be fine as soon as possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_41,SPK_F,COGNITION,"Hey friend, Do not worry, everything will be fine",hey friend do not worry everything will be fine,WORRY NO EVERYTHING GOOD,test
+CG06_aug_42,SPK_A,COGNITION,"Hey friend, Do not worry, everything will be fine right now.",hey friend do not worry everything will be fine right now,WORRY NO EVERYTHING GOOD,test
+CG06_aug_43,SPK_B,COGNITION,"Hey friend, Do not worry, everything will be fine if possible.",hey friend do not worry everything will be fine if possible,WORRY NO EVERYTHING GOOD,test
+CG06_aug_44,SPK_C,COGNITION,"Listen, Do not worry, everything will be fine please.",listen do not worry everything will be fine please,WORRY NO EVERYTHING GOOD,test
+CG06_aug_45,SPK_D,COGNITION,"Listen, Do not worry, everything will be fine thank you.",listen do not worry everything will be fine thank you,WORRY NO EVERYTHING GOOD,test
+CG06_aug_46,SPK_E,COGNITION,"Listen, Do not worry, everything will be fine as soon as possible.",listen do not worry everything will be fine as soon as possible,WORRY NO EVERYTHING GOOD,test

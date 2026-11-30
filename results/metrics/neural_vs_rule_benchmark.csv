@@ -1,0 +1,5 @@
+Dataset Split,System,Exact Match (%),Token F1,Token Precision,Token Recall,Samples
+Held-Out Test (test.csv),PyTorch Neural Seq2Seq,0.00%,0.3217,0.3102,0.3409,480
+Held-Out Test (test.csv),Rule-Based ISL Grammar,10.00%,0.5638,0.4583,0.7806,480
+Out-of-Domain Unseen Test (unseen_test.csv),PyTorch Neural Seq2Seq,0.00%,0.179,0.1825,0.1958,20
+Out-of-Domain Unseen Test (unseen_test.csv),Rule-Based ISL Grammar,0.00%,0.5218,0.456,0.6383,20

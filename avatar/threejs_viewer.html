@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISL 3D Rigged Humanoid Sign Player</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; user-select: none; }
+    body {
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 30%, #1e293b 0%, #080c14 100%);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #f8fafc;
+      width: 100vw;
+      height: 100vh;
+      border: 2px solid #334155;
+      border-radius: 12px;
+      box-sizing: border-box;
+    }
+    #canvas-container { width: 100%; height: 100%; position: absolute; top: 0; left: 0; border-radius: 10px; overflow: hidden; }
+    
+    /* Top Navigation & Status Bar */
+    #top-bar {
+      position: absolute; top: 10px; left: 14px; right: 14px;
+      display: flex; justify-content: space-between; align-items: center;
+      pointer-events: none; z-index: 10;
+    }
+    .hud-left { display: flex; align-items: center; gap: 8px; pointer-events: auto; }
+    .hud-tag {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #334155;
+      color: #38bdf8;
+      padding: 5px 12px;
+      border-radius: 16px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      backdrop-filter: blur(8px);
+    }
+    .camera-reset-btn {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #334155;
+      color: #cbd5e1;
+      padding: 5px 12px;
+      border-radius: 16px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      pointer-events: auto;
+      transition: all 0.15s ease;
+      backdrop-filter: blur(8px);
+    }
+    .camera-reset-btn:hover {
+      background: #1e293b;
+      color: #38bdf8;
+      border-color: #38bdf8;
+    }
+    .view-preset-btn {
+      background: rgba(30, 41, 59, 0.9);
+      border: 1px solid #3b82f6;
+      color: #38bdf8;
+      padding: 5px 12px;
+      border-radius: 16px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      pointer-events: auto;
+      transition: all 0.15s ease;
+      backdrop-filter: blur(8px);
+    }
+    .view-preset-btn:hover {
+      background: #2563eb;
+      color: #ffffff;
+      border-color: #60a5fa;
+    }
+    .orbit-hint {
+      font-size: 11px;
+      color: #64748b;
+      margin-left: 6px;
+    }
+
+    /* Sequence Ribbon */
+    #sequence-bar {
+      position: absolute; top: 46px; left: 14px; right: 14px;
+      display: flex; gap: 6px; overflow-x: auto; padding: 4px 0;
+      z-index: 10; scrollbar-width: none; pointer-events: auto;
+    }
+    #sequence-bar::-webkit-scrollbar { display: none; }
+    .seq-token {
+      background: rgba(15, 23, 42, 0.9);
+      color: #94a3b8;
+      border: 1px solid #334155;
+      padding: 5px 12px;
+      border-radius: 14px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    }
+    .seq-token:hover {
+      background: #1e293b;
+      border-color: #38bdf8;
+      color: #f8fafc;
+    }
+    .seq-token.active {
+      background: #2563eb;
+      color: #ffffff;
+      border-color: #60a5fa;
+      box-shadow: 0 0 14px rgba(37, 99, 235, 0.7);
+      transform: scale(1.04);
+    }
+
+    /* Bottom HUD & Controls */
+    #bottom-controls {
+      position: absolute; bottom: 8px; left: 10px; right: 10px;
+      display: flex; flex-direction: column; align-items: center; gap: 5px;
+      z-index: 10; pointer-events: none;
+    }
+    #info-card {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 4px 14px;
+      text-align: center;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+      max-width: 88%;
+      pointer-events: auto;
+    }
+    .info-header {
+      display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 2px;
+    }
+    #info-sign-name {
+      font-size: 13px; font-weight: 800; color: #f8fafc; letter-spacing: 0.5px;
+    }
+    .val-badge {
+      font-size: 9.5px; font-weight: 700; padding: 1px 6px; border-radius: 8px;
+    }
+    .val-badge.validated {
+      background: rgba(16, 185, 129, 0.15); color: #34d399; border: 1px solid #059669;
+    }
+    .val-badge.pending {
+      background: rgba(245, 158, 11, 0.15); color: #fbbf24; border: 1px solid #d97706;
+    }
+    #info-sign-desc { color: #94a3b8; font-size: 10px; line-height: 1.3; }
+
+    /* Timeline Scrubber */
+    #scrubber-container {
+      width: 320px; max-width: 92%;
+      display: flex; align-items: center; gap: 10px;
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid #334155;
+      padding: 4px 12px;
+      border-radius: 14px;
+      pointer-events: auto;
+    }
+    #progress-track {
+      flex: 1; height: 6px; background: #334155; border-radius: 3px; position: relative; cursor: pointer;
+    }
+    #progress-fill {
+      width: 0%; height: 100%; background: #2563eb; border-radius: 3px; transition: width 0.05s linear;
+    }
+    #time-display {
+      font-size: 10.5px; color: #94a3b8; font-weight: 600; min-width: 65px; text-align: right;
+    }
+
+    .player-buttons {
+      display: flex; align-items: center; gap: 8px;
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid #334155;
+      padding: 4px 14px;
+      border-radius: 28px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 4px 18px rgba(0,0,0,0.4);
+      pointer-events: auto;
+    }
+    .ctrl-btn {
+      background: #1e293b; border: 1px solid #334155; color: #cbd5e1;
+      width: 32px; height: 32px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; font-size: 12px; transition: all 0.15s ease;
+    }
+    .ctrl-btn:hover { background: #334155; color: #fff; border-color: #38bdf8; transform: scale(1.06); }
+    .ctrl-btn.play-btn {
+      background: #2563eb;
+      width: 38px; height: 38px; font-size: 14px; color: white; border: none;
+      box-shadow: 0 2px 10px rgba(37, 99, 235, 0.5);
+    }
+    .ctrl-btn.play-btn:hover {
+      background: #1d4ed8; transform: scale(1.08);
+    }
+    .speed-select {
+      background: #0f172a; border: 1px solid #334155; color: #94a3b8;
+      padding: 4px 8px; border-radius: 10px; font-size: 10.5px; font-weight: 600;
+      outline: none; cursor: pointer;
+    }
+
+    #loading-overlay {
+      position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(2, 6, 23, 0.9);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      z-index: 20; backdrop-filter: blur(6px);
+    }
+    .spinner {
+      width: 40px; height: 40px; border: 3px solid rgba(56, 189, 248, 0.2);
+      border-top-color: #38bdf8; border-radius: 50%; animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+</head>
+<body>
+  <div id="loading-overlay">
+    <div class="spinner"></div>
+    <div style="margin-top: 12px; font-size: 12.5px; color: #38bdf8; font-weight: 600;">Loading Rigged Humanoid Avatar...</div>
+  </div>
+
+  <div id="canvas-container"></div>
+
+  <div id="top-bar">
+    <div class="hud-left">
+      <div class="hud-tag">👤 Rigged Humanoid (3D)</div>
+      <button class="view-preset-btn" id="camera-hands-btn" title="Zoom in on Hands & Signing Space">🔍 Close-Up Hands</button>
+      <button class="camera-reset-btn" id="camera-reset-btn" title="Reset View">🎥 Reset View</button>
+      <span class="orbit-hint">Drag to rotate • Scroll to zoom</span>
+    </div>
+  </div>
+
+  <div id="sequence-bar"></div>
+
+  <div id="bottom-controls">
+    <div id="info-card">
+      <div class="info-header">
+        <span id="info-sign-name">READY</span>
+        <span class="val-badge validated" id="info-val-badge">Validated ISL Sign</span>
+      </div>
+      <div id="info-sign-desc">Click Play to begin Indian Sign Language translation animation</div>
+    </div>
+
+    <div id="scrubber-container">
+      <div id="progress-track">
+        <div id="progress-fill"></div>
+      </div>
+      <div id="time-display">00:00 / 00:00</div>
+    </div>
+
+    <div class="player-buttons">
+      <button class="ctrl-btn" id="restart-btn" title="Restart Sequence">↺</button>
+      <button class="ctrl-btn" id="prev-btn" title="Previous Sign">⏮</button>
+      <button class="ctrl-btn play-btn" id="play-btn" title="Play / Pause">▶</button>
+      <button class="ctrl-btn" id="next-btn" title="Next Sign">⏭</button>
+      <select class="speed-select" id="speed-select" title="Playback Speed">
+        <option value="0.5">0.5x</option>
+        <option value="0.75">0.75x</option>
+        <option value="1.0" selected>1.0x</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+      </select>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       INJECTED DATA FROM STREAMLIT COMPONENT
+       ========================================================================= */
+    /* INJECT_DATA_START */
+    let signSequence = ["WHERE", "LIBRARY"];
+    let signsTimeline = [
+      { step: 1, gloss: "WHERE", category: "QUESTION", description: "Open palms face upward, pivoting side to side inquiringly." },
+      { step: 2, gloss: "LIBRARY", category: "LOCATION", description: "Both flat hands open outwards like opening a book." }
+    ];
+    let gesturesRegistry = {};
+    let glbModelBase64 = "";
+    /* INJECT_DATA_END */
+
+    let scene, camera, renderer, controls;
+    let clock = new THREE.Clock();
+
+    // Avatars
+    let riggedModelGroup = new THREE.Group();
+    let fallbackAvatarGroup = new THREE.Group();
+    let currentAvatarMode = "RIGGED";
+
+    // Skeletal rig storage
+    const bones = {};
+    const initialBoneQuats = {};
+    const initialBoneEulers = {};
+
+    // Animation state
+    let activeSignIndex = 0;
+    let isPlaying = true;
+    let animSpeed = 1.0;
+    let signTimer = 0.0;
+    let totalElapsed = 0.0;
+    let currentSignDuration = 1.3;
+
+    // Handshape presets (curl values around the natural flex axis)
+    const HANDSHAPES = {
+      flat_hand: { thumb: 0.1, index: 0.0, middle: 0.0, ring: 0.0, pinky: 0.0 },
+      open: { thumb: 0.05, index: 0.0, middle: 0.0, ring: 0.0, pinky: 0.0 },
+      relaxed: { thumb: 0.25, index: 0.25, middle: 0.3, ring: 0.35, pinky: 0.35 },
+      fist: { thumb: 0.85, index: 1.25, middle: 1.3, ring: 1.3, pinky: 1.3 },
+      index_point: { thumb: 0.85, index: 0.0, middle: 1.3, ring: 1.3, pinky: 1.3 },
+      thumbs_up: { thumb: -0.25, index: 1.3, middle: 1.3, ring: 1.3, pinky: 1.3 },
+      peace: { thumb: 0.85, index: 0.0, middle: 0.0, ring: 1.3, pinky: 1.3 },
+      cup: { thumb: 0.3, index: 0.4, middle: 0.45, ring: 0.5, pinky: 0.5 }
+    };
+
+    function init() {
+      const container = document.getElementById("canvas-container");
+      scene = new THREE.Scene();
+
+      // Camera positioned at natural human perspective: full upper body, chest, hands, head with headroom
+      camera = new THREE.PerspectiveCamera(38, window.innerWidth / window.innerHeight, 0.1, 100);
+      camera.position.set(0, 1.35, 2.45); // Generous initial framing: no zooming out needed
+
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.62; // High exposure for crystal clear, vibrant character visibility
+      container.appendChild(renderer.domElement);
+
+      controls = new THREE.OrbitControls(camera, renderer.domElement);
+      controls.target.set(0, 1.25, 0.0); // Centered directly on upper chest and hand signing zone
+      controls.enableDamping = true;
+      controls.dampingFactor = 0.05;
+      controls.maxPolarAngle = Math.PI / 2 + 0.05;
+      controls.minDistance = 0.8;
+      controls.maxDistance = 4.5;
+
+      // Studio Lighting - High Brightness 4-Point Setup
+      const hemiLight = new THREE.HemisphereLight(0xffffff, 0x1e293b, 1.35);
+      scene.add(hemiLight);
+
+      // Key Light: Crisp warm front-top illumination
+      const keyLight = new THREE.DirectionalLight(0xffffff, 2.2);
+      keyLight.position.set(1.8, 3.5, 3.5);
+      keyLight.castShadow = true;
+      keyLight.shadow.mapSize.width = 1024;
+      keyLight.shadow.mapSize.height = 1024;
+      scene.add(keyLight);
+
+      // Fill Light: Soft blue-white fill
+      const fillLight = new THREE.DirectionalLight(0xbae6fd, 1.3);
+      fillLight.position.set(-2.5, 2.5, 2.5);
+      scene.add(fillLight);
+
+      // Dedicated Hand & Torso Spotlight from front-center directly illuminating signing hands
+      const frontHandLight = new THREE.DirectionalLight(0xffedd5, 1.65);
+      frontHandLight.position.set(0, 1.35, 2.0);
+      scene.add(frontHandLight);
+
+      // Rim Light: Separates avatar silhouette from dark background
+      const rimLight = new THREE.DirectionalLight(0x38bdf8, 1.15);
+      rimLight.position.set(0, 3.2, -2.5);
+      scene.add(rimLight);
+
+      // Floor Shadow Plane
+      const floorGeo = new THREE.PlaneGeometry(12, 12);
+      const floorMat = new THREE.ShadowMaterial({ opacity: 0.35 });
+      const floor = new THREE.Mesh(floorGeo, floorMat);
+      floor.rotation.x = -Math.PI / 2;
+      floor.position.y = 0;
+      floor.receiveShadow = true;
+      scene.add(floor);
+
+      // Pedestal Base Ring
+      const ringGeo = new THREE.RingGeometry(0.58, 0.64, 48);
+      const ringMat = new THREE.MeshBasicMaterial({ color: 0x2563eb, opacity: 0.35, transparent: true, side: THREE.DoubleSide });
+      const ring = new THREE.Mesh(ringGeo, ringMat);
+      ring.rotation.x = -Math.PI / 2;
+      ring.position.y = 0.005;
+      scene.add(ring);
+
+      scene.add(riggedModelGroup);
+      scene.add(fallbackAvatarGroup);
+      fallbackAvatarGroup.visible = false;
+
+      buildFallbackProceduralAvatar();
+
+      // Load Rigged Humanoid Model
+      loadRiggedHumanoidModel();
+
+      // Setup UI Events
+      setupUI();
+      renderSequenceBar();
+      updateActiveSignInfo();
+
+      // Robust Resizing
+      window.addEventListener("resize", onWindowResize);
+      if (window.ResizeObserver) {
+        new ResizeObserver(onWindowResize).observe(container);
+      }
+
+      animate();
+    }
+
+    /* =========================================================================
+       RIGGED HUMANOID MODEL LOADER
+       ========================================================================= */
+    function loadRiggedHumanoidModel() {
+      const overlay = document.getElementById("loading-overlay");
+      if (!glbModelBase64) {
+        switchToFallback();
+        if (overlay) overlay.style.display = "none";
+        return;
+      }
+
+      try {
+        const binaryString = atob(glbModelBase64);
+        const len = binaryString.length;
+        const bytes = new Uint8Array(len);
+        for (let i = 0; i < len; i++) {
+          bytes[i] = binaryString.charCodeAt(i);
+        }
+
+        const loader = new THREE.GLTFLoader();
+        loader.parse(bytes.buffer, '', function(gltf) {
+          const model = gltf.scene;
+          model.scale.set(1.0, 1.0, 1.0); // Natural 1.0 human scale
+          model.position.set(0, 0, 0);
+
+          model.traverse(function(child) {
+            if (child.isMesh || child.isSkinnedMesh) {
+              child.castShadow = true;
+              child.receiveShadow = true;
+              child.frustumCulled = false; // Essential: Disables incorrect frustum culling from 0.01 Armature scale
+              if (child.material) {
+                child.material.roughness = 0.35;
+                child.material.metalness = 0.05;
+                // High contrast warm skin tone with subtle emissive radiance
+                if (child.name === "Beta_Surface" || child.name === "Ch03" || (child.material.name && child.material.name.includes("HighLimbs"))) {
+                  child.material.color = new THREE.Color(0xfde2d0); // Radiant warm skin tone for face and hands
+                  child.material.emissive = new THREE.Color(0x35231c); // Warm emissive boost prevents hands from darkening
+                } else if (child.name === "Beta_Joints" || (child.material.name && child.material.name.includes("Joints"))) {
+                  child.material.color = new THREE.Color(0x1e293b); // Dark slate contrast clothing
+                }
+              }
+            }
+            if (child.isBone) {
+              const clean = child.name.replace(/^mixamorig:?/, '');
+              bones[clean] = child;
+              bones[child.name] = child;
+              initialBoneQuats[clean] = child.quaternion.clone();
+              initialBoneEulers[clean] = child.rotation.clone();
+
+              // Enlarge hands by 30% so fingers, palms, and handshapes are clearly visible
+              if (clean === "RightHand" || clean === "LeftHand") {
+                child.scale.set(1.30, 1.30, 1.30);
+              }
+            }
+          });
+
+          riggedModelGroup.add(model);
+          applyRestPose();
+          fitCameraToCharacter();
+
+          if (overlay) overlay.style.display = "none";
+        }, function(err) {
+          console.error("GLTF Parse Error:", err);
+          switchToFallback();
+          if (overlay) overlay.style.display = "none";
+        });
+      } catch (err) {
+        console.error("Failed to decode GLB model base64:", err);
+        switchToFallback();
+        if (overlay) overlay.style.display = "none";
+      }
+    }
+
+    function applyRestPose() {
+      // Natural anatomical forward rest pose: arms down along torso, forearms bent forward toward viewer
+      setBoneRot("RightArm", [0.15, 0.0, 1.30]);
+      setBoneRot("RightForeArm", [0.0, 0.35, 0.0]); // Bent forward into signing space
+      setBoneRot("RightHand", [0.0, 0.0, 0.0]);
+
+      setBoneRot("LeftArm", [0.15, 0.0, -1.30]);
+      setBoneRot("LeftForeArm", [0.0, -0.35, 0.0]); // Bent forward into signing space
+      setBoneRot("LeftHand", [0.0, 0.0, 0.0]);
+
+      setBoneRot("Head", [0.0, 0.0, 0.0]);
+      setBoneRot("Spine", [0.0, 0.0, 0.0]);
+
+      applyFingerPose("right", "relaxed", 1.0);
+      applyFingerPose("left", "relaxed", 1.0);
+    }
+
+    function setBoneRot(name, eulerRad) {
+      const b = bones[name];
+      if (b && eulerRad) {
+        b.rotation.set(eulerRad[0], eulerRad[1], eulerRad[2]);
+      }
+    }
+
+    function lerpBoneRot(name, targetEulerRad, alpha) {
+      const b = bones[name];
+      if (b && targetEulerRad) {
+        b.rotation.x += (targetEulerRad[0] - b.rotation.x) * alpha;
+        b.rotation.y += (targetEulerRad[1] - b.rotation.y) * alpha;
+        b.rotation.z += (targetEulerRad[2] - b.rotation.z) * alpha;
+      }
+    }
+
+    /* Fixed anatomical finger curl with handedness mirroring */
+    function applyFingerPose(side, shapeName, alpha) {
+      const preset = HANDSHAPES[shapeName] || HANDSHAPES.relaxed;
+      const prefix = side === "right" ? "RightHand" : "LeftHand";
+      const signMultiplier = side === "right" ? 1.0 : -1.0;
+
+      const fingers = ["Index", "Middle", "Ring", "Pinky"];
+      fingers.forEach(f => {
+        const curl = preset[f.toLowerCase()] || 0.2;
+        for (let j = 1; j <= 3; j++) {
+          const boneName = `${prefix}${f}${j}`;
+          const b = bones[boneName];
+          if (b) {
+            // Natural flexion into palm around local Z axis
+            const targetZ = curl * signMultiplier;
+            b.rotation.z += (targetZ - b.rotation.z) * alpha;
+            // Neutralize unwanted sideways twist
+            b.rotation.x += (0.0 - b.rotation.x) * alpha;
+            b.rotation.y += (0.0 - b.rotation.y) * alpha;
+          }
+        }
+      });
+
+      // Thumb flexion & opposition
+      const thumbCurl = preset.thumb || 0.2;
+      for (let j = 1; j <= 3; j++) {
+        const b = bones[`${prefix}Thumb${j}`];
+        if (b) {
+          const targetZ = thumbCurl * signMultiplier * 0.8;
+          const targetY = (side === "right" ? -thumbCurl * 0.4 : thumbCurl * 0.4);
+          b.rotation.z += (targetZ - b.rotation.z) * alpha;
+          b.rotation.y += (targetY - b.rotation.y) * alpha;
+        }
+      }
+    }
+
+    /* Fallback procedural avatar */
+    function buildFallbackProceduralAvatar() {
+      const mat = new THREE.MeshStandardMaterial({ color: 0x38bdf8, roughness: 0.5 });
+      const torso = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.16, 0.6, 16), mat);
+      torso.position.y = 1.0;
+      fallbackAvatarGroup.add(torso);
+
+      const head = new THREE.Mesh(new THREE.SphereGeometry(0.14, 16, 16), mat);
+      head.position.y = 1.45;
+      fallbackAvatarGroup.add(head);
+    }
+
+    function switchToFallback() {
+      currentAvatarMode = "PROCEDURAL";
+      riggedModelGroup.visible = false;
+      fallbackAvatarGroup.visible = true;
+    }
+
+    /* Motion resolver */
+    function getMotionData(gloss) {
+      if (gesturesRegistry && gesturesRegistry[gloss]) {
+        return gesturesRegistry[gloss];
+      }
+      return {
+        sign_id: gloss,
+        category: "GENERAL",
+        is_validated: false,
+        duration_ms: 1200,
+        description: `Sign '${gloss}' representation. Motion sequence pending validation.`,
+        keyframes: (gesturesRegistry && gesturesRegistry["DEFAULT"]) ? gesturesRegistry["DEFAULT"].keyframes : [
+          { t: 0.0, bones: { RightArm: [0.2, -0.1, 1.2], LeftArm: [0.2, 0.1, -1.2] }, fingers: { right: "relaxed", left: "relaxed" } },
+          { t: 1.0, bones: { RightArm: [0.2, -0.1, 1.2], LeftArm: [0.2, 0.1, -1.2] }, fingers: { right: "relaxed", left: "relaxed" } }
+        ]
+      };
+    }
+
+    function updateAnimation(delta) {
+      if (!isPlaying || signSequence.length === 0) return;
+
+      const effectiveDelta = delta * animSpeed;
+      signTimer += effectiveDelta;
+      totalElapsed += effectiveDelta;
+
+      const currentGloss = signSequence[activeSignIndex];
+      const motion = getMotionData(currentGloss);
+      const signDuration = (motion.duration_ms || 1300) / 1000.0;
+      currentSignDuration = signDuration;
+
+      const u = Math.min(signTimer / signDuration, 1.0);
+
+      // Keyframe interpolation
+      const keyframes = motion.keyframes || [];
+      if (keyframes.length >= 2) {
+        let k1 = keyframes[0];
+        let k2 = keyframes[1];
+
+        for (let i = 0; i < keyframes.length - 1; i++) {
+          if (u >= keyframes[i].t && u <= keyframes[i + 1].t) {
+            k1 = keyframes[i];
+            k2 = keyframes[i + 1];
+            break;
+          }
+        }
+
+        const range = Math.max(k2.t - k1.t, 0.001);
+        let s = (u - k1.t) / range;
+        s = Math.max(0, Math.min(1, s));
+        const smooth_s = s * s * (3.0 - 2.0 * s); // Smoothstep easing
+        const blendAlpha = Math.min(1.0, delta * 12.0 * animSpeed);
+
+        const REST_ROTATIONS = {
+          "RightArm": [0.15, 0.0, 1.30],
+          "RightForeArm": [0.0, 0.35, 0.0],
+          "RightHand": [0.0, 0.0, 0.0],
+          "LeftArm": [0.15, 0.0, -1.30],
+          "LeftForeArm": [0.0, -0.35, 0.0],
+          "LeftHand": [0.0, 0.0, 0.0],
+          "Head": [0.0, 0.0, 0.0],
+          "Spine": [0.0, 0.0, 0.0]
+        };
+
+        const activeBones = new Set([
+          ...Object.keys(REST_ROTATIONS),
+          ...Object.keys(k1.bones || {}),
+          ...Object.keys(k2.bones || {})
+        ]);
+        activeBones.forEach(bName => {
+          const defaultRot = REST_ROTATIONS[bName] || [0, 0, 0];
+          const rot1 = (k1.bones && k1.bones[bName]) || defaultRot;
+          const rot2 = (k2.bones && k2.bones[bName]) || rot1;
+          const targetRot = [
+            rot1[0] + (rot2[0] - rot1[0]) * smooth_s,
+            rot1[1] + (rot2[1] - rot1[1]) * smooth_s,
+            rot1[2] + (rot2[2] - rot1[2]) * smooth_s
+          ];
+          lerpBoneRot(bName, targetRot, blendAlpha);
+        });
+
+        // Finger blending
+        const rFingerShape = (k2.fingers && k2.fingers.right) || (k1.fingers && k1.fingers.right) || "relaxed";
+        const lFingerShape = (k2.fingers && k2.fingers.left) || (k1.fingers && k1.fingers.left) || "relaxed";
+        applyFingerPose("right", rFingerShape, blendAlpha);
+        applyFingerPose("left", lFingerShape, blendAlpha);
+      }
+
+      updateScrubberUI(u);
+
+      // Step advancement
+      if (signTimer >= signDuration) {
+        signTimer = 0.0;
+        activeSignIndex++;
+        if (activeSignIndex >= signSequence.length) {
+          activeSignIndex = 0;
+          totalElapsed = 0.0;
+        }
+        updateActiveSignInfo();
+        highlightActiveToken();
+      }
+    }
+
+    function setupUI() {
+      const playBtn = document.getElementById("play-btn");
+      playBtn.addEventListener("click", () => {
+        isPlaying = !isPlaying;
+        playBtn.textContent = isPlaying ? "⏸" : "▶";
+      });
+
+      document.getElementById("restart-btn").addEventListener("click", () => {
+        activeSignIndex = 0;
+        signTimer = 0.0;
+        totalElapsed = 0.0;
+        updateActiveSignInfo();
+        highlightActiveToken();
+      });
+
+      document.getElementById("prev-btn").addEventListener("click", () => {
+        activeSignIndex = Math.max(0, activeSignIndex - 1);
+        signTimer = 0.0;
+        updateActiveSignInfo();
+        highlightActiveToken();
+      });
+
+      document.getElementById("next-btn").addEventListener("click", () => {
+        activeSignIndex = Math.min(signSequence.length - 1, activeSignIndex + 1);
+        signTimer = 0.0;
+        updateActiveSignInfo();
+        highlightActiveToken();
+      });
+
+      document.getElementById("speed-select").addEventListener("change", (e) => {
+        animSpeed = parseFloat(e.target.value);
+      });
+
+      document.getElementById("camera-reset-btn").addEventListener("click", () => {
+        fitCameraToCharacter();
+      });
+
+      document.getElementById("camera-hands-btn").addEventListener("click", () => {
+        // Zoomed in focus directly on chest & signing hands
+        camera.position.set(0, 1.25, 1.45);
+        controls.target.set(0, 1.20, 0.0);
+        controls.update();
+      });
+
+      // Scrubbing
+      const track = document.getElementById("progress-track");
+      track.addEventListener("click", (e) => {
+        const rect = track.getBoundingClientRect();
+        const clickRatio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+        const targetTotalIndex = Math.floor(clickRatio * signSequence.length);
+        activeSignIndex = Math.min(signSequence.length - 1, targetTotalIndex);
+        signTimer = (clickRatio * signSequence.length - activeSignIndex) * currentSignDuration;
+        updateActiveSignInfo();
+        highlightActiveToken();
+      });
+    }
+
+    function renderSequenceBar() {
+      const bar = document.getElementById("sequence-bar");
+      bar.innerHTML = "";
+      signSequence.forEach((gloss, idx) => {
+        const token = document.createElement("div");
+        token.className = "seq-token" + (idx === activeSignIndex ? " active" : "");
+        token.id = `token-${idx}`;
+        token.textContent = `${idx + 1}. ${gloss}`;
+        token.addEventListener("click", () => {
+          activeSignIndex = idx;
+          signTimer = 0.0;
+          updateActiveSignInfo();
+          highlightActiveToken();
+        });
+        bar.appendChild(token);
+      });
+    }
+
+    function highlightActiveToken() {
+      document.querySelectorAll(".seq-token").forEach((el, idx) => {
+        if (idx === activeSignIndex) {
+          el.classList.add("active");
+          el.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+        } else {
+          el.classList.remove("active");
+        }
+      });
+    }
+
+    function updateActiveSignInfo() {
+      if (signSequence.length === 0) return;
+      const currentGloss = signSequence[activeSignIndex];
+      const motion = getMotionData(currentGloss);
+
+      const nameEl = document.getElementById("info-sign-name");
+      const badgeEl = document.getElementById("info-val-badge");
+      const descEl = document.getElementById("info-sign-desc");
+
+      nameEl.textContent = `SIGN [${activeSignIndex + 1}/${signSequence.length}]: ${currentGloss}`;
+
+      if (motion.is_validated) {
+        badgeEl.className = "val-badge validated";
+        badgeEl.textContent = "✅ Validated ISL Sign";
+      } else {
+        badgeEl.className = "val-badge pending";
+        badgeEl.textContent = "ℹ️ Procedural Keyframe";
+      }
+
+      let desc = motion.description;
+      if (signsTimeline && signsTimeline[activeSignIndex] && signsTimeline[activeSignIndex].description) {
+        desc = signsTimeline[activeSignIndex].description;
+      }
+      descEl.textContent = desc || "Indian Sign Language kinematic representation.";
+    }
+
+    function updateScrubberUI(u) {
+      if (signSequence.length === 0) return;
+      const totalRatio = (activeSignIndex + u) / signSequence.length;
+      document.getElementById("progress-fill").style.width = `${totalRatio * 100}%`;
+
+      const curSec = (totalElapsed).toFixed(1);
+      const estTotal = (signSequence.length * currentSignDuration).toFixed(1);
+      document.getElementById("time-display").textContent = `${curSec}s / ${estTotal}s`;
+    }
+
+    function fitCameraToCharacter() {
+      if (!camera || !controls) return;
+      const container = document.getElementById("canvas-container");
+      const width = container ? (container.clientWidth || window.innerWidth) : window.innerWidth;
+      const height = container ? (container.clientHeight || window.innerHeight) : window.innerHeight;
+      const aspect = (width > 0 && height > 0) ? (width / height) : (16 / 9);
+
+      camera.aspect = aspect;
+      camera.updateProjectionMatrix();
+
+      // Ensure full upper body from head (~1.82m) down past waist is in frame with headroom
+      const visibleHeight = 1.70;
+      const halfFovRad = THREE.MathUtils.degToRad(camera.fov / 2);
+      let dist = (visibleHeight / 2) / Math.tan(halfFovRad);
+
+      // If aspect is narrow, ensure arm signing span (~1.35m) fits comfortably
+      const distForWidth = (1.35 / 2) / (Math.tan(halfFovRad) * aspect);
+      dist = Math.max(dist, distForWidth, 2.35);
+
+      camera.position.set(0, 1.35, dist);
+      controls.target.set(0, 1.25, 0.0);
+      controls.update();
+    }
+
+    function onWindowResize() {
+      const container = document.getElementById("canvas-container");
+      if (!container || !renderer || !camera) return;
+      const width = container.clientWidth || window.innerWidth;
+      const height = container.clientHeight || window.innerHeight;
+      camera.aspect = width / height;
+      camera.updateProjectionMatrix();
+      renderer.setSize(width, height);
+      fitCameraToCharacter();
+    }
+
+    function animate() {
+      requestAnimationFrame(animate);
+      const delta = clock.getDelta();
+      controls.update();
+      updateAnimation(delta);
+      renderer.render(scene, camera);
+    }
+
+    window.onload = init;
+  </script>
+</body>
+</html>

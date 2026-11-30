@@ -1,0 +1,18 @@
+sample_id,seed_id,speaker_id,category,english_text,cleaned_text,gloss_sequence,is_root,split
+A008_orig,A008,SPK_D,ASSISTANCE,Please speak slowly and clearly.,please speak slowly and clearly,SLOW SPEAK PLEASE,True,test
+A004_orig,A004,SPK_D,ASSISTANCE,Can you explain this again?,can you explain this again,AGAIN EXPLAIN PLEASE,True,test
+CG04_orig,CG04,SPK_D,COGNITION,I think this solution is correct.,i think this solution is correct,SOLUTION RIGHT ME THINK,True,test
+C003_orig,C003,SPK_D,COMMERCE,Can I pay using online mobile banking?,can i pay using online mobile banking,ONLINE MONEY PAY CAN,True,test
+CR06_orig,CR06,SPK_B,COURTESY,Please take your seat.,please take your seat,SEAT SIT PLEASE,True,test
+D005_orig,D005,SPK_A,DAILY_LIFE,"No, I do not want that.",no i do not want that,NO ME WANT NO,True,test
+D010_orig,D010,SPK_B,DAILY_LIFE,Today the weather is very pleasant.,today the weather is very pleasant,TODAY WEATHER GOOD VERY,True,test
+ED07_orig,ED07,SPK_C,EDUCATION,I submitted my homework to the professor.,i submitted my homework to the professor,HOMEWORK PROFESSOR SUBMIT FINISH,True,test
+ED02_orig,ED02,SPK_B,EDUCATION,The student is learning Indian Sign Language.,the student is learning indian sign language,STUDENT SIGN LEARN,True,test
+E003_orig,E003,SPK_A,EMERGENCY,Take him to the hospital urgently.,take him to the hospital urgently,HOSPITAL GO EMERGENCY,True,test
+E005_orig,E005,SPK_C,EMERGENCY,There is a fire in the building.,there is a fire in the building,BUILDING FIRE EMERGENCY,True,test
+G001_orig,G001,SPK_A,GREETING,"Hello, good morning.",hello good morning,HELLO GOOD MORNING,True,test
+G005_orig,G005,SPK_A,GREETING,Welcome to our university.,welcome to our university,COLLEGE WELCOME,True,test
+L001_orig,L001,SPK_A,LOCATION,Where is the library?,where is the library,LIBRARY WHERE,True,test
+L008_orig,L008,SPK_D,LOCATION,Is the police station near here?,is the police station near here,POLICE_STATION NEAR WHERE,True,test
+T007_orig,T007,SPK_C,TIME,The meeting is scheduled for Monday afternoon.,the meeting is scheduled for monday afternoon,MONDAY AFTERNOON MEETING TIME,True,test
+T008_orig,T008,SPK_D,TIME,How long will this presentation take?,how long will this presentation take,PRESENTATION TIME HOW_MUCH,True,test

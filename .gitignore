@@ -1,0 +1,32 @@
+# Python & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+env/
+venv/
+
+# Build & Eggs
+*.egg-info/
+dist/
+build/
+
+# Temporary / Scratch files
+scratch/
+scratch_test.html
+scratch_snap.png
+scratch_inspect.py
+"Where is the library"
+*.tmp
+
+# Large binary / model weights
+*.pt
+*.bin
+*.onnx
+*.zip
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini

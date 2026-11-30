@@ -1,0 +1,222 @@
+sample_id,seed_id,speaker_id,category,english_text,cleaned_text,gloss_sequence,is_root,split
+A008_orig,A008,SPK_D,ASSISTANCE,Please speak slowly and clearly.,please speak slowly and clearly,SLOW SPEAK PLEASE,True,test
+A008_aug_0,A008,SPK_A,ASSISTANCE,Please speak slowly and clearly right now.,please speak slowly and clearly right now,SLOW SPEAK PLEASE,False,test
+A008_aug_1,A008,SPK_B,ASSISTANCE,"Excuse me, Please speak slowly and clearly thank you.",excuse me please speak slowly and clearly thank you,SLOW SPEAK PLEASE,False,test
+A008_aug_2,A008,SPK_C,ASSISTANCE,"Hello, Please speak slowly and clearly please.",hello please speak slowly and clearly please,SLOW SPEAK PLEASE,False,test
+A008_aug_3,A008,SPK_D,ASSISTANCE,"Hello, Please speak slowly and clearly as soon as possible.",hello please speak slowly and clearly as soon as possible,SLOW SPEAK PLEASE,False,test
+A008_aug_4,A008,SPK_A,ASSISTANCE,"Please tell me, Please speak slowly and clearly",please tell me please speak slowly and clearly,SLOW SPEAK PLEASE,False,test
+A008_aug_5,A008,SPK_B,ASSISTANCE,"Please tell me, Please speak slowly and clearly right now.",please tell me please speak slowly and clearly right now,SLOW SPEAK PLEASE,False,test
+A008_aug_6,A008,SPK_C,ASSISTANCE,"Can you tell me, Please speak slowly and clearly thank you.",can you tell me please speak slowly and clearly thank you,SLOW SPEAK PLEASE,False,test
+A008_aug_7,A008,SPK_D,ASSISTANCE,"Could you tell me, Please speak slowly and clearly please.",could you tell me please speak slowly and clearly please,SLOW SPEAK PLEASE,False,test
+A008_aug_8,A008,SPK_A,ASSISTANCE,"Could you tell me, Please speak slowly and clearly as soon as possible.",could you tell me please speak slowly and clearly as soon as possible,SLOW SPEAK PLEASE,False,test
+A008_aug_9,A008,SPK_B,ASSISTANCE,"I want to ask, Please speak slowly and clearly",i want to ask please speak slowly and clearly,SLOW SPEAK PLEASE,False,test
+A008_aug_10,A008,SPK_C,ASSISTANCE,"I want to ask, Please speak slowly and clearly right now.",i want to ask please speak slowly and clearly right now,SLOW SPEAK PLEASE,False,test
+A008_aug_11,A008,SPK_D,ASSISTANCE,"Kindly inform me, Please speak slowly and clearly thank you.",kindly inform me please speak slowly and clearly thank you,SLOW SPEAK PLEASE,False,test
+A004_orig,A004,SPK_D,ASSISTANCE,Can you explain this again?,can you explain this again,AGAIN EXPLAIN PLEASE,True,test
+A004_aug_0,A004,SPK_A,ASSISTANCE,Can you explain this again? right now.,can you explain this again right now,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_1,A004,SPK_B,ASSISTANCE,"Excuse me, Can you explain this again? thank you.",excuse me can you explain this again thank you,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_2,A004,SPK_C,ASSISTANCE,"Hello, Can you explain this again? please.",hello can you explain this again please,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_3,A004,SPK_D,ASSISTANCE,"Hello, Can you explain this again? as soon as possible.",hello can you explain this again as soon as possible,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_4,A004,SPK_A,ASSISTANCE,"Please tell me, Can you explain this again?",please tell me can you explain this again,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_5,A004,SPK_B,ASSISTANCE,"Please tell me, Can you explain this again? right now.",please tell me can you explain this again right now,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_6,A004,SPK_C,ASSISTANCE,"Can you tell me, Can you explain this again? thank you.",can you tell me can you explain this again thank you,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_7,A004,SPK_D,ASSISTANCE,"Could you tell me, Can you explain this again? please.",could you tell me can you explain this again please,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_8,A004,SPK_A,ASSISTANCE,"Could you tell me, Can you explain this again? as soon as possible.",could you tell me can you explain this again as soon as possible,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_9,A004,SPK_B,ASSISTANCE,"I want to ask, Can you explain this again?",i want to ask can you explain this again,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_10,A004,SPK_C,ASSISTANCE,"I want to ask, Can you explain this again? right now.",i want to ask can you explain this again right now,AGAIN EXPLAIN PLEASE,False,test
+A004_aug_11,A004,SPK_D,ASSISTANCE,"Kindly inform me, Can you explain this again? thank you.",kindly inform me can you explain this again thank you,AGAIN EXPLAIN PLEASE,False,test
+CG04_orig,CG04,SPK_D,COGNITION,I think this solution is correct.,i think this solution is correct,SOLUTION RIGHT ME THINK,True,test
+CG04_aug_0,CG04,SPK_A,COGNITION,I think this solution is correct right now.,i think this solution is correct right now,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_1,CG04,SPK_B,COGNITION,"Excuse me, I think this solution is correct thank you.",excuse me i think this solution is correct thank you,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_2,CG04,SPK_C,COGNITION,"Hello, I think this solution is correct please.",hello i think this solution is correct please,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_3,CG04,SPK_D,COGNITION,"Hello, I think this solution is correct as soon as possible.",hello i think this solution is correct as soon as possible,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_4,CG04,SPK_A,COGNITION,"Please tell me, I think this solution is correct",please tell me i think this solution is correct,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_5,CG04,SPK_B,COGNITION,"Please tell me, I think this solution is correct right now.",please tell me i think this solution is correct right now,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_6,CG04,SPK_C,COGNITION,"Can you tell me, I think this solution is correct thank you.",can you tell me i think this solution is correct thank you,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_7,CG04,SPK_D,COGNITION,"Could you tell me, I think this solution is correct please.",could you tell me i think this solution is correct please,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_8,CG04,SPK_A,COGNITION,"Could you tell me, I think this solution is correct as soon as possible.",could you tell me i think this solution is correct as soon as possible,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_9,CG04,SPK_B,COGNITION,"I want to ask, I think this solution is correct",i want to ask i think this solution is correct,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_10,CG04,SPK_C,COGNITION,"I want to ask, I think this solution is correct right now.",i want to ask i think this solution is correct right now,SOLUTION RIGHT ME THINK,False,test
+CG04_aug_11,CG04,SPK_D,COGNITION,"Kindly inform me, I think this solution is correct thank you.",kindly inform me i think this solution is correct thank you,SOLUTION RIGHT ME THINK,False,test
+C003_orig,C003,SPK_D,COMMERCE,Can I pay using online mobile banking?,can i pay using online mobile banking,ONLINE MONEY PAY CAN,True,test
+C003_aug_0,C003,SPK_A,COMMERCE,Can I pay using online mobile banking? right now.,can i pay using online mobile banking right now,ONLINE MONEY PAY CAN,False,test
+C003_aug_1,C003,SPK_B,COMMERCE,"Excuse me, Can I pay using online mobile banking? thank you.",excuse me can i pay using online mobile banking thank you,ONLINE MONEY PAY CAN,False,test
+C003_aug_2,C003,SPK_C,COMMERCE,"Hello, Can I pay using online mobile banking? please.",hello can i pay using online mobile banking please,ONLINE MONEY PAY CAN,False,test
+C003_aug_3,C003,SPK_D,COMMERCE,"Hello, Can I pay using online mobile banking? as soon as possible.",hello can i pay using online mobile banking as soon as possible,ONLINE MONEY PAY CAN,False,test
+C003_aug_4,C003,SPK_A,COMMERCE,"Please tell me, Can I pay using online mobile banking?",please tell me can i pay using online mobile banking,ONLINE MONEY PAY CAN,False,test
+C003_aug_5,C003,SPK_B,COMMERCE,"Please tell me, Can I pay using online mobile banking? right now.",please tell me can i pay using online mobile banking right now,ONLINE MONEY PAY CAN,False,test
+C003_aug_6,C003,SPK_C,COMMERCE,"Can you tell me, Can I pay using online mobile banking? thank you.",can you tell me can i pay using online mobile banking thank you,ONLINE MONEY PAY CAN,False,test
+C003_aug_7,C003,SPK_D,COMMERCE,"Could you tell me, Can I pay using online mobile banking? please.",could you tell me can i pay using online mobile banking please,ONLINE MONEY PAY CAN,False,test
+C003_aug_8,C003,SPK_A,COMMERCE,"Could you tell me, Can I pay using online mobile banking? as soon as possible.",could you tell me can i pay using online mobile banking as soon as possible,ONLINE MONEY PAY CAN,False,test
+C003_aug_9,C003,SPK_B,COMMERCE,"I want to ask, Can I pay using online mobile banking?",i want to ask can i pay using online mobile banking,ONLINE MONEY PAY CAN,False,test
+C003_aug_10,C003,SPK_C,COMMERCE,"I want to ask, Can I pay using online mobile banking? right now.",i want to ask can i pay using online mobile banking right now,ONLINE MONEY PAY CAN,False,test
+C003_aug_11,C003,SPK_D,COMMERCE,"Kindly inform me, Can I pay using online mobile banking? thank you.",kindly inform me can i pay using online mobile banking thank you,ONLINE MONEY PAY CAN,False,test
+CR06_orig,CR06,SPK_B,COURTESY,Please take your seat.,please take your seat,SEAT SIT PLEASE,True,test
+CR06_aug_0,CR06,SPK_A,COURTESY,Please take your seat right now.,please take your seat right now,SEAT SIT PLEASE,False,test
+CR06_aug_1,CR06,SPK_B,COURTESY,"Excuse me, Please take your seat thank you.",excuse me please take your seat thank you,SEAT SIT PLEASE,False,test
+CR06_aug_2,CR06,SPK_C,COURTESY,"Hello, Please take your seat please.",hello please take your seat please,SEAT SIT PLEASE,False,test
+CR06_aug_3,CR06,SPK_D,COURTESY,"Hello, Please take your seat as soon as possible.",hello please take your seat as soon as possible,SEAT SIT PLEASE,False,test
+CR06_aug_4,CR06,SPK_A,COURTESY,"Please tell me, Please take your seat",please tell me please take your seat,SEAT SIT PLEASE,False,test
+CR06_aug_5,CR06,SPK_B,COURTESY,"Please tell me, Please take your seat right now.",please tell me please take your seat right now,SEAT SIT PLEASE,False,test
+CR06_aug_6,CR06,SPK_C,COURTESY,"Can you tell me, Please take your seat thank you.",can you tell me please take your seat thank you,SEAT SIT PLEASE,False,test
+CR06_aug_7,CR06,SPK_D,COURTESY,"Could you tell me, Please take your seat please.",could you tell me please take your seat please,SEAT SIT PLEASE,False,test
+CR06_aug_8,CR06,SPK_A,COURTESY,"Could you tell me, Please take your seat as soon as possible.",could you tell me please take your seat as soon as possible,SEAT SIT PLEASE,False,test
+CR06_aug_9,CR06,SPK_B,COURTESY,"I want to ask, Please take your seat",i want to ask please take your seat,SEAT SIT PLEASE,False,test
+CR06_aug_10,CR06,SPK_C,COURTESY,"I want to ask, Please take your seat right now.",i want to ask please take your seat right now,SEAT SIT PLEASE,False,test
+CR06_aug_11,CR06,SPK_D,COURTESY,"Kindly inform me, Please take your seat thank you.",kindly inform me please take your seat thank you,SEAT SIT PLEASE,False,test
+D005_orig,D005,SPK_A,DAILY_LIFE,"No, I do not want that.",no i do not want that,NO ME WANT NO,True,test
+D005_aug_0,D005,SPK_A,DAILY_LIFE,"No, I do not want that right now.",no i do not want that right now,NO ME WANT NO,False,test
+D005_aug_1,D005,SPK_B,DAILY_LIFE,"Excuse me, No, I do not want that thank you.",excuse me no i do not want that thank you,NO ME WANT NO,False,test
+D005_aug_2,D005,SPK_C,DAILY_LIFE,"Hello, No, I do not want that please.",hello no i do not want that please,NO ME WANT NO,False,test
+D005_aug_3,D005,SPK_D,DAILY_LIFE,"Hello, No, I do not want that as soon as possible.",hello no i do not want that as soon as possible,NO ME WANT NO,False,test
+D005_aug_4,D005,SPK_A,DAILY_LIFE,"Please tell me, No, I do not want that",please tell me no i do not want that,NO ME WANT NO,False,test
+D005_aug_5,D005,SPK_B,DAILY_LIFE,"Please tell me, No, I do not want that right now.",please tell me no i do not want that right now,NO ME WANT NO,False,test
+D005_aug_6,D005,SPK_C,DAILY_LIFE,"Can you tell me, No, I do not want that thank you.",can you tell me no i do not want that thank you,NO ME WANT NO,False,test
+D005_aug_7,D005,SPK_D,DAILY_LIFE,"Could you tell me, No, I do not want that please.",could you tell me no i do not want that please,NO ME WANT NO,False,test
+D005_aug_8,D005,SPK_A,DAILY_LIFE,"Could you tell me, No, I do not want that as soon as possible.",could you tell me no i do not want that as soon as possible,NO ME WANT NO,False,test
+D005_aug_9,D005,SPK_B,DAILY_LIFE,"I want to ask, No, I do not want that",i want to ask no i do not want that,NO ME WANT NO,False,test
+D005_aug_10,D005,SPK_C,DAILY_LIFE,"I want to ask, No, I do not want that right now.",i want to ask no i do not want that right now,NO ME WANT NO,False,test
+D005_aug_11,D005,SPK_D,DAILY_LIFE,"Kindly inform me, No, I do not want that thank you.",kindly inform me no i do not want that thank you,NO ME WANT NO,False,test
+D010_orig,D010,SPK_B,DAILY_LIFE,Today the weather is very pleasant.,today the weather is very pleasant,TODAY WEATHER GOOD VERY,True,test
+D010_aug_0,D010,SPK_A,DAILY_LIFE,Today the weather is very pleasant right now.,today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,False,test
+D010_aug_1,D010,SPK_B,DAILY_LIFE,"Excuse me, Today the weather is very pleasant thank you.",excuse me today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,False,test
+D010_aug_2,D010,SPK_C,DAILY_LIFE,"Hello, Today the weather is very pleasant please.",hello today the weather is very pleasant please,TODAY WEATHER GOOD VERY,False,test
+D010_aug_3,D010,SPK_D,DAILY_LIFE,"Hello, Today the weather is very pleasant as soon as possible.",hello today the weather is very pleasant as soon as possible,TODAY WEATHER GOOD VERY,False,test
+D010_aug_4,D010,SPK_A,DAILY_LIFE,"Please tell me, Today the weather is very pleasant",please tell me today the weather is very pleasant,TODAY WEATHER GOOD VERY,False,test
+D010_aug_5,D010,SPK_B,DAILY_LIFE,"Please tell me, Today the weather is very pleasant right now.",please tell me today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,False,test
+D010_aug_6,D010,SPK_C,DAILY_LIFE,"Can you tell me, Today the weather is very pleasant thank you.",can you tell me today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,False,test
+D010_aug_7,D010,SPK_D,DAILY_LIFE,"Could you tell me, Today the weather is very pleasant please.",could you tell me today the weather is very pleasant please,TODAY WEATHER GOOD VERY,False,test
+D010_aug_8,D010,SPK_A,DAILY_LIFE,"Could you tell me, Today the weather is very pleasant as soon as possible.",could you tell me today the weather is very pleasant as soon as possible,TODAY WEATHER GOOD VERY,False,test
+D010_aug_9,D010,SPK_B,DAILY_LIFE,"I want to ask, Today the weather is very pleasant",i want to ask today the weather is very pleasant,TODAY WEATHER GOOD VERY,False,test
+D010_aug_10,D010,SPK_C,DAILY_LIFE,"I want to ask, Today the weather is very pleasant right now.",i want to ask today the weather is very pleasant right now,TODAY WEATHER GOOD VERY,False,test
+D010_aug_11,D010,SPK_D,DAILY_LIFE,"Kindly inform me, Today the weather is very pleasant thank you.",kindly inform me today the weather is very pleasant thank you,TODAY WEATHER GOOD VERY,False,test
+ED07_orig,ED07,SPK_C,EDUCATION,I submitted my homework to the professor.,i submitted my homework to the professor,HOMEWORK PROFESSOR SUBMIT FINISH,True,test
+ED07_aug_0,ED07,SPK_A,EDUCATION,I submitted my homework to the professor right now.,i submitted my homework to the professor right now,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_1,ED07,SPK_B,EDUCATION,"Excuse me, I submitted my homework to the professor thank you.",excuse me i submitted my homework to the professor thank you,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_2,ED07,SPK_C,EDUCATION,"Hello, I submitted my homework to the professor please.",hello i submitted my homework to the professor please,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_3,ED07,SPK_D,EDUCATION,"Hello, I submitted my homework to the professor as soon as possible.",hello i submitted my homework to the professor as soon as possible,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_4,ED07,SPK_A,EDUCATION,"Please tell me, I submitted my homework to the professor",please tell me i submitted my homework to the professor,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_5,ED07,SPK_B,EDUCATION,"Please tell me, I submitted my homework to the professor right now.",please tell me i submitted my homework to the professor right now,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_6,ED07,SPK_C,EDUCATION,"Can you tell me, I submitted my homework to the professor thank you.",can you tell me i submitted my homework to the professor thank you,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_7,ED07,SPK_D,EDUCATION,"Could you tell me, I submitted my homework to the professor please.",could you tell me i submitted my homework to the professor please,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_8,ED07,SPK_A,EDUCATION,"Could you tell me, I submitted my homework to the professor as soon as possible.",could you tell me i submitted my homework to the professor as soon as possible,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_9,ED07,SPK_B,EDUCATION,"I want to ask, I submitted my homework to the professor",i want to ask i submitted my homework to the professor,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_10,ED07,SPK_C,EDUCATION,"I want to ask, I submitted my homework to the professor right now.",i want to ask i submitted my homework to the professor right now,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED07_aug_11,ED07,SPK_D,EDUCATION,"Kindly inform me, I submitted my homework to the professor thank you.",kindly inform me i submitted my homework to the professor thank you,HOMEWORK PROFESSOR SUBMIT FINISH,False,test
+ED02_orig,ED02,SPK_B,EDUCATION,The student is learning Indian Sign Language.,the student is learning indian sign language,STUDENT SIGN LEARN,True,test
+ED02_aug_0,ED02,SPK_A,EDUCATION,The student is learning Indian Sign Language right now.,the student is learning indian sign language right now,STUDENT SIGN LEARN,False,test
+ED02_aug_1,ED02,SPK_B,EDUCATION,"Excuse me, The student is learning Indian Sign Language thank you.",excuse me the student is learning indian sign language thank you,STUDENT SIGN LEARN,False,test
+ED02_aug_2,ED02,SPK_C,EDUCATION,"Hello, The student is learning Indian Sign Language please.",hello the student is learning indian sign language please,STUDENT SIGN LEARN,False,test
+ED02_aug_3,ED02,SPK_D,EDUCATION,"Hello, The student is learning Indian Sign Language as soon as possible.",hello the student is learning indian sign language as soon as possible,STUDENT SIGN LEARN,False,test
+ED02_aug_4,ED02,SPK_A,EDUCATION,"Please tell me, The student is learning Indian Sign Language",please tell me the student is learning indian sign language,STUDENT SIGN LEARN,False,test
+ED02_aug_5,ED02,SPK_B,EDUCATION,"Please tell me, The student is learning Indian Sign Language right now.",please tell me the student is learning indian sign language right now,STUDENT SIGN LEARN,False,test
+ED02_aug_6,ED02,SPK_C,EDUCATION,"Can you tell me, The student is learning Indian Sign Language thank you.",can you tell me the student is learning indian sign language thank you,STUDENT SIGN LEARN,False,test
+ED02_aug_7,ED02,SPK_D,EDUCATION,"Could you tell me, The student is learning Indian Sign Language please.",could you tell me the student is learning indian sign language please,STUDENT SIGN LEARN,False,test
+ED02_aug_8,ED02,SPK_A,EDUCATION,"Could you tell me, The student is learning Indian Sign Language as soon as possible.",could you tell me the student is learning indian sign language as soon as possible,STUDENT SIGN LEARN,False,test
+ED02_aug_9,ED02,SPK_B,EDUCATION,"I want to ask, The student is learning Indian Sign Language",i want to ask the student is learning indian sign language,STUDENT SIGN LEARN,False,test
+ED02_aug_10,ED02,SPK_C,EDUCATION,"I want to ask, The student is learning Indian Sign Language right now.",i want to ask the student is learning indian sign language right now,STUDENT SIGN LEARN,False,test
+ED02_aug_11,ED02,SPK_D,EDUCATION,"Kindly inform me, The student is learning Indian Sign Language thank you.",kindly inform me the student is learning indian sign language thank you,STUDENT SIGN LEARN,False,test
+E003_orig,E003,SPK_A,EMERGENCY,Take him to the hospital urgently.,take him to the hospital urgently,HOSPITAL GO EMERGENCY,True,test
+E003_aug_0,E003,SPK_A,EMERGENCY,Take him to the hospital urgently right now.,take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,False,test
+E003_aug_1,E003,SPK_B,EMERGENCY,"Excuse me, Take him to the hospital urgently thank you.",excuse me take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,False,test
+E003_aug_2,E003,SPK_C,EMERGENCY,"Hello, Take him to the hospital urgently please.",hello take him to the hospital urgently please,HOSPITAL GO EMERGENCY,False,test
+E003_aug_3,E003,SPK_D,EMERGENCY,"Hello, Take him to the hospital urgently as soon as possible.",hello take him to the hospital urgently as soon as possible,HOSPITAL GO EMERGENCY,False,test
+E003_aug_4,E003,SPK_A,EMERGENCY,"Please tell me, Take him to the hospital urgently",please tell me take him to the hospital urgently,HOSPITAL GO EMERGENCY,False,test
+E003_aug_5,E003,SPK_B,EMERGENCY,"Please tell me, Take him to the hospital urgently right now.",please tell me take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,False,test
+E003_aug_6,E003,SPK_C,EMERGENCY,"Can you tell me, Take him to the hospital urgently thank you.",can you tell me take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,False,test
+E003_aug_7,E003,SPK_D,EMERGENCY,"Could you tell me, Take him to the hospital urgently please.",could you tell me take him to the hospital urgently please,HOSPITAL GO EMERGENCY,False,test
+E003_aug_8,E003,SPK_A,EMERGENCY,"Could you tell me, Take him to the hospital urgently as soon as possible.",could you tell me take him to the hospital urgently as soon as possible,HOSPITAL GO EMERGENCY,False,test
+E003_aug_9,E003,SPK_B,EMERGENCY,"I want to ask, Take him to the hospital urgently",i want to ask take him to the hospital urgently,HOSPITAL GO EMERGENCY,False,test
+E003_aug_10,E003,SPK_C,EMERGENCY,"I want to ask, Take him to the hospital urgently right now.",i want to ask take him to the hospital urgently right now,HOSPITAL GO EMERGENCY,False,test
+E003_aug_11,E003,SPK_D,EMERGENCY,"Kindly inform me, Take him to the hospital urgently thank you.",kindly inform me take him to the hospital urgently thank you,HOSPITAL GO EMERGENCY,False,test
+E005_orig,E005,SPK_C,EMERGENCY,There is a fire in the building.,there is a fire in the building,BUILDING FIRE EMERGENCY,True,test
+E005_aug_0,E005,SPK_A,EMERGENCY,There is a fire in the building right now.,there is a fire in the building right now,BUILDING FIRE EMERGENCY,False,test
+E005_aug_1,E005,SPK_B,EMERGENCY,"Excuse me, There is a fire in the building thank you.",excuse me there is a fire in the building thank you,BUILDING FIRE EMERGENCY,False,test
+E005_aug_2,E005,SPK_C,EMERGENCY,"Hello, There is a fire in the building please.",hello there is a fire in the building please,BUILDING FIRE EMERGENCY,False,test
+E005_aug_3,E005,SPK_D,EMERGENCY,"Hello, There is a fire in the building as soon as possible.",hello there is a fire in the building as soon as possible,BUILDING FIRE EMERGENCY,False,test
+E005_aug_4,E005,SPK_A,EMERGENCY,"Please tell me, There is a fire in the building",please tell me there is a fire in the building,BUILDING FIRE EMERGENCY,False,test
+E005_aug_5,E005,SPK_B,EMERGENCY,"Please tell me, There is a fire in the building right now.",please tell me there is a fire in the building right now,BUILDING FIRE EMERGENCY,False,test
+E005_aug_6,E005,SPK_C,EMERGENCY,"Can you tell me, There is a fire in the building thank you.",can you tell me there is a fire in the building thank you,BUILDING FIRE EMERGENCY,False,test
+E005_aug_7,E005,SPK_D,EMERGENCY,"Could you tell me, There is a fire in the building please.",could you tell me there is a fire in the building please,BUILDING FIRE EMERGENCY,False,test
+E005_aug_8,E005,SPK_A,EMERGENCY,"Could you tell me, There is a fire in the building as soon as possible.",could you tell me there is a fire in the building as soon as possible,BUILDING FIRE EMERGENCY,False,test
+E005_aug_9,E005,SPK_B,EMERGENCY,"I want to ask, There is a fire in the building",i want to ask there is a fire in the building,BUILDING FIRE EMERGENCY,False,test
+E005_aug_10,E005,SPK_C,EMERGENCY,"I want to ask, There is a fire in the building right now.",i want to ask there is a fire in the building right now,BUILDING FIRE EMERGENCY,False,test
+E005_aug_11,E005,SPK_D,EMERGENCY,"Kindly inform me, There is a fire in the building thank you.",kindly inform me there is a fire in the building thank you,BUILDING FIRE EMERGENCY,False,test
+G001_orig,G001,SPK_A,GREETING,"Hello, good morning.",hello good morning,HELLO GOOD MORNING,True,test
+G001_aug_0,G001,SPK_A,GREETING,"Hello, good morning right now.",hello good morning right now,HELLO GOOD MORNING,False,test
+G001_aug_1,G001,SPK_B,GREETING,"Excuse me, Hello, good morning thank you.",excuse me hello good morning thank you,HELLO GOOD MORNING,False,test
+G001_aug_2,G001,SPK_C,GREETING,"Hello, Hello, good morning please.",hello hello good morning please,HELLO GOOD MORNING,False,test
+G001_aug_3,G001,SPK_D,GREETING,"Hello, Hello, good morning as soon as possible.",hello hello good morning as soon as possible,HELLO GOOD MORNING,False,test
+G001_aug_4,G001,SPK_A,GREETING,"Please tell me, Hello, good morning",please tell me hello good morning,HELLO GOOD MORNING,False,test
+G001_aug_5,G001,SPK_B,GREETING,"Please tell me, Hello, good morning right now.",please tell me hello good morning right now,HELLO GOOD MORNING,False,test
+G001_aug_6,G001,SPK_C,GREETING,"Can you tell me, Hello, good morning thank you.",can you tell me hello good morning thank you,HELLO GOOD MORNING,False,test
+G001_aug_7,G001,SPK_D,GREETING,"Could you tell me, Hello, good morning please.",could you tell me hello good morning please,HELLO GOOD MORNING,False,test
+G001_aug_8,G001,SPK_A,GREETING,"Could you tell me, Hello, good morning as soon as possible.",could you tell me hello good morning as soon as possible,HELLO GOOD MORNING,False,test
+G001_aug_9,G001,SPK_B,GREETING,"I want to ask, Hello, good morning",i want to ask hello good morning,HELLO GOOD MORNING,False,test
+G001_aug_10,G001,SPK_C,GREETING,"I want to ask, Hello, good morning right now.",i want to ask hello good morning right now,HELLO GOOD MORNING,False,test
+G001_aug_11,G001,SPK_D,GREETING,"Kindly inform me, Hello, good morning thank you.",kindly inform me hello good morning thank you,HELLO GOOD MORNING,False,test
+G005_orig,G005,SPK_A,GREETING,Welcome to our university.,welcome to our university,COLLEGE WELCOME,True,test
+G005_aug_0,G005,SPK_A,GREETING,Welcome to our university right now.,welcome to our university right now,COLLEGE WELCOME,False,test
+G005_aug_1,G005,SPK_B,GREETING,"Excuse me, Welcome to our university thank you.",excuse me welcome to our university thank you,COLLEGE WELCOME,False,test
+G005_aug_2,G005,SPK_C,GREETING,"Hello, Welcome to our university please.",hello welcome to our university please,COLLEGE WELCOME,False,test
+G005_aug_3,G005,SPK_D,GREETING,"Hello, Welcome to our university as soon as possible.",hello welcome to our university as soon as possible,COLLEGE WELCOME,False,test
+G005_aug_4,G005,SPK_A,GREETING,"Please tell me, Welcome to our university",please tell me welcome to our university,COLLEGE WELCOME,False,test
+G005_aug_5,G005,SPK_B,GREETING,"Please tell me, Welcome to our university right now.",please tell me welcome to our university right now,COLLEGE WELCOME,False,test
+G005_aug_6,G005,SPK_C,GREETING,"Can you tell me, Welcome to our university thank you.",can you tell me welcome to our university thank you,COLLEGE WELCOME,False,test
+G005_aug_7,G005,SPK_D,GREETING,"Could you tell me, Welcome to our university please.",could you tell me welcome to our university please,COLLEGE WELCOME,False,test
+G005_aug_8,G005,SPK_A,GREETING,"Could you tell me, Welcome to our university as soon as possible.",could you tell me welcome to our university as soon as possible,COLLEGE WELCOME,False,test
+G005_aug_9,G005,SPK_B,GREETING,"I want to ask, Welcome to our university",i want to ask welcome to our university,COLLEGE WELCOME,False,test
+G005_aug_10,G005,SPK_C,GREETING,"I want to ask, Welcome to our university right now.",i want to ask welcome to our university right now,COLLEGE WELCOME,False,test
+G005_aug_11,G005,SPK_D,GREETING,"Kindly inform me, Welcome to our university thank you.",kindly inform me welcome to our university thank you,COLLEGE WELCOME,False,test
+L001_orig,L001,SPK_A,LOCATION,Where is the library?,where is the library,LIBRARY WHERE,True,test
+L001_aug_0,L001,SPK_A,LOCATION,Where is the library? right now.,where is the library right now,LIBRARY RIGHT NOW WHERE,False,test
+L001_aug_1,L001,SPK_B,LOCATION,"Excuse me, Where is the library? thank you.",excuse me where is the library thank you,EXCUSE ME LIBRARY THANK_YOU WHERE,False,test
+L001_aug_2,L001,SPK_C,LOCATION,"Hello, Where is the library? please.",hello where is the library please,HELLO LIBRARY PLEASE WHERE,False,test
+L001_aug_3,L001,SPK_D,LOCATION,"Hello, Where is the library? as soon as possible.",hello where is the library as soon as possible,HELLO LIBRARY AS SOON AS POSSIBLE WHERE,False,test
+L001_aug_4,L001,SPK_A,LOCATION,"Please tell me, Where is the library?",please tell me where is the library,PLEASE TELL ME LIBRARY WHERE,False,test
+L001_aug_5,L001,SPK_B,LOCATION,"Please tell me, Where is the library? right now.",please tell me where is the library right now,PLEASE TELL ME LIBRARY RIGHT NOW WHERE,False,test
+L001_aug_6,L001,SPK_C,LOCATION,"Can you tell me, Where is the library? thank you.",can you tell me where is the library thank you,YOU TELL ME LIBRARY THANK_YOU WHERE,False,test
+L001_aug_7,L001,SPK_D,LOCATION,"Could you tell me, Where is the library? please.",could you tell me where is the library please,YOU TELL ME LIBRARY PLEASE WHERE,False,test
+L001_aug_8,L001,SPK_A,LOCATION,"Could you tell me, Where is the library? as soon as possible.",could you tell me where is the library as soon as possible,YOU TELL ME LIBRARY AS SOON AS POSSIBLE WHERE,False,test
+L001_aug_9,L001,SPK_B,LOCATION,"I want to ask, Where is the library?",i want to ask where is the library,ME WANT ASK LIBRARY WHERE,False,test
+L001_aug_10,L001,SPK_C,LOCATION,"I want to ask, Where is the library? right now.",i want to ask where is the library right now,ME WANT ASK LIBRARY RIGHT NOW WHERE,False,test
+L001_aug_11,L001,SPK_D,LOCATION,"Kindly inform me, Where is the library? thank you.",kindly inform me where is the library thank you,KINDLY INFORM ME LIBRARY THANK_YOU WHERE,False,test
+L008_orig,L008,SPK_D,LOCATION,Is the police station near here?,is the police station near here,POLICE_STATION NEAR WHERE,True,test
+L008_aug_0,L008,SPK_A,LOCATION,Is the police station near here? right now.,is the police station near here right now,POLICE STATION NEAR HERE RIGHT NOW,False,test
+L008_aug_1,L008,SPK_B,LOCATION,"Excuse me, Is the police station near here? thank you.",excuse me is the police station near here thank you,EXCUSE ME POLICE STATION NEAR HERE THANK_YOU,False,test
+L008_aug_2,L008,SPK_C,LOCATION,"Hello, Is the police station near here? please.",hello is the police station near here please,HELLO POLICE STATION NEAR HERE PLEASE,False,test
+L008_aug_3,L008,SPK_D,LOCATION,"Hello, Is the police station near here? as soon as possible.",hello is the police station near here as soon as possible,HELLO POLICE STATION NEAR HERE AS SOON AS POSSIBLE,False,test
+L008_aug_4,L008,SPK_A,LOCATION,"Please tell me, Is the police station near here?",please tell me is the police station near here,PLEASE TELL ME POLICE STATION NEAR HERE,False,test
+L008_aug_5,L008,SPK_B,LOCATION,"Please tell me, Is the police station near here? right now.",please tell me is the police station near here right now,PLEASE TELL ME POLICE STATION NEAR HERE RIGHT NOW,False,test
+L008_aug_6,L008,SPK_C,LOCATION,"Can you tell me, Is the police station near here? thank you.",can you tell me is the police station near here thank you,YOU TELL ME POLICE STATION NEAR HERE THANK_YOU,False,test
+L008_aug_7,L008,SPK_D,LOCATION,"Could you tell me, Is the police station near here? please.",could you tell me is the police station near here please,YOU TELL ME POLICE STATION NEAR HERE PLEASE,False,test
+L008_aug_8,L008,SPK_A,LOCATION,"Could you tell me, Is the police station near here? as soon as possible.",could you tell me is the police station near here as soon as possible,YOU TELL ME POLICE STATION NEAR HERE AS SOON AS POSSIBLE,False,test
+L008_aug_9,L008,SPK_B,LOCATION,"I want to ask, Is the police station near here?",i want to ask is the police station near here,ME WANT ASK POLICE STATION NEAR HERE,False,test
+L008_aug_10,L008,SPK_C,LOCATION,"I want to ask, Is the police station near here? right now.",i want to ask is the police station near here right now,ME WANT ASK POLICE STATION NEAR HERE RIGHT NOW,False,test
+L008_aug_11,L008,SPK_D,LOCATION,"Kindly inform me, Is the police station near here? thank you.",kindly inform me is the police station near here thank you,KINDLY INFORM ME POLICE STATION NEAR HERE THANK_YOU,False,test
+T007_orig,T007,SPK_C,TIME,The meeting is scheduled for Monday afternoon.,the meeting is scheduled for monday afternoon,MONDAY AFTERNOON MEETING TIME,True,test
+T007_aug_0,T007,SPK_A,TIME,The meeting is scheduled for Monday afternoon right now.,the meeting is scheduled for monday afternoon right now,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_1,T007,SPK_B,TIME,"Excuse me, The meeting is scheduled for Monday afternoon thank you.",excuse me the meeting is scheduled for monday afternoon thank you,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_2,T007,SPK_C,TIME,"Hello, The meeting is scheduled for Monday afternoon please.",hello the meeting is scheduled for monday afternoon please,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_3,T007,SPK_D,TIME,"Hello, The meeting is scheduled for Monday afternoon as soon as possible.",hello the meeting is scheduled for monday afternoon as soon as possible,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_4,T007,SPK_A,TIME,"Please tell me, The meeting is scheduled for Monday afternoon",please tell me the meeting is scheduled for monday afternoon,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_5,T007,SPK_B,TIME,"Please tell me, The meeting is scheduled for Monday afternoon right now.",please tell me the meeting is scheduled for monday afternoon right now,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_6,T007,SPK_C,TIME,"Can you tell me, The meeting is scheduled for Monday afternoon thank you.",can you tell me the meeting is scheduled for monday afternoon thank you,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_7,T007,SPK_D,TIME,"Could you tell me, The meeting is scheduled for Monday afternoon please.",could you tell me the meeting is scheduled for monday afternoon please,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_8,T007,SPK_A,TIME,"Could you tell me, The meeting is scheduled for Monday afternoon as soon as possible.",could you tell me the meeting is scheduled for monday afternoon as soon as possible,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_9,T007,SPK_B,TIME,"I want to ask, The meeting is scheduled for Monday afternoon",i want to ask the meeting is scheduled for monday afternoon,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_10,T007,SPK_C,TIME,"I want to ask, The meeting is scheduled for Monday afternoon right now.",i want to ask the meeting is scheduled for monday afternoon right now,MONDAY AFTERNOON MEETING TIME,False,test
+T007_aug_11,T007,SPK_D,TIME,"Kindly inform me, The meeting is scheduled for Monday afternoon thank you.",kindly inform me the meeting is scheduled for monday afternoon thank you,MONDAY AFTERNOON MEETING TIME,False,test
+T008_orig,T008,SPK_D,TIME,How long will this presentation take?,how long will this presentation take,PRESENTATION TIME HOW_MUCH,True,test
+T008_aug_0,T008,SPK_A,TIME,How long will this presentation take? right now.,how long will this presentation take right now,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_1,T008,SPK_B,TIME,"Excuse me, How long will this presentation take? thank you.",excuse me how long will this presentation take thank you,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_2,T008,SPK_C,TIME,"Hello, How long will this presentation take? please.",hello how long will this presentation take please,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_3,T008,SPK_D,TIME,"Hello, How long will this presentation take? as soon as possible.",hello how long will this presentation take as soon as possible,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_4,T008,SPK_A,TIME,"Please tell me, How long will this presentation take?",please tell me how long will this presentation take,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_5,T008,SPK_B,TIME,"Please tell me, How long will this presentation take? right now.",please tell me how long will this presentation take right now,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_6,T008,SPK_C,TIME,"Can you tell me, How long will this presentation take? thank you.",can you tell me how long will this presentation take thank you,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_7,T008,SPK_D,TIME,"Could you tell me, How long will this presentation take? please.",could you tell me how long will this presentation take please,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_8,T008,SPK_A,TIME,"Could you tell me, How long will this presentation take? as soon as possible.",could you tell me how long will this presentation take as soon as possible,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_9,T008,SPK_B,TIME,"I want to ask, How long will this presentation take?",i want to ask how long will this presentation take,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_10,T008,SPK_C,TIME,"I want to ask, How long will this presentation take? right now.",i want to ask how long will this presentation take right now,PRESENTATION TIME HOW_MUCH,False,test
+T008_aug_11,T008,SPK_D,TIME,"Kindly inform me, How long will this presentation take? thank you.",kindly inform me how long will this presentation take thank you,PRESENTATION TIME HOW_MUCH,False,test

@@ -1,0 +1,25 @@
+Dataset Split,System,Exact Match (%),Token F1 (Macro),Token F1 (Micro),Token Precision,Token Recall,BLEU-2,ROUGE-L,Repetitive (%),Prefix Bias (%),Samples
+Group-Aware Test Roots Only,Frequency Majority Baseline,0.00%,0.0924,0.0943,0.098,0.0882,0.0,0.0924,0.0%,0.0%,17
+Group-Aware Test Roots Only,Copy / Stopword-Filtered Baseline,5.88%,0.5021,0.4874,0.5059,0.5294,0.1312,0.4076,0.0%,11.8%,17
+Group-Aware Test Roots Only,Rule-Based ISL Grammar,11.76%,0.5808,0.5593,0.5725,0.6078,0.2426,0.4797,0.0%,11.8%,17
+Group-Aware Test Roots Only,PyTorch Seq2Seq (Legacy Checkpoint),64.71%,0.7325,0.7207,0.75,0.7255,0.6471,0.7325,0.0%,5.9%,17
+Group-Aware Test Roots Only,PyTorch Seq2Seq (Group-Aware Checkpoint),0.00%,0.1407,0.1379,0.1422,0.1471,0.024,0.1407,0.0%,0.0%,17
+Group-Aware Test Roots Only,PyTorch Seq2Seq (Research Checkpoint),0.00%,0.1034,0.1034,0.0951,0.1176,0.0,0.1034,0.0%,0.0%,17
+Group-Aware Held-Out Test,Frequency Majority Baseline,0.00%,0.1216,0.1307,0.1463,0.1095,0.0,0.1129,0.0%,0.0%,221
+Group-Aware Held-Out Test,Copy / Stopword-Filtered Baseline,0.45%,0.4054,0.4023,0.3386,0.5902,0.142,0.3419,0.0%,30.8%,221
+Group-Aware Held-Out Test,Rule-Based ISL Grammar,11.76%,0.4697,0.4742,0.39,0.6535,0.2053,0.3954,0.0%,44.3%,221
+Group-Aware Held-Out Test,PyTorch Seq2Seq (Legacy Checkpoint),59.73%,0.6924,0.682,0.6947,0.6931,0.6357,0.6916,0.0%,8.1%,221
+Group-Aware Held-Out Test,PyTorch Seq2Seq (Group-Aware Checkpoint),0.00%,0.1566,0.19,0.1679,0.1527,0.0483,0.1566,0.0%,19.5%,221
+Group-Aware Held-Out Test,PyTorch Seq2Seq (Research Checkpoint),0.00%,0.1432,0.1738,0.1513,0.1423,0.0312,0.1432,1.4%,6.3%,221
+Out-of-Domain Unseen Test,Frequency Majority Baseline,0.00%,0.1012,0.1045,0.1167,0.0908,0.0,0.1012,0.0%,0.0%,20
+Out-of-Domain Unseen Test,Copy / Stopword-Filtered Baseline,0.00%,0.405,0.4222,0.3533,0.5,0.045,0.2903,0.0%,0.0%,20
+Out-of-Domain Unseen Test,Rule-Based ISL Grammar,0.00%,0.5218,0.5311,0.456,0.6383,0.0926,0.3781,0.0%,10.0%,20
+Out-of-Domain Unseen Test,PyTorch Seq2Seq (Legacy Checkpoint),0.00%,0.1743,0.1842,0.1767,0.1958,0.0537,0.1743,0.0%,5.0%,20
+Out-of-Domain Unseen Test,PyTorch Seq2Seq (Group-Aware Checkpoint),0.00%,0.1108,0.1208,0.1017,0.1383,0.0333,0.1108,0.0%,5.0%,20
+Out-of-Domain Unseen Test,PyTorch Seq2Seq (Research Checkpoint),0.00%,0.1325,0.1507,0.1343,0.1542,0.0461,0.1325,0.0%,10.0%,20
+Legacy Augmented Test,Frequency Majority Baseline,0.00%,0.1773,0.1745,0.1965,0.1654,0.0577,0.1733,0.0%,0.0%,480
+Legacy Augmented Test,Copy / Stopword-Filtered Baseline,0.00%,0.3689,0.3659,0.2846,0.5709,0.0782,0.2832,0.0%,28.1%,480
+Legacy Augmented Test,Rule-Based ISL Grammar,10.00%,0.5516,0.5426,0.4532,0.7556,0.2286,0.4229,0.0%,33.8%,480
+Legacy Augmented Test,PyTorch Seq2Seq (Legacy Checkpoint),0.00%,0.3116,0.329,0.3029,0.3247,0.1113,0.2967,0.4%,9.2%,480
+Legacy Augmented Test,PyTorch Seq2Seq (Group-Aware Checkpoint),77.50%,0.8876,0.8797,0.8938,0.8864,0.8388,0.8876,0.0%,0.6%,480
+Legacy Augmented Test,PyTorch Seq2Seq (Research Checkpoint),68.75%,0.8162,0.7949,0.8135,0.8237,0.7188,0.7968,1.5%,1.5%,480
