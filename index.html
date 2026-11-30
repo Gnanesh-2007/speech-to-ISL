@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Speech-to-ISL | Indian Sign Language Translation System</title>
-  <meta name="description" content="Real-Time Speech-to-Indian Sign Language (ISL) Translation System using Deep Learning (BiLSTM Attention & Transformer) and a 3D WebGL Avatar.">
+  <meta name="description" content="Real-Time Speech-to-Indian Sign Language (ISL) Translation System using Deep Learning (BiLSTM Attention & Transformer) and a 3D WebGL Rigged Humanoid Avatar.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%22%20width=%22100%22%20height=%22100%22><text y=%22.9em%22 font-size=%2290%22>🤟</text></svg>">
   
   <!-- Fonts -->
@@ -297,8 +297,13 @@
       padding: 6px 12px;
       border-radius: 8px;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+      cursor: pointer;
+      transition: all 0.2s ease;
     }
-
+    .gloss-badge:hover {
+      border-color: #93c5fd;
+      color: #fff;
+    }
     .gloss-badge.current {
       background: #2563eb;
       color: #ffffff;
@@ -357,6 +362,34 @@
       top: 0;
       left: 0;
     }
+
+    /* Loading Overlay */
+    #loading-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(2, 6, 23, 0.9);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 20;
+      backdrop-filter: blur(6px);
+      transition: opacity 0.4s ease;
+    }
+
+    .spinner {
+      width: 44px;
+      height: 44px;
+      border: 3px solid rgba(56, 189, 248, 0.2);
+      border-top-color: #38bdf8;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
 
     /* Overlay HUD */
     .stage-hud {
@@ -615,7 +648,7 @@
       <div class="brand-icon">🤟</div>
       <div>
         <div class="brand-title">Speech-to-ISL</div>
-        <div class="brand-sub">Indian Sign Language Translation & 3D Avatar</div>
+        <div class="brand-sub">Indian Sign Language Translation & 3D Rigged Avatar</div>
       </div>
     </div>
     <div class="nav-actions">
@@ -694,11 +727,16 @@
 
     <!-- Right Column: 3D Rigged WebGL Avatar Stage -->
     <div class="stage-card">
+      <div id="loading-overlay">
+        <div class="spinner"></div>
+        <div style="margin-top: 12px; font-size: 13px; color: #38bdf8; font-weight: 600;">Loading Rigged Humanoid Avatar...</div>
+      </div>
+
       <div id="webgl-canvas-container"></div>
 
       <!-- Top HUD -->
       <div class="stage-hud">
-        <div class="hud-chip">👤 Rigged Humanoid (3D WebGL)</div>
+        <div class="hud-chip">👤 Rigged Humanoid Avatar (GLTF 3D)</div>
         <div class="hud-controls">
           <button class="hud-btn" id="cam-hands-btn">🔍 Close-Up Hands</button>
           <button class="hud-btn" id="cam-reset-btn">🎥 Reset Camera</button>
@@ -740,7 +778,7 @@
       <div class="modal-body">
         <h3>📌 Project Overview</h3>
         <p>
-          Speech-to-ISL is a real-time assistive deep learning system developed to bridge the communication gap for the deaf and hard-of-hearing community in India. It translates spoken English (including Indian English accents) into grammatically structured Indian Sign Language (ISL) glosses and animates them using a 3D WebGL avatar.
+          Speech-to-ISL is a real-time assistive deep learning system developed to bridge the communication gap for the deaf and hard-of-hearing community in India. It translates spoken English (including Indian English accents) into grammatically structured Indian Sign Language (ISL) glosses and animates them using a 3D WebGL rigged humanoid avatar.
         </p>
 
         <h3>🏷️ Recommended GitHub Repository Topics</h3>
@@ -808,29 +846,20 @@
 
   <script>
     /* =========================================================================
-       1. CLIENT-SIDE ISL TRANSLATION ENGINE & DICTIONARY
+       1. CLIENT-SIDE ISL TRANSLATION & DICTIONARY
        ========================================================================= */
-    const GESTURES_DB = {
-      "WHERE": { desc: "Open palms face upward, pivoting side to side inquiringly.", category: "QUESTION" },
-      "WHAT": { desc: "Index finger wagging / open palms questioning inquiry.", category: "QUESTION" },
-      "LIBRARY": { desc: "Both flat hands open outwards like opening a book.", category: "LOCATION" },
-      "HOSPITAL": { desc: "Thumb or fingers trace cross on opposite shoulder.", category: "LOCATION" },
-      "DOCTOR": { desc: "Right fingers touch left inner wrist to check pulse.", category: "PEOPLE" },
-      "TIME": { desc: "Index finger taps the top of the opposite wrist.", category: "TIME" },
-      "HELP": { desc: "Closed fist rests on flat open palm, moving upwards together.", category: "ACTION" },
-      "EMERGENCY": { desc: "Hand shakes rapidly indicating urgent alert.", category: "URGENT" },
-      "CALL": { desc: "Hand mimics phone receiver touching ear.", category: "ACTION" },
-      "PLEASE": { desc: "Open palm circles smoothly over the chest.", category: "POLITE" },
-      "THANK_YOU": { desc: "Fingertips touch chin and extend forwards toward person.", category: "POLITE" },
-      "HELLO": { desc: "Open palm waves gracefully at forehead level.", category: "GREETING" },
-      "GOOD": { desc: "Thumb up gesture from mouth forwards.", category: "MODIFIER" },
-      "MORNING": { desc: "Arm rises like the sun over the opposite horizontal arm.", category: "TIME" },
-      "NIGHT": { desc: "Right curved hand lowers over left arm like sun setting.", category: "TIME" },
-      "ME": { desc: "Index finger points directly to own chest.", category: "PRONOUN" },
-      "YOU": { desc: "Index finger points directly forward to conversational partner.", category: "PRONOUN" },
-      "CLASSROOM": { desc: "C-shaped hands form room boundaries after school sign.", category: "LOCATION" },
-      "DEFAULT": { desc: "Standard neutral signing stance.", category: "NEUTRAL" }
-    };
+    let gesturesRegistry = {};
+
+    // Load official gestures map from avatar/gestures_map.json
+    fetch('avatar/gestures_map.json')
+      .then(res => res.json())
+      .then(data => {
+        gesturesRegistry = data;
+        updateActiveSignUI();
+      })
+      .catch(err => {
+        console.warn("Could not load external gestures_map.json, using built-in defaults", err);
+      });
 
     function translateEnglishToISL(text) {
       if (!text || !text.trim()) return ["HELLO"];
@@ -864,20 +893,19 @@
 
       if (glossSequence.length === 0) glossSequence = ["HELLO"];
 
-      // Map common synonyms to available 3D keyframe gestures
       const mapped = glossSequence.map(g => {
         if (g === "NEAREST") return "WHERE";
         if (g === "NAME") return "WHAT";
         if (g === "THANKS") return "THANK_YOU";
         if (g === "HI") return "HELLO";
-        return GESTURES_DB[g] ? g : (GESTURES_DB[g.slice(0, 4)] ? g.slice(0, 4) : g);
+        return g;
       });
 
       return mapped;
     }
 
     /* =========================================================================
-       2. THREE.JS 3D AVATAR PROCEDURAL & SKELETAL ENGINE
+       2. THREE.JS RIGGED HUMANOID AVATAR (GLTF MODEL & BONE KINEMATICS)
        ========================================================================= */
     let scene, camera, renderer, controls;
     let clock = new THREE.Clock();
@@ -886,10 +914,23 @@
     let isPlaying = true;
     let animSpeed = 1.0;
     let signTimer = 0.0;
-    let currentSignDuration = 1.4;
+    let totalElapsed = 0.0;
+    let currentSignDuration = 1.3;
 
+    let riggedModelGroup = new THREE.Group();
+    let fallbackAvatarGroup = new THREE.Group();
     const bones = {};
-    let avatarGroup = new THREE.Group();
+
+    const HANDSHAPES = {
+      flat_hand: { thumb: 0.1, index: 0.0, middle: 0.0, ring: 0.0, pinky: 0.0 },
+      open: { thumb: 0.05, index: 0.0, middle: 0.0, ring: 0.0, pinky: 0.0 },
+      relaxed: { thumb: 0.25, index: 0.25, middle: 0.3, ring: 0.35, pinky: 0.35 },
+      fist: { thumb: 0.85, index: 1.25, middle: 1.3, ring: 1.3, pinky: 1.3 },
+      index_point: { thumb: 0.85, index: 0.0, middle: 1.3, ring: 1.3, pinky: 1.3 },
+      thumbs_up: { thumb: -0.25, index: 1.3, middle: 1.3, ring: 1.3, pinky: 1.3 },
+      peace: { thumb: 0.85, index: 0.0, middle: 0.0, ring: 1.3, pinky: 1.3 },
+      cup: { thumb: 0.3, index: 0.4, middle: 0.45, ring: 0.5, pinky: 0.5 }
+    };
 
     function init3D() {
       const container = document.getElementById("webgl-canvas-container");
@@ -903,19 +944,24 @@
       renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
       renderer.shadowMap.enabled = true;
       renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.62;
       container.appendChild(renderer.domElement);
 
       controls = new THREE.OrbitControls(camera, renderer.domElement);
       controls.target.set(0, 1.25, 0.0);
       controls.enableDamping = true;
       controls.dampingFactor = 0.05;
+      controls.maxPolarAngle = Math.PI / 2 + 0.05;
+      controls.minDistance = 0.8;
+      controls.maxDistance = 4.5;
 
       // Studio Lighting
-      const hemiLight = new THREE.HemisphereLight(0xffffff, 0x1e293b, 1.4);
+      const hemiLight = new THREE.HemisphereLight(0xffffff, 0x1e293b, 1.35);
       scene.add(hemiLight);
 
       const keyLight = new THREE.DirectionalLight(0xffffff, 2.2);
-      keyLight.position.set(2.0, 3.5, 3.5);
+      keyLight.position.set(1.8, 3.5, 3.5);
       keyLight.castShadow = true;
       scene.add(keyLight);
 
@@ -923,114 +969,193 @@
       fillLight.position.set(-2.5, 2.5, 2.5);
       scene.add(fillLight);
 
-      const rimLight = new THREE.DirectionalLight(0x38bdf8, 1.2);
-      rimLight.position.set(0, 3.0, -2.5);
+      const frontHandLight = new THREE.DirectionalLight(0xffedd5, 1.65);
+      frontHandLight.position.set(0, 1.35, 2.0);
+      scene.add(frontHandLight);
+
+      const rimLight = new THREE.DirectionalLight(0x38bdf8, 1.15);
+      rimLight.position.set(0, 3.2, -2.5);
       scene.add(rimLight);
 
-      // Floor Shadow
+      // Floor Shadow & Pedestal
       const floor = new THREE.Mesh(
-        new THREE.PlaneGeometry(10, 10),
-        new THREE.ShadowMaterial({ opacity: 0.3 })
+        new THREE.PlaneGeometry(12, 12),
+        new THREE.ShadowMaterial({ opacity: 0.35 })
       );
       floor.rotation.x = -Math.PI / 2;
       floor.receiveShadow = true;
       scene.add(floor);
 
-      scene.add(avatarGroup);
-      buildProceduralHumanoidAvatar();
+      const ring = new THREE.Mesh(
+        new THREE.RingGeometry(0.58, 0.64, 48),
+        new THREE.MeshBasicMaterial({ color: 0x2563eb, opacity: 0.35, transparent: true, side: THREE.DoubleSide })
+      );
+      ring.rotation.x = -Math.PI / 2;
+      ring.position.y = 0.005;
+      scene.add(ring);
+
+      scene.add(riggedModelGroup);
+      scene.add(fallbackAvatarGroup);
+      fallbackAvatarGroup.visible = false;
+
+      buildProceduralFallback();
+
+      // Load Rigged Humanoid GLB Model
+      loadRiggedHumanoidModel();
 
       window.addEventListener("resize", onResize);
       animate();
     }
 
-    function buildProceduralHumanoidAvatar() {
-      while (avatarGroup.children.length > 0) {
-        avatarGroup.remove(avatarGroup.children[0]);
-      }
+    function buildProceduralFallback() {
+      const mat = new THREE.MeshStandardMaterial({ color: 0x38bdf8, roughness: 0.5 });
+      const torso = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.16, 0.6, 16), mat);
+      torso.position.y = 1.0;
+      fallbackAvatarGroup.add(torso);
 
-      const skinMat = new THREE.MeshStandardMaterial({ color: 0xfde2d0, roughness: 0.4 });
-      const clothMat = new THREE.MeshStandardMaterial({ color: 0x1e3a8a, roughness: 0.5 });
-      const darkMat = new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.6 });
-
-      // Torso & Hips
-      const hips = new THREE.Group();
-      hips.position.set(0, 0.95, 0);
-      avatarGroup.add(hips);
-      bones.Hips = hips;
-
-      const pelvis = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.14, 0.2, 16), darkMat);
-      pelvis.castShadow = true;
-      hips.add(pelvis);
-
-      const spine = new THREE.Group();
-      spine.position.set(0, 0.15, 0);
-      hips.add(spine);
-      bones.Spine = spine;
-
-      const chest = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.42, 0.22), clothMat);
-      chest.position.set(0, 0.2, 0);
-      chest.castShadow = true;
-      spine.add(chest);
-
-      // Neck & Head
-      const head = new THREE.Group();
-      head.position.set(0, 0.45, 0);
-      spine.add(head);
-      bones.Head = head;
-
-      const headMesh = new THREE.Mesh(new THREE.SphereGeometry(0.13, 24, 24), skinMat);
-      headMesh.position.set(0, 0.08, 0);
-      headMesh.scale.set(1.0, 1.15, 1.0);
-      headMesh.castShadow = true;
-      head.add(headMesh);
-
-      // Arms
-      function createArm(side) {
-        const sign = side === "Right" ? 1 : -1;
-        const shoulder = new THREE.Group();
-        shoulder.position.set(sign * 0.22, 0.38, 0);
-        spine.add(shoulder);
-
-        const upperArm = new THREE.Group();
-        shoulder.add(upperArm);
-        bones[side + "Arm"] = upperArm;
-
-        const upperMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.04, 0.28, 12), clothMat);
-        upperMesh.position.set(0, -0.14, 0);
-        upperArm.add(upperMesh);
-
-        const forearm = new THREE.Group();
-        forearm.position.set(0, -0.28, 0);
-        upperArm.add(forearm);
-        bones[side + "ForeArm"] = forearm;
-
-        const foreMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.038, 0.032, 0.26, 12), skinMat);
-        foreMesh.position.set(0, -0.13, 0);
-        forearm.add(foreMesh);
-
-        const hand = new THREE.Group();
-        hand.position.set(0, -0.26, 0);
-        forearm.add(hand);
-        bones[side + "Hand"] = hand;
-
-        const handMesh = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.09, 0.025), skinMat);
-        handMesh.position.set(0, -0.04, 0);
-        hand.add(handMesh);
-      }
-
-      createArm("Right");
-      createArm("Left");
+      const head = new THREE.Mesh(new THREE.SphereGeometry(0.14, 16, 16), mat);
+      head.position.y = 1.45;
+      fallbackAvatarGroup.add(head);
     }
 
-    function onResize() {
-      const container = document.getElementById("webgl-canvas-container");
-      if (!container || !renderer || !camera) return;
-      camera.aspect = container.clientWidth / container.clientHeight;
-      camera.updateProjectionMatrix();
-      renderer.setSize(container.clientWidth, container.clientHeight);
+    function loadRiggedHumanoidModel() {
+      const overlay = document.getElementById("loading-overlay");
+      const loader = new THREE.GLTFLoader();
+
+      // Load from the repository's avatar/models/humanoid_avatar.glb
+      loader.load(
+        'avatar/models/humanoid_avatar.glb',
+        function(gltf) {
+          const model = gltf.scene;
+          model.scale.set(1.0, 1.0, 1.0);
+          model.position.set(0, 0, 0);
+
+          model.traverse(function(child) {
+            if (child.isMesh || child.isSkinnedMesh) {
+              child.castShadow = true;
+              child.receiveShadow = true;
+              child.frustumCulled = false;
+              if (child.material) {
+                child.material.roughness = 0.35;
+                child.material.metalness = 0.05;
+                if (child.name === "Beta_Surface" || child.name === "Ch03" || (child.material.name && child.material.name.includes("HighLimbs"))) {
+                  child.material.color = new THREE.Color(0xfde2d0);
+                  child.material.emissive = new THREE.Color(0x35231c);
+                } else if (child.name === "Beta_Joints" || (child.material.name && child.material.name.includes("Joints"))) {
+                  child.material.color = new THREE.Color(0x1e293b);
+                }
+              }
+            }
+            if (child.isBone) {
+              const clean = child.name.replace(/^mixamorig:?/, '');
+              bones[clean] = child;
+              bones[child.name] = child;
+
+              // Enlarge hands by 30% for clear sign visibility
+              if (clean === "RightHand" || clean === "LeftHand") {
+                child.scale.set(1.30, 1.30, 1.30);
+              }
+            }
+          });
+
+          riggedModelGroup.add(model);
+          applyRestPose();
+          fitCameraToCharacter();
+
+          if (overlay) {
+            overlay.style.opacity = '0';
+            setTimeout(() => overlay.style.display = 'none', 400);
+          }
+        },
+        undefined,
+        function(err) {
+          console.warn("Could not load humanoid_avatar.glb directly, using fallback avatar", err);
+          riggedModelGroup.visible = false;
+          fallbackAvatarGroup.visible = true;
+          if (overlay) overlay.style.display = 'none';
+        }
+      );
     }
 
-    /* Keyframe Kinematics Animation Loop */
+    function applyRestPose() {
+      setBoneRot("RightArm", [0.15, 0.0, 1.30]);
+      setBoneRot("RightForeArm", [0.0, 0.35, 0.0]);
+      setBoneRot("RightHand", [0.0, 0.0, 0.0]);
+
+      setBoneRot("LeftArm", [0.15, 0.0, -1.30]);
+      setBoneRot("LeftForeArm", [0.0, -0.35, 0.0]);
+      setBoneRot("LeftHand", [0.0, 0.0, 0.0]);
+
+      setBoneRot("Head", [0.0, 0.0, 0.0]);
+      setBoneRot("Spine", [0.0, 0.0, 0.0]);
+
+      applyFingerPose("right", "relaxed", 1.0);
+      applyFingerPose("left", "relaxed", 1.0);
+    }
+
+    function setBoneRot(name, eulerRad) {
+      const b = bones[name];
+      if (b && eulerRad) {
+        b.rotation.set(eulerRad[0], eulerRad[1], eulerRad[2]);
+      }
+    }
+
+    function lerpBoneRot(name, targetEulerRad, alpha) {
+      const b = bones[name];
+      if (b && targetEulerRad) {
+        b.rotation.x += (targetEulerRad[0] - b.rotation.x) * alpha;
+        b.rotation.y += (targetEulerRad[1] - b.rotation.y) * alpha;
+        b.rotation.z += (targetEulerRad[2] - b.rotation.z) * alpha;
+      }
+    }
+
+    function applyFingerPose(side, shapeName, alpha) {
+      const preset = HANDSHAPES[shapeName] || HANDSHAPES.relaxed;
+      const prefix = side === "right" ? "RightHand" : "LeftHand";
+      const signMultiplier = side === "right" ? 1.0 : -1.0;
+
+      const fingers = ["Index", "Middle", "Ring", "Pinky"];
+      fingers.forEach(f => {
+        const curl = preset[f.toLowerCase()] || 0.2;
+        for (let j = 1; j <= 3; j++) {
+          const b = bones[`${prefix}${f}${j}`];
+          if (b) {
+            const targetZ = curl * signMultiplier;
+            b.rotation.z += (targetZ - b.rotation.z) * alpha;
+            b.rotation.x += (0.0 - b.rotation.x) * alpha;
+            b.rotation.y += (0.0 - b.rotation.y) * alpha;
+          }
+        }
+      });
+
+      const thumbCurl = preset.thumb || 0.2;
+      for (let j = 1; j <= 3; j++) {
+        const b = bones[`${prefix}Thumb${j}`];
+        if (b) {
+          const targetZ = thumbCurl * signMultiplier * 0.8;
+          const targetY = (side === "right" ? -thumbCurl * 0.4 : thumbCurl * 0.4);
+          b.rotation.z += (targetZ - b.rotation.z) * alpha;
+          b.rotation.y += (targetY - b.rotation.y) * alpha;
+        }
+      }
+    }
+
+    function getMotionData(gloss) {
+      if (gesturesRegistry && gesturesRegistry[gloss]) {
+        return gesturesRegistry[gloss];
+      }
+      return {
+        sign_id: gloss,
+        category: "GENERAL",
+        duration_ms: 1300,
+        description: `Indian Sign Language motion representation for '${gloss}'.`,
+        keyframes: (gesturesRegistry && gesturesRegistry["DEFAULT"]) ? gesturesRegistry["DEFAULT"].keyframes : [
+          { t: 0.0, bones: { RightArm: [0.2, -0.1, 1.2], LeftArm: [0.2, 0.1, -1.2] }, fingers: { right: "relaxed", left: "relaxed" } },
+          { t: 1.0, bones: { RightArm: [0.2, -0.1, 1.2], LeftArm: [0.2, 0.1, -1.2] }, fingers: { right: "relaxed", left: "relaxed" } }
+        ]
+      };
+    }
+
     function animate() {
       requestAnimationFrame(animate);
       const delta = clock.getDelta();
@@ -1038,11 +1163,72 @@
       if (controls) controls.update();
 
       if (isPlaying && currentSignSequence.length > 0) {
-        signTimer += delta * animSpeed;
-        const currentGloss = currentSignSequence[activeSignIndex] || "DEFAULT";
-        applySignKinematics(currentGloss, signTimer / currentSignDuration);
+        const effectiveDelta = delta * animSpeed;
+        signTimer += effectiveDelta;
+        totalElapsed += effectiveDelta;
 
-        if (signTimer >= currentSignDuration) {
+        const currentGloss = currentSignSequence[activeSignIndex] || "DEFAULT";
+        const motion = getMotionData(currentGloss);
+        const signDuration = (motion.duration_ms || 1300) / 1000.0;
+        currentSignDuration = signDuration;
+
+        const u = Math.min(signTimer / signDuration, 1.0);
+        const keyframes = motion.keyframes || [];
+
+        if (keyframes.length >= 2) {
+          let k1 = keyframes[0];
+          let k2 = keyframes[1];
+
+          for (let i = 0; i < keyframes.length - 1; i++) {
+            if (u >= keyframes[i].t && u <= keyframes[i + 1].t) {
+              k1 = keyframes[i];
+              k2 = keyframes[i + 1];
+              break;
+            }
+          }
+
+          const range = Math.max(k2.t - k1.t, 0.001);
+          let s = (u - k1.t) / range;
+          s = Math.max(0, Math.min(1, s));
+          const smooth_s = s * s * (3.0 - 2.0 * s);
+          const blendAlpha = Math.min(1.0, delta * 12.0 * animSpeed);
+
+          const REST_ROTATIONS = {
+            "RightArm": [0.15, 0.0, 1.30],
+            "RightForeArm": [0.0, 0.35, 0.0],
+            "RightHand": [0.0, 0.0, 0.0],
+            "LeftArm": [0.15, 0.0, -1.30],
+            "LeftForeArm": [0.0, -0.35, 0.0],
+            "LeftHand": [0.0, 0.0, 0.0],
+            "Head": [0.0, 0.0, 0.0],
+            "Spine": [0.0, 0.0, 0.0]
+          };
+
+          const activeBones = new Set([
+            ...Object.keys(REST_ROTATIONS),
+            ...Object.keys(k1.bones || {}),
+            ...Object.keys(k2.bones || {})
+          ]);
+
+          activeBones.forEach(bName => {
+            const defaultRot = REST_ROTATIONS[bName] || [0, 0, 0];
+            const rot1 = (k1.bones && k1.bones[bName]) || defaultRot;
+            const rot2 = (k2.bones && k2.bones[bName]) || rot1;
+            const targetRot = [
+              rot1[0] + (rot2[0] - rot1[0]) * smooth_s,
+              rot1[1] + (rot2[1] - rot1[1]) * smooth_s,
+              rot1[2] + (rot2[2] - rot1[2]) * smooth_s
+            ];
+            lerpBoneRot(bName, targetRot, blendAlpha);
+          });
+
+          const rFingerShape = (k2.fingers && k2.fingers.right) || (k1.fingers && k1.fingers.right) || "relaxed";
+          const lFingerShape = (k2.fingers && k2.fingers.left) || (k1.fingers && k1.fingers.left) || "relaxed";
+          applyFingerPose("right", rFingerShape, blendAlpha);
+          applyFingerPose("left", lFingerShape, blendAlpha);
+        }
+
+        if (signTimer >= signDuration) {
           signTimer = 0.0;
           activeSignIndex = (activeSignIndex + 1) % currentSignSequence.length;
           updateActiveSignUI();
@@ -1054,48 +1240,24 @@
       }
     }
 
-    function applySignKinematics(gloss, progress) {
-      const p = Math.max(0, Math.min(1, progress));
-      const s = Math.sin(p * Math.PI); // Smooth pulse
+    function fitCameraToCharacter() {
+      if (!camera || !controls) return;
+      const container = document.getElementById("webgl-canvas-container");
+      const width = container.clientWidth || window.innerWidth;
+      const height = container.clientHeight || window.innerHeight;
+      camera.aspect = width / height;
+      camera.updateProjectionMatrix();
 
-      if (!bones.RightArm || !bones.LeftArm) return;
+      camera.position.set(0, 1.35, 2.45);
+      controls.target.set(0, 1.25, 0.0);
+      controls.update();
+    }
 
-      // Reset to neutral posture
-      bones.RightArm.rotation.set(0.15, 0, 0.2);
-      bones.LeftArm.rotation.set(0.15, 0, -0.2);
-      bones.RightForeArm.rotation.set(-0.3, 0, 0);
-      bones.LeftForeArm.rotation.set(-0.3, 0, 0);
-      bones.Head.rotation.set(0, 0, 0);
-
-      if (gloss === "LIBRARY") {
-        // Hands start together in front, open outwards like opening a book
-        bones.RightArm.rotation.set(0.6, 0.2, 0.3 * s);
-        bones.LeftArm.rotation.set(0.6, -0.2, -0.3 * s);
-        bones.RightForeArm.rotation.set(-1.2 + 0.3 * s, 0.4 * s, 0.2);
-        bones.LeftForeArm.rotation.set(-1.2 + 0.3 * s, -0.4 * s, -0.2);
-      } else if (gloss === "WHAT" || gloss === "WHERE") {
-        // Open hands raise forward and pivot inquiringly, head tilts
-        bones.RightArm.rotation.set(0.5, 0.4 * s, 0.4);
-        bones.LeftArm.rotation.set(0.5, -0.4 * s, -0.4);
-        bones.RightForeArm.rotation.set(-1.3, 0.5 * Math.sin(p * Math.PI * 4), 0);
-        bones.LeftForeArm.rotation.set(-1.3, -0.5 * Math.sin(p * Math.PI * 4), 0);
-        bones.Head.rotation.set(-0.1, 0.15 * Math.sin(p * Math.PI * 2), 0);
-      } else if (gloss === "HELLO") {
-        // Right hand waves at head level
-        bones.RightArm.rotation.set(1.4, 0.3, 0.5);
-        bones.RightForeArm.rotation.set(-1.5, 0.6 * Math.sin(p * Math.PI * 4), 0);
-      } else if (gloss === "HELP") {
-        // Right fist on left open palm, lifts together
-        bones.LeftArm.rotation.set(0.6, -0.1, -0.2);
-        bones.LeftForeArm.rotation.set(-1.4, 0, 0.4);
-        bones.RightArm.rotation.set(0.7, 0.1, 0.2 + 0.2 * s);
-        bones.RightForeArm.rotation.set(-1.5, 0, -0.4);
-      } else if (gloss === "DOCTOR") {
-        // Right hand taps left wrist
-        bones.LeftArm.rotation.set(0.5, -0.2, -0.3);
-        bones.LeftForeArm.rotation.set(-1.2, 0.2, 0);
-        bones.RightArm.rotation.set(0.7, 0.3, 0.4);
-        bones.RightForeArm.rotation.set(-1.6 + 0.2 * Math.sin(p * Math.PI * 4), 0, 0);
+    function onResize() {
+      fitCameraToCharacter();
+      if (renderer) {
+        const container = document.getElementById("webgl-canvas-container");
+        renderer.setSize(container.clientWidth, container.clientHeight);
       }
     }
 
@@ -1114,7 +1276,6 @@
       activeSignIndex = 0;
       signTimer = 0.0;
 
-      // Update UI Ribbon
       const ribbon = document.getElementById("gloss-ribbon");
       ribbon.innerHTML = "";
       glosses.forEach((g, idx) => {
@@ -1134,12 +1295,11 @@
 
     function updateActiveSignUI() {
       const gloss = currentSignSequence[activeSignIndex] || "READY";
-      const info = GESTURES_DB[gloss] || { desc: "Fingerspelling & procedural signing motion.", category: "GENERAL" };
+      const motion = getMotionData(gloss);
 
       document.getElementById("current-sign-name").textContent = gloss;
-      document.getElementById("current-sign-desc").textContent = info.desc;
+      document.getElementById("current-sign-desc").textContent = motion.description || "Indian Sign Language kinematic representation.";
 
-      // Highlight active token in ribbon
       const badges = document.querySelectorAll(".gloss-badge");
       badges.forEach((b, idx) => {
         b.className = "gloss-badge" + (idx === activeSignIndex ? " current" : "");
@@ -1187,16 +1347,15 @@
     });
 
     document.getElementById("cam-hands-btn").addEventListener("click", () => {
-      camera.position.set(0, 1.25, 1.4);
-      controls.target.set(0, 1.18, 0.0);
+      camera.position.set(0, 1.25, 1.45);
+      controls.target.set(0, 1.20, 0.0);
     });
 
-    // Web Speech Recognition
+    // Web Speech API
     const micBtn = document.getElementById("mic-btn");
-    let recognition = null;
     if ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
       const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
-      recognition = new SpeechRecognition();
+      const recognition = new SpeechRecognition();
       recognition.continuous = false;
       recognition.interimResults = false;
       recognition.lang = 'en-IN';
@@ -1224,7 +1383,7 @@
       micBtn.style.opacity = "0.5";
     }
 
-    // About Modal Toggle
+    // Modal Toggle
     const modal = document.getElementById("about-modal");
     document.getElementById("open-about-btn").addEventListener("click", () => {
       modal.classList.add("active");
@@ -1236,7 +1395,7 @@
       if (e.target === modal) modal.classList.remove("active");
     });
 
-    // Initialize 3D Engine on load
+    // Launch
     window.addEventListener("DOMContentLoaded", () => {
       init3D();
       handleTranslate();
