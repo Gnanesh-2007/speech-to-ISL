@@ -163,10 +163,17 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 @st.cache_resource
-def get_pipeline():
-    return SpeechToISLPipeline()
+def get_pipeline(_version: int = 2):
+    import importlib
+    import src.models.sequence_model as _seq_mod
+    import src.models.multitask_model as _mt_mod
+    import src.inference.pipeline as _pipe_mod
+    importlib.reload(_seq_mod)
+    importlib.reload(_mt_mod)
+    importlib.reload(_pipe_mod)
+    return _pipe_mod.SpeechToISLPipeline()
 
-pipeline = get_pipeline()
+pipeline = get_pipeline(_version=2)
 
 # Top Header
 st.markdown("""
