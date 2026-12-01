@@ -116,6 +116,9 @@ class Seq2SeqGlossTranslator:
         if not src_tokens:
             return ["HELLO"]
 
+        if self.W_src_emb is None or self.W_enc is None or self.W_tgt_emb is None:
+            return rule_glosses
+
         src_ids = self.src_vocab.encode(src_tokens, max_len=self.max_src_len)
         embs = self.W_src_emb[src_ids]
         h_enc = np.tanh(np.mean(np.dot(embs, self.W_enc), axis=0))

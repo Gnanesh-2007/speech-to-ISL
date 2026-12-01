@@ -66,9 +66,12 @@ class MultiTaskISLSystem:
             n_res = self.pytorch_model.translate_tokens(text)
             neural_seq = n_res.get("gloss_sequence", [])
             neural_conf = n_res.get("confidence", 0.0)
-        else:
+        elif self.translator.W_src_emb is not None:
             neural_seq = self.translator.translate(text)
             neural_conf = 0.5 if neural_seq else 0.0
+        else:
+            neural_seq = []
+            neural_conf = 0.0
 
         # 2. Transparent Source Determination
         has_valid_neural = len(neural_seq) > 0 and len(set(neural_seq)) >= 1
